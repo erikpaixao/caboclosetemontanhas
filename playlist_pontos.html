@@ -384,6 +384,78 @@
       font-weight: 600;
     }
 
+    .cat-yt-link {
+      font-size: 0.7rem;
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.22), rgba(170, 133, 40, 0.22));
+      color: var(--accent-gold-light);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      padding: 0.18rem 0.55rem;
+      border-radius: 6px;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      transition: all 0.2s ease;
+      text-transform: none;
+      letter-spacing: 0;
+    }
+
+    .cat-yt-link:hover {
+      background: linear-gradient(135deg, #d4af37, #aa8528);
+      color: #0b0f0b;
+      border-color: var(--accent-gold);
+      transform: translateY(-1px);
+    }
+
+    /* Dropdown / Modal de Playlists por Categoria */
+    .cat-playlists-dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .cat-playlists-menu {
+      display: none;
+      position: absolute;
+      right: 0;
+      top: calc(100% + 0.5rem);
+      width: 320px;
+      max-height: 70vh;
+      overflow-y: auto;
+      background: var(--bg-secondary);
+      border: 1px solid var(--accent-gold);
+      border-radius: 10px;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.85);
+      padding: 0.6rem;
+      z-index: 300;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .cat-playlists-menu.open {
+      display: flex;
+    }
+
+    .cat-playlists-menu a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.5rem 0.7rem;
+      border-radius: 7px;
+      background: var(--bg-card);
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 0.8rem;
+      border: 1px solid rgba(212, 175, 55, 0.15);
+      transition: all 0.15s ease;
+    }
+
+    .cat-playlists-menu a:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--accent-gold);
+      color: var(--accent-gold-light);
+    }
+
     .cat-chevron {
       transition: transform 0.25s ease;
       font-size: 0.75rem;
@@ -762,29 +834,26 @@
       </div>
     </div>
     <div class="playlist-buttons">
-      <a href="https://www.youtube.com/c/TAMBORDOMEUPOVO/videos" target="_blank" class="btn btn-gold"
+      <div class="cat-playlists-dropdown">
+        <button class="btn btn-gold" id="catPlaylistsMenuBtn" type="button"
+          title="Ver todas as 23 Playlists por Categoria criadas no YouTube">
+          📺 Playlists por Categoria (23) ▾
+        </button>
+        <div class="cat-playlists-menu" id="catPlaylistsMenu">
+          <!-- Preenchido via JS -->
+        </div>
+      </div>
+      <a href="https://www.youtube.com/c/TAMBORDOMEUPOVO/videos" target="_blank" class="btn"
         title="Abrir Canal Oficial Patrik na Voz (Tambor do Meu Povo) no YouTube">
         🥁 Patrik na Voz
       </a>
-      <a href="https://www.youtube.com/@pontosdeumbandaoficial/playlists" target="_blank" class="btn btn-gold"
+      <a href="https://www.youtube.com/@pontosdeumbandaoficial/playlists" target="_blank" class="btn"
         title="Abrir Playlists do Canal Pontos de Umbanda Oficial no YouTube">
         🎶 Pontos de Umbanda Oficial
       </a>
       <a href="https://www.youtube.com/watch?v=DPOvYhxZ3Yk&list=TLGG_ASvPHfT2NgwMzExMjAyNg" target="_blank" class="btn"
         title="Abrir Playlist Original de 69 Pontos no YouTube">
         ▶️ Playlist Terreiro (69)
-      </a>
-      <a href="https://www.youtube.com/watch?v=DPOvYhxZ3Yk&list=TLGG2GJe2ZsujXEyODEwMjAyNg" target="_blank" class="btn"
-        title="Abrir Playlist de Abertura de Gira no YouTube">
-        🚪 Abertura de Gira
-      </a>
-      <a href="https://www.youtube.com/watch?v=KZYlZOteyeI&list=TLGGbbkwZont2u0yODEwMjAyNg" target="_blank" class="btn"
-        title="Abrir Playlist de Caboclos e Subida no YouTube">
-        🏹 Caboclos & Subida
-      </a>
-      <a href="https://www.youtube.com/watch?v=rQDf1ZtG0r0&list=TLGGoIxLZgliTTUwMzExMjAyNg" target="_blank" class="btn"
-        title="Abrir Playlist de Boiadeiro no YouTube">
-        🤠 Boiadeiro
       </a>
     </div>
   </header>
@@ -802,7 +871,7 @@
       <!-- Submenu de Playlists do YouTube no Mobile -->
       <div class="mobile-playlists-submenu">
         <button class="submenu-trigger" id="playlistSubmenuBtn">
-          <span>🎵 Canal Patrik na Voz & Playlists (5)</span>
+          <span>🎵 Playlists do YouTube por Categoria (23)</span>
           <span id="playlistSubmenuIcon">▼</span>
         </button>
         <div class="submenu-links" id="playlistSubmenuLinks">
@@ -812,12 +881,6 @@
             Oficial (Playlists)</a>
           <a href="https://www.youtube.com/watch?v=DPOvYhxZ3Yk&list=TLGG_ASvPHfT2NgwMzExMjAyNg" target="_blank">▶️
             Playlist Terreiro (69 Pontos)</a>
-          <a href="https://www.youtube.com/watch?v=DPOvYhxZ3Yk&list=TLGG2GJe2ZsujXEyODEwMjAyNg" target="_blank">🚪
-            Abertura de Gira (19)</a>
-          <a href="https://www.youtube.com/watch?v=KZYlZOteyeI&list=TLGGbbkwZont2u0yODEwMjAyNg" target="_blank">🏹
-            Caboclos & Subida (29)</a>
-          <a href="https://www.youtube.com/watch?v=rQDf1ZtG0r0&list=TLGGoIxLZgliTTUwMzExMjAyNg" target="_blank">🤠
-            Boiadeiro (21)</a>
         </div>
       </div>
 
@@ -892,6 +955,7 @@
             <div class="nav-controls">
               <button class="btn" id="prevBtn">⏮️ Anterior</button>
               <button class="btn" id="nextBtn">Próximo ⏭️</button>
+              <a href="#" id="ytCategoryPlaylistLink" target="_blank" class="btn btn-gold" title="Abrir a Playlist completa desta categoria no YouTube">📺 Playlist da Categoria ↗️</a>
               <a href="#" id="ytDirectLink" target="_blank" class="btn">Assistir no YT ↗️</a>
             </div>
           </div>
@@ -942,8 +1006,11 @@
     const prevBtn = document.getElementById('prevBtn');
     const nextBtn = document.getElementById('nextBtn');
     const ytDirectLink = document.getElementById('ytDirectLink');
+    const ytCategoryPlaylistLink = document.getElementById('ytCategoryPlaylistLink');
     const copyBtn = document.getElementById('copyBtn');
     const tabs = document.querySelectorAll('.tab-btn');
+    const catPlaylistsMenuBtn = document.getElementById('catPlaylistsMenuBtn');
+    const catPlaylistsMenu = document.getElementById('catPlaylistsMenu');
 
     // Mobile drawer elements
     const sidebarDrawer = document.getElementById('sidebarDrawer');
@@ -978,30 +1045,60 @@
     });
 
     const categoryMeta = {
-      'PONTOS DE DEFUMAÇÃO': { icon: '🌿', label: 'Pontos de Defumação', short: 'Defumação', filterKey: 'defumacao' },
-      'PONTOS DE ABERTURA DE GIRA': { icon: '🚪', label: 'Abertura de Gira', short: 'Abertura', filterKey: 'abertura' },
-      'PONTOS DE DESCARREGO': { icon: '⚡', label: 'Pontos de Descarrego', short: 'Descarrego', filterKey: 'descarrego' },
-      'PONTOS DE OXALÁ': { icon: '🕊️', label: 'Pontos de Oxalá', short: 'Oxalá', filterKey: 'oxala' },
-      'PONTOS DE OGUM': { icon: '⚔️', label: 'Pontos de Ogum', short: 'Ogum', filterKey: 'ogum' },
-      'PONTOS DE OXÓSSI': { icon: '🏹', label: 'Pontos de Oxóssi', short: 'Oxóssi', filterKey: 'oxossi' },
-      'PONTOS DE XANGÔ': { icon: '🪓', label: 'Pontos de Xangô', short: 'Xangô', filterKey: 'xango' },
-      'PONTOS DE IANSÃ': { icon: '🌩️', label: 'Pontos de Iansã', short: 'Iansã', filterKey: 'iansa' },
-      'PONTOS DE OXUM': { icon: '💛', label: 'Pontos de Oxum', short: 'Oxum', filterKey: 'oxum' },
-      'PONTOS DE IEMANJÁ': { icon: '🌊', label: 'Pontos de Iemanjá', short: 'Iemanjá', filterKey: 'iemanja' },
-      'PONTOS DE NANÃ': { icon: '💜', label: 'Pontos de Nanã', short: 'Nanã', filterKey: 'nana' },
-      'PONTOS DE OBALUAÊ / OMOLU': { icon: '🍿', label: 'Pontos de Obaluaê / Omolu', short: 'Obaluaê', filterKey: 'obaluae' },
-      'PONTOS DE CABOCLOS': { icon: '🪶', label: 'Pontos de Caboclos', short: 'Caboclo', filterKey: 'caboclos' },
-      'PONTOS DE BOIADEIRO': { icon: '🤠', label: 'Pontos de Boiadeiro', short: 'Boiadeiro', filterKey: 'boiadeiro' },
-      'PONTOS DE PRETO VELHO': { icon: '📿', label: 'Pontos de Preto Velho', short: 'Preto Velho', filterKey: 'pretovelho' },
-      'PONTOS DE BAIANO': { icon: '🥥', label: 'Pontos de Baiano', short: 'Baiano', filterKey: 'baiano' },
-      'PONTOS DE MARINHEIRO': { icon: '⚓', label: 'Pontos de Marinheiro', short: 'Marinheiro', filterKey: 'marinheiro' },
-      'PONTOS DE CIGANOS': { icon: '💃', label: 'Pontos de Ciganos', short: 'Ciganos', filterKey: 'ciganos' },
-      'PONTOS DE ERÊ / IBEJADA': { icon: '🍬', label: 'Pontos de Erê / Ibejada', short: 'Ibejada', filterKey: 'ere' },
-      'PONTOS DE MALANDRO (ZÉ PILINTRA)': { icon: '🎲', label: 'Malandro (Zé Pilintra)', short: 'Malandro', filterKey: 'malandro' },
-      'PONTOS DE EXU': { icon: '🔱', label: 'Pontos de Exu', short: 'Exu', filterKey: 'exu' },
-      'PONTOS DE POMBAGIRA': { icon: '🌹', label: 'Pontos de Pombagira', short: 'Pombagira', filterKey: 'pombagira' },
-      'CANTIGAS DE CAPOEIRA & JUREMA': { icon: '🪘', label: 'Capoeira & Jurema', short: 'Capoeira', filterKey: 'capoeira' }
+      'PONTOS DE DEFUMAÇÃO': { icon: '🌿', label: 'Pontos de Defumação', short: 'Defumação', filterKey: 'defumacao', playlistId: 'PLGUuiQS38T1M', playlistUrl: 'https://www.youtube.com/playlist?list=PLGUuiQS38T1M', watchUrl: 'https://www.youtube.com/watch?v=GhcBCsg-Ico&list=PLGUuiQS38T1M', videoCount: 23 },
+      'PONTOS DE ABERTURA DE GIRA': { icon: '🚪', label: 'Abertura de Gira', short: 'Abertura', filterKey: 'abertura', playlistId: 'PLCkULfLgUSn0', playlistUrl: 'https://www.youtube.com/playlist?list=PLCkULfLgUSn0', watchUrl: 'https://www.youtube.com/watch?v=XDBq6Q3_v_c&list=PLCkULfLgUSn0', videoCount: 46 },
+      'PONTOS DE DESCARREGO': { icon: '⚡', label: 'Pontos de Descarrego', short: 'Descarrego', filterKey: 'descarrego', playlistId: 'PLRp26V0EmvT4', playlistUrl: 'https://www.youtube.com/playlist?list=PLRp26V0EmvT4', watchUrl: 'https://www.youtube.com/watch?v=LdPwdPZtSZc&list=PLRp26V0EmvT4', videoCount: 8 },
+      'PONTOS DE OXALÁ': { icon: '🕊️', label: 'Pontos de Oxalá', short: 'Oxalá', filterKey: 'oxala', playlistId: 'PLA9Ia3xn90BM', playlistUrl: 'https://www.youtube.com/playlist?list=PLA9Ia3xn90BM', watchUrl: 'https://www.youtube.com/watch?v=QzkXCYmOe-s&list=PLA9Ia3xn90BM', videoCount: 10 },
+      'PONTOS DE OGUM': { icon: '⚔️', label: 'Pontos de Ogum', short: 'Ogum', filterKey: 'ogum', playlistId: 'PLeLNYHU21N2w', playlistUrl: 'https://www.youtube.com/playlist?list=PLeLNYHU21N2w', watchUrl: 'https://www.youtube.com/watch?v=TpuKkNkCX1I&list=PLeLNYHU21N2w', videoCount: 73 },
+      'PONTOS DE OXÓSSI': { icon: '🏹', label: 'Pontos de Oxóssi', short: 'Oxóssi', filterKey: 'oxossi', playlistId: 'PLPPzOOtTRdYs', playlistUrl: 'https://www.youtube.com/playlist?list=PLPPzOOtTRdYs', watchUrl: 'https://www.youtube.com/watch?v=ps6mkSv9j1s&list=PLPPzOOtTRdYs', videoCount: 16 },
+      'PONTOS DE XANGÔ': { icon: '🪓', label: 'Pontos de Xangô', short: 'Xangô', filterKey: 'xango', playlistId: 'PLMXlRe7dDDJM', playlistUrl: 'https://www.youtube.com/playlist?list=PLMXlRe7dDDJM', watchUrl: 'https://www.youtube.com/watch?v=rlZRpicK21g&list=PLMXlRe7dDDJM', videoCount: 26 },
+      'PONTOS DE IANSÃ': { icon: '🌩️', label: 'Pontos de Iansã', short: 'Iansã', filterKey: 'iansa', playlistId: 'PLOtzZcIbt_T4', playlistUrl: 'https://www.youtube.com/playlist?list=PLOtzZcIbt_T4', watchUrl: 'https://www.youtube.com/watch?v=IYOCxbFxBWw&list=PLOtzZcIbt_T4', videoCount: 33 },
+      'PONTOS DE OXUM': { icon: '💛', label: 'Pontos de Oxum', short: 'Oxum', filterKey: 'oxum', playlistId: 'PLHLZLZ000XIk', playlistUrl: 'https://www.youtube.com/playlist?list=PLHLZLZ000XIk', watchUrl: 'https://www.youtube.com/watch?v=UGJ_SwZvPVc&list=PLHLZLZ000XIk', videoCount: 27 },
+      'PONTOS DE IEMANJÁ': { icon: '🌊', label: 'Pontos de Iemanjá', short: 'Iemanjá', filterKey: 'iemanja', playlistId: 'PLKkzhgz6HsQA', playlistUrl: 'https://www.youtube.com/playlist?list=PLKkzhgz6HsQA', watchUrl: 'https://www.youtube.com/watch?v=TpuKkNkCX1I&list=PLKkzhgz6HsQA', videoCount: 25 },
+      'PONTOS DE NANÃ': { icon: '💜', label: 'Pontos de Nanã', short: 'Nanã', filterKey: 'nana', playlistId: 'PLUz3yZwRNVDo', playlistUrl: 'https://www.youtube.com/playlist?list=PLUz3yZwRNVDo', watchUrl: 'https://www.youtube.com/watch?v=qqI0yT5o09U&list=PLUz3yZwRNVDo', videoCount: 14 },
+      'PONTOS DE OBALUAÊ / OMOLU': { icon: '🍿', label: 'Pontos de Obaluaê / Omolu', short: 'Obaluaê', filterKey: 'obaluae', playlistId: 'PLC27j71a-baQ', playlistUrl: 'https://www.youtube.com/playlist?list=PLC27j71a-baQ', watchUrl: 'https://www.youtube.com/watch?v=V-LPhaM1xXA&list=PLC27j71a-baQ', videoCount: 19 },
+      'PONTOS DE CABOCLOS': { icon: '🪶', label: 'Pontos de Caboclos', short: 'Caboclo', filterKey: 'caboclos', playlistId: 'PLflabDjGMNhg', playlistUrl: 'https://www.youtube.com/playlist?list=PLflabDjGMNhg', watchUrl: 'https://www.youtube.com/watch?v=j0AeBXFEzL4&list=PLflabDjGMNhg', videoCount: 294 },
+      'PONTOS DE BOIADEIRO': { icon: '🤠', label: 'Pontos de Boiadeiro', short: 'Boiadeiro', filterKey: 'boiadeiro', playlistId: 'PLSh9sn5HS7sw', playlistUrl: 'https://www.youtube.com/playlist?list=PLSh9sn5HS7sw', watchUrl: 'https://www.youtube.com/watch?v=rQDf1ZtG0r0&list=PLSh9sn5HS7sw', videoCount: 106 },
+      'PONTOS DE PRETO VELHO': { icon: '📿', label: 'Pontos de Preto Velho', short: 'Preto Velho', filterKey: 'pretovelho', playlistId: 'PLDFWF_mYudL8', playlistUrl: 'https://www.youtube.com/playlist?list=PLDFWF_mYudL8', watchUrl: 'https://www.youtube.com/watch?v=dszR8QNAubA&list=PLDFWF_mYudL8', videoCount: 150 },
+      'PONTOS DE BAIANO': { icon: '🥥', label: 'Pontos de Baiano', short: 'Baiano', filterKey: 'baiano', playlistId: 'PLFcaknu21x_8', playlistUrl: 'https://www.youtube.com/playlist?list=PLFcaknu21x_8', watchUrl: 'https://www.youtube.com/watch?v=xSdG97buHw4&list=PLFcaknu21x_8', videoCount: 80 },
+      'PONTOS DE MARINHEIRO': { icon: '⚓', label: 'Pontos de Marinheiro', short: 'Marinheiro', filterKey: 'marinheiro', playlistId: 'PLGsmOaKt4yXQ', playlistUrl: 'https://www.youtube.com/playlist?list=PLGsmOaKt4yXQ', watchUrl: 'https://www.youtube.com/watch?v=NBp0-bwrLJU&list=PLGsmOaKt4yXQ', videoCount: 38 },
+      'PONTOS DE CIGANOS': { icon: '💃', label: 'Pontos de Ciganos', short: 'Ciganos', filterKey: 'ciganos', playlistId: 'PLSE8fVxIsPv8', playlistUrl: 'https://www.youtube.com/playlist?list=PLSE8fVxIsPv8', watchUrl: 'https://www.youtube.com/watch?v=BEFN05MAJkk&list=PLSE8fVxIsPv8', videoCount: 54 },
+      'PONTOS DE ERÊ / IBEJADA': { icon: '🍬', label: 'Pontos de Erê / Ibejada', short: 'Ibejada', filterKey: 'ere', playlistId: 'PLBhEdG5frFaM', playlistUrl: 'https://www.youtube.com/playlist?list=PLBhEdG5frFaM', watchUrl: 'https://www.youtube.com/watch?v=_OYHOkFHPoU&list=PLBhEdG5frFaM', videoCount: 67 },
+      'PONTOS DE MALANDRO (ZÉ PILINTRA)': { icon: '🎲', label: 'Malandro (Zé Pilintra)', short: 'Malandro', filterKey: 'malandro', playlistId: 'PLOJM-Xowt9yk', playlistUrl: 'https://www.youtube.com/playlist?list=PLOJM-Xowt9yk', watchUrl: 'https://www.youtube.com/watch?v=TpuKkNkCX1I&list=PLOJM-Xowt9yk', videoCount: 95 },
+      'PONTOS DE EXU': { icon: '🔱', label: 'Pontos de Exu', short: 'Exu', filterKey: 'exu', playlistId: 'PLfMIK3xlA9oU', playlistUrl: 'https://www.youtube.com/playlist?list=PLfMIK3xlA9oU', watchUrl: 'https://www.youtube.com/watch?v=cQusJ89HUwQ&list=PLfMIK3xlA9oU', videoCount: 324 },
+      'PONTOS DE POMBAGIRA': { icon: '🌹', label: 'Pontos de Pombagira', short: 'Pombagira', filterKey: 'pombagira', playlistId: 'PLNuxwO8Nuc7w', playlistUrl: 'https://www.youtube.com/playlist?list=PLNuxwO8Nuc7w', watchUrl: 'https://www.youtube.com/watch?v=vASYRXvXL8M&list=PLNuxwO8Nuc7w', videoCount: 312 },
+      'CANTIGAS DE CAPOEIRA & JUREMA': { icon: '🪘', label: 'Capoeira & Jurema', short: 'Capoeira', filterKey: 'capoeira', playlistId: 'PLMxqib3reejw', playlistUrl: 'https://www.youtube.com/playlist?list=PLMxqib3reejw', watchUrl: 'https://www.youtube.com/watch?v=BuQ-_vfQB08&list=PLMxqib3reejw', videoCount: 32 }
     };
+
+    // Populate Header Dropdown & Mobile Submenu with all 23 Category Playlists
+    Object.values(categoryMeta).forEach(m => {
+      if (catPlaylistsMenu) {
+        const a = document.createElement('a');
+        a.href = m.playlistUrl;
+        a.target = '_blank';
+        a.innerHTML = `<span>${m.icon} ${m.label}</span><span class="cat-count-pill">${m.videoCount} vídeos ↗️</span>`;
+        catPlaylistsMenu.appendChild(a);
+      }
+      if (playlistSubmenuLinks) {
+        const ma = document.createElement('a');
+        ma.href = m.playlistUrl;
+        ma.target = '_blank';
+        ma.textContent = `${m.icon} Playlist: ${m.label} (${m.videoCount})`;
+        playlistSubmenuLinks.appendChild(ma);
+      }
+    });
+
+    if (catPlaylistsMenuBtn && catPlaylistsMenu) {
+      catPlaylistsMenuBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        catPlaylistsMenu.classList.toggle('open');
+      });
+      document.addEventListener('click', (e) => {
+        if (!catPlaylistsMenu.contains(e.target) && e.target !== catPlaylistsMenuBtn) {
+          catPlaylistsMenu.classList.remove('open');
+        }
+      });
+    }
 
     function renderList() {
       pontoList.innerHTML = '';
@@ -1047,12 +1144,16 @@
 
         const headerBtn = document.createElement('button');
         headerBtn.className = 'category-group-header';
+        const ytBtnHtml = meta.playlistUrl
+          ? `<a href="${meta.playlistUrl}" target="_blank" class="cat-yt-link" title="Abrir Playlist de ${meta.label} no YouTube" onclick="event.stopPropagation();">▶️ Playlist YT</a>`
+          : '';
         headerBtn.innerHTML = `
           <span class="cat-header-left">
             <span>${meta.icon}</span>
             <span>${meta.label}</span>
           </span>
           <span style="display:flex;align-items:center;gap:0.45rem;">
+            ${ytBtnHtml}
             <span class="cat-count-pill">${items.length}</span>
             <span class="cat-chevron">▼</span>
           </span>
@@ -1142,6 +1243,18 @@
         currentMeta.textContent = 'Nenhum vídeo associado';
         videoIframe.src = '';
         ytDirectLink.style.display = 'none';
+      }
+
+      if (ytCategoryPlaylistLink) {
+        if (meta && meta.playlistUrl) {
+          ytCategoryPlaylistLink.href = (p.video && p.video.id && meta.playlistId)
+            ? `https://www.youtube.com/watch?v=${p.video.id}&list=${meta.playlistId}`
+            : meta.playlistUrl;
+          ytCategoryPlaylistLink.innerHTML = `📺 Playlist ${meta.short} ↗️`;
+          ytCategoryPlaylistLink.style.display = 'inline-flex';
+        } else {
+          ytCategoryPlaylistLink.style.display = 'none';
+        }
       }
 
       // Update active item in list
