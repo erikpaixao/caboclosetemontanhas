@@ -33684,5 +33684,1195 @@ window.PONTOS_DATA = [
       "startFormatted": "00:00",
       "url": "https://www.youtube.com/watch?v=nYt2dAINlr8"
     }
+  },
+  {
+    "category": "PONTOS DE POMBAGIRA",
+    "number": 318,
+    "title": "Se o arco-íris também tem as sete cores (Dona Sete Saias)",
+    "lyrics": "318 - Se o arco-íris também tem as sete cores\nA semana sete dias, Sete Saias sete amores\nLá na Calunga tem Exu e ninguém tira\nVou chamar a Sete Saias para vir firmar a gira\n\nSete vezes eu caí\nSete vezes levantei\nSete vezes fui erguida pelas mãos de um rei\nSete vezes eu caí\nSete vezes levantei\nSete vezes fui erguida pelas mãos de um rei\n\nSe o arco-íris também tem as sete cores\nA semana sete dias, Sete Saias sete amores\nLá na Calunga tem Exu e ninguém tira\nVou chamar a Sete Saias para vir firmar a gira [2x]\n\n(Toque: Samba Cabula)",
+    "query": "se o arco-íris também tem as sete cores (dona sete saias) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/01 - carla.curimbeira - Envie esse vídeo para um(a) médium filho(a) de dona [7714054665100446983].mp3",
+      "channel": "carla.curimbeira (TikTok)",
+      "author": "carla.curimbeira",
+      "length": "0:58",
+      "sourceUrl": "https://www.tiktok.com/@carla.curimbeira/video/7714054665100446983",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 342,
+    "title": "Minha casa tem quatro cantos (Exu Ganga)",
+    "lyrics": "342 - Ô, minha casa tem quatro cantos\nCada canto um sentinela\nPor isso tome cuidado\nQuando pisa dentro dela\n\nMinha casa ela é de barro\nEnfeitadinha de sapê\nExu é boca que fala\nOs olhos que tudo vê\n\nGanga, Ganga, Laroyê\nÔ, Ganga, Ganga, Laroyê\nÔ, Ganga, Ganga, Laroyê\nÔ, Ganga, Ganga, Laroyê\n\nAi, Exu é boca que fala\nOs olhos que tudo vê\nGanga, Ganga, Laroyê\nÔ, Ganga, Ganga, Laroyê\nÔ, Ganga, Ganga, Laroyê\nÔ, Ganga, Ganga, Laroyê\n\n(Toque: Samba Cabula)",
+    "query": "minha casa tem quatro cantos (exu ganga) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/02 - cigano - Ib @Raul de Odé Exu é boca que fala, os olhos que tudo [7711508065379536146].mp3",
+      "channel": "cigano (TikTok)",
+      "author": "cigano",
+      "length": "0:47",
+      "sourceUrl": "https://www.tiktok.com/@_axedecigano/video/7711508065379536146",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE POMBAGIRA",
+    "number": 319,
+    "title": "No cemitério nasceu uma rosa (Rosa Caveira)",
+    "lyrics": "319 - No cemitério nasceu uma rosa\nAcima de sete palmos no meio da cova\nNo cemitério nasceu uma rosa\nAcima de sete palmos no meio da cova\n\nE sua raiz fincada nessa terra\nEnvolvida num caixão de madeira velha\nE sua raiz fincada nessa terra\nEnvolvida num caixão de madeira velha\n\nMadeira velha, madeira nova\nRosa Caveira mora nessa cova\nMadeira velha, madeira nova\nRosa Caveira mora nessa cova\n\nE tudo lá é tão misterioso\nSua beleza é dividida entre mulher e osso\nE tudo lá é tão misterioso\nSua beleza é dividida entre mulher e osso\n\nMulher, mulher\nRosa Caveira é mulher de Lúcifer\nMulher, mulher\nRosa Caveira é mulher de Lúcifer\n\n(Toque: À Capela)",
+    "query": "no cemitério nasceu uma rosa (rosa caveira) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/03 - Thaís D'Dona Menina - Laroyê, Dona Rosa Caveira! [7712242604900961557].mp3",
+      "channel": "Thaís D'Dona Menina (TikTok)",
+      "author": "Thaís D'Dona Menina",
+      "length": "1:04",
+      "sourceUrl": "https://www.tiktok.com/@thaisdedonamenina/video/7712242604900961557",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 343,
+    "title": "Você pedia a Jesus Cristo, mas era eu que te escutava",
+    "lyrics": "343 - Você pedia a Jesus Cristo\nMas era eu que te escutava\nVocê pedia a Jesus Cristo\nMas era eu que te escutava\nE cuidado com o que tu pede\nQue eu sou Exu que trabalha\nE cuidado com o que tu pede\nQue eu sou Exu que trabalha\n\nEu que senti tua dor\nE fui lá pra resolver\nEu que senti tua dor\nE fui lá pra resolver\nÉ bom tu rezar pra Jesus\nPorque o diabo vai fazer\nÉ bom tu rezar pra Jesus\nPorque o diabo vai fazer\n\n(Toque: À Capela)",
+    "query": "você pedia a jesus cristo, mas era eu que te escutava pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/04 - Filho de Ogum - exu umbanda espiritualidade pontodeumbanda pagarnusa86 [7712196333288918280].mp3",
+      "channel": "Filho de Ogum (TikTok)",
+      "author": "Filho de Ogum",
+      "length": "0:41",
+      "sourceUrl": "https://www.tiktok.com/@thfilhodogum00/photo/7712196333288918280",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE MALANDRO (ZÉ PILINTRA)",
+    "number": 96,
+    "title": "A jararaca ela pica pra matar (Maria Navalha)",
+    "lyrics": "96 - Ê, mas a jararaca ela pica pra matar\nMaria Navalha ela mata devagar\nMas a jararaca ela pica pra matar\nMaria Navalha ela mata devagar\n\nMas eu quero saber\nQuem é mais perigosa\nSe é Maria Navalha ou a cobra venenosa\nE eu quero saber\nQuem é mais perigosa\nSe é Maria Navalha ou a cobra venenosa\n\nMas a jararaca ela pica pra matar\nMaria Navalha ela mata devagar\n\nMas eu quero saber\nQuem é mais perigosa\nSe é Maria Navalha ou a cobra venenosa\n\n(Toque: Samba)",
+    "query": "a jararaca ela pica pra matar (maria navalha) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/05 - J D' João caveira - pontosdeumbanda marianavalha macumbaprairprofy [7711955175023463700].mp3",
+      "channel": "J D' João caveira (TikTok)",
+      "author": "J D' João caveira",
+      "length": "0:48",
+      "sourceUrl": "https://www.tiktok.com/@jttave7/photo/7711955175023463700",
+      "source": "TikTok"
+    },
+    "toque": "Samba"
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 344,
+    "title": "Exu não é menino que se ganha com tostão",
+    "lyrics": "344 - Exu não é menino que se ganha com tostão\nExu não é menino que se compra com tostão\nTu só se lembra de Exu\nÉ na hora da precisão\nTu só se lembra de Exu\nNa hora da precisão\n\nExu não é menino que se ganha com tostão [2x]\nTu só se lembra de Exu\nÉ na hora da precisão\nTu só se lembra de Exu\nNa hora da precisão\nTu só se lembra de Exu\nNa hora da precisão\n\nLaroyê, Exu!\n\n(Toque: Samba Cabula)",
+    "query": "exu não é menino que se ganha com tostão pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/06 - Paulo Ogã - Ponto de Exu [7710801454839188757].mp3",
+      "channel": "Paulo Ogã (TikTok)",
+      "author": "Paulo Ogã",
+      "length": "0:38",
+      "sourceUrl": "https://www.tiktok.com/@pauloogan/video/7710801454839188757",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE MALANDRO (ZÉ PILINTRA)",
+    "number": 97,
+    "title": "Na Lapa eu aprendi (Malandro Miguel)",
+    "lyrics": "97 - Na Lapa eu aprendi que amizade tem duas faces\nUma é da inveja, outra é da falsidade\nNunca se aproxime de quem diz que é camarada\nPorque a falsidade é uma coisa desgraçada\n\nFoi com quatro tiros meu corpo caiu na encruzilhada\nNão tinha festa nem mulheres, não tinha mais nada\nFoi pela mão do tenente que o revólver disparou\nPor causa de uma briga que ele mesmo não aguentou\n\nEssa história eu sempre irei contar\nPor causa de um traíra que disse aonde eu ia tá\nÊ, mas eu sou malandro, Malandro Miguel\nHoje eu ajudo as almas que estão indo pro céu\n\n(Toque: À Capela)",
+    "query": "na lapa eu aprendi (malandro miguel) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/07 - JÚNIOR DOS SANTOS - O inesperado aconteceu Autoria do ponto Júnior dos [7710686274553761031].mp3",
+      "channel": "JÚNIOR DOS SANTOS (TikTok)",
+      "author": "JÚNIOR DOS SANTOS",
+      "length": "0:53",
+      "sourceUrl": "https://www.tiktok.com/@juniordosantos_oficial/video/7710686274553761031",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 345,
+    "title": "Urubu no meu telhado (Seu João Caveira)",
+    "lyrics": "345 - Urubu no meu telhado\nE ele veio me falar\nCarne de sapo não come\nMas não deixe de provar\n\nLá detrás do meu terreiro\nTem um pé de bananeira\nToda noite ele aparece\nEle é Seu João Caveira\n\nFruta podre cai no chão\nE ainda serve pra adubar\nA raiz da bananeira\nOnde João vem trabalhar\n\nÊ, toda noite ele aparece\nNo meio da madrugada\nE bananeira balançando\nE ele dando gargalhada\n\n(Toque: À Capela)",
+    "query": "urubu no meu telhado (seu joão caveira) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/08 - Felipe - urubu no meu telhado [7708782059195583764].mp3",
+      "channel": "Felipe (TikTok)",
+      "author": "Felipe",
+      "length": "0:37",
+      "sourceUrl": "https://www.tiktok.com/@felipeax1/video/7708782059195583764",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 346,
+    "title": "Prego na madeira / Me disseram que essa casa ia cair",
+    "lyrics": "346 - Prego, prego na madeira\nFaz madeira ferro virar\nEssa casa tem firmeza\nNinguém pode derrubar\n\nOi, prego, prego\nPrego, prego na madeira\nFaz madeira ferro virar\nEssa casa tem firmeza\nNinguém pode derrubar\n\nOi, me disseram que essa casa ia cair\nOi, me disseram que essa casa ia cair\nMas ela é madeira que não dá cupim\nMas ela é madeira que não dá cupim\n\nA casa é forte, ela é feita de aço\nA casa é forte, ela é feita de aço\nCorre, corre que essa casa é do diabo\nCorre, corre que essa casa é do diabo\n\n(Toque: À Capela)",
+    "query": "prego na madeira / me disseram que essa casa ia cair pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/09 - Biel do Oxóssi - Manda esse vídeo pro curimbeiro(a) da sua casa !! [7709995634404756754].mp3",
+      "channel": "Biel do Oxóssi (TikTok)",
+      "author": "Biel do Oxóssi",
+      "length": "0:58",
+      "sourceUrl": "https://www.tiktok.com/@bieldooxossi/video/7709995634404756754",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE POMBAGIRA",
+    "number": 320,
+    "title": "Que cheiro de mulher, mulher de cabaré (Pombagira)",
+    "lyrics": "320 - Mas que cheiro de mulher, lelê ô\nQue cheiro de mulher, mulher de cabaré\nQue cheiro de mulher, lelê ô\nQue cheiro de mulher, de mulher de cabaré\n\nCabaré, meu cabaré\nAbre a porta, minha gente, tá chegando mais mulher\nCabaré, meu cabaré\nAbre a porta, minha gente, tá chegando mais mulher\n\nCabaré, meu cabarezinho\nMeu cabaré não se abre sozinho\nMeu cabaré, meu cabarezinho\nMeu cabaré não se abre sozinho\n\nLevanta homem, levanta mulher\nLevanta todo mundo pra fazer um cabaré\nLevanta homem, levanta mulher\nLevanta todo mundo pra fazer o cabaré\n\n(Toque: À Capela)",
+    "query": "que cheiro de mulher, mulher de cabaré (pombagira) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/10 - bruna_macumbeira - Laroyee Pombogiraa!! [7695455728588328193].mp3",
+      "channel": "bruna_macumbeira (TikTok)",
+      "author": "bruna_macumbeira",
+      "length": "0:49",
+      "sourceUrl": "https://www.tiktok.com/@bruna_macumbeira/video/7695455728588328193",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE BOIADEIRO",
+    "number": 107,
+    "title": "Tirei meu chapéu, Boiadeiro é meu pai",
+    "lyrics": "107 - Eu tirei meu chapéu\nImplorei a meu Deus\nTirei meu chapéu\nImplorei a meu Deus\n\nSeu Boiadeiro é meu pai\nFilho dele sou eu\nÊ, Boiadeiro é meu pai\nFilho dele sou eu\n\nÔ, tirei meu chapéu\nImplorei a meu Deus\nTirei meu chapéu\nImplorei a meu Deus\n\nBoiadeiro é meu pai\nFilho dele sou eu\nÊ, Boiadeiro é meu pai\nFilho dele sou eu\n\nEu tirei meu chapéu\nImplorei a meu Deus\nÔ, tirei meu chapéu\nImplorei a meu Deus\n\nÊ, Boiadeiro é meu pai\nFilho dele sou eu\nBoiadeiro é meu pai\nFilho dele sou eu\n\n(Toque: Barravento)",
+    "query": "tirei meu chapéu, boiadeiro é meu pai pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/11 - Allison - Boiadeiro é meu pai, filho dele sou eu [7677633017485135112].mp3",
+      "channel": "Allison (TikTok)",
+      "author": "Allison",
+      "length": "0:56",
+      "sourceUrl": "https://www.tiktok.com/@cantigass/video/7677633017485135112",
+      "source": "TikTok"
+    },
+    "toque": "Barravento"
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 347,
+    "title": "Me mandaram pro inferno (Exu Marabô)",
+    "lyrics": "347 - Me mandaram pro inferno\nNão tive medo de ir pra lá\nFogo que queima, defunto levanta\nMarabô não sai do lugar\nFogo que queima, defunto levanta\nMarabô não sai do lugar\n\nPega o inimigo, Seu Marabô\nPra assentar em seu alguidar\nPega o inimigo, Exu Marabô\nPra assentar em seu alguidar\n\nMe mandaram pro inferno\nNão tive medo de ir pra lá\nMe mandaram pro inferno\nNão tive medo de ir pra lá\n\nFogo que queima, defunto levanta\nMarabô não sai do lugar\nFogo que queima, defunto levanta\nMarabô não sai do lugar\n\nPega o inimigo, Exu Marabô\nPra assentar em seu alguidar\nPega o inimigo, Exu Marabô\nPra assentar em seu alguidar\n\nMe mandaram pro inferno\nNão tive medo de ir pra lá\n\n(Toque: Samba Cabula)",
+    "query": "me mandaram pro inferno (exu marabô) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/12 - Pontos de axé - pega o inimigo Exu Marabô [7707805547805953300].mp3",
+      "channel": "Pontos de axé (TikTok)",
+      "author": "Pontos de axé",
+      "length": "1:04",
+      "sourceUrl": "https://www.tiktok.com/@pontos_umbandax/video/7707805547805953300",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE BAIANO",
+    "number": 95,
+    "title": "Nesse terreiro tem Baiano feiticeiro",
+    "lyrics": "95 - Nesse terreiro tem Baiano feiticeiro [2x]\nBarravento arrochado, eu quero ver sambar ligeiro [2x]\n\nDizem que Baiano tem o pé rachado\nQuem mexe com Baiano, oi, tá doido, tá danado [2x]\n\nVem Baiano, vem, olha o balanço do mar\nVem Baiano, vem, eu quero ver você sambar [2x]\n\n(Toque: Barravento)",
+    "query": "nesse terreiro tem baiano feiticeiro pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/13 - mão de ouro - Saldando a Bahia com ele [7708039122627120405].mp3",
+      "channel": "mão de ouro (TikTok)",
+      "author": "mão de ouro",
+      "length": "0:50",
+      "sourceUrl": "https://www.tiktok.com/@_maodeouro/video/7708039122627120405",
+      "source": "TikTok"
+    },
+    "toque": "Barravento"
+  },
+  {
+    "category": "PONTOS DE OXUM",
+    "number": 28,
+    "title": "Quando eu era criança (Orô Mi Má - Oxum)",
+    "lyrics": "28 - Quando eu era criança\nMinha mãe cantava pra mim\nUma canção iorubá\nCantava pra eu dormir\nUma canção muito linda\nQue seu pai lhe ensinou\nTrazida da escravidão\nCantada por seu avô\nEra assim:\n\nOrô mi má, orô mi maió\nOrô mi maió, yabadô aieiê ô [2x]\n\nEssa canção muito antiga\nDo tempo da escravidão\nOs negros em sofrimento\nCantavam e alegravam o seu coração\nPresos naquela senzala\nDançando o ijexá\nAquela canção muito linda\nCom os versos em iorubá\nEra assim:\n\nOrô mi má, orô mi maió\nOrô mi maió, yabadô aieiê ô [2x]\n\nCantava quando era criança\nFiquei homem e não me esqueci\nAquela canção iorubá\nQue não sai de dentro de mim\nEra assim:\n\nOrô mi má, orô mi maió\nOrô mi maió, yabadô aieiê ô [2x]\n\n(Toque: Ijexá)",
+    "query": "quando eu era criança (orô mi má - oxum) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/14 - danield.oya - Ponto pra mamãe Oxum [7704700395620240658].mp3",
+      "channel": "danield.oya (TikTok)",
+      "author": "danield.oya",
+      "length": "2:08",
+      "sourceUrl": "https://www.tiktok.com/@danield.oya/video/7704700395620240658",
+      "source": "TikTok"
+    },
+    "toque": "Ijexá"
+  },
+  {
+    "category": "PONTOS DE POMBAGIRA",
+    "number": 321,
+    "title": "O seu sorriso afastou meus inimigos (Maria Padilha)",
+    "lyrics": "321 - O seu sorriso afastou meus inimigos\nSua palavra retomou a minha fé\nA sua luz iluminou os meus caminhos\nE a boa sorte que me deu foi essa mulher\n\nAê, aê, aê, aê\nA Rosa Negra só trabalha pra vencer\nAê, aê, aê, aê\nMaria Padilha só trabalha pra vencer\n\nLaroyê!",
+    "query": "o seu sorriso afastou meus inimigos (maria padilha) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/15 - leobatucaria - Contrate Léo Batucaria pra tocar e cantar no seu [7701150873992432903].mp3",
+      "channel": "leobatucaria (TikTok)",
+      "author": "leobatucaria",
+      "length": "0:36",
+      "sourceUrl": "https://www.tiktok.com/@leobatucaria/video/7701150873992432903",
+      "source": "TikTok"
+    },
+    "toque": ""
+  },
+  {
+    "category": "PONTOS DE POMBAGIRA",
+    "number": 322,
+    "title": "Ô moço, ô moça (Rainha das Sete Encruzilhadas)",
+    "lyrics": "322 - Ô moço, ô moça\nNão adianta você me dar uma rosa [2x]\n\nEla é Rainha, ela é das Sete Encruzilhadas\nOu você me dá sete, ou você não me dá nada [2x]\n\n(Toque: À Capela)",
+    "query": "ô moço, ô moça (rainha das sete encruzilhadas) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/16 - Allison - ela é rainha ela é das sete encruzilhadas [7706219346376264967].mp3",
+      "channel": "Allison (TikTok)",
+      "author": "Allison",
+      "length": "0:33",
+      "sourceUrl": "https://www.tiktok.com/@cantigass/video/7706219346376264967",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE MALANDRO (ZÉ PILINTRA)",
+    "number": 98,
+    "title": "Toma que o filho é seu / Malandro, você não joga pra perder",
+    "lyrics": "98 - Eu tava jogando sinuca, uma nega maluca me apareceu\nTava com filho no colo, dizendo pro povo que o filho era meu\nTava jogando sinuca, uma nega maluca me apareceu\nTava com filho no colo, dizendo pro povo que o filho era meu\n\nToma que o filho é seu\nToma que o filho é seu\nToma que o filho é seu, esse foi o presente que você me deu\nOi, toma que o filho é seu\nToma que o filho é seu\nToma que o filho é seu, esse foi o presente que você me deu\n\nMalandro\nHoje eu ando querendo falar com você\nOlha malandro\nVocê não joga pra perder\nOlha malandro\nHoje eu ando querendo falar com você\nOlha malandro\nVocê não joga pra perder\n\nÉ no jogo de ronda\nNuma mesa de sinuca, malandro\nMalandro, é você quem vai vencer\nÉ no jogo de ronda\nNuma mesa de sinuca, malandro\nMalandro, é você quem vai vencer\n\n(Toque: À Capela)",
+    "query": "toma que o filho é seu / malandro, você não joga pra perder pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/17 - amagiadaumbanda - Qual o próximo ponto [7706177256850246932].mp3",
+      "channel": "amagiadaumbanda (TikTok)",
+      "author": "amagiadaumbanda",
+      "length": "1:12",
+      "sourceUrl": "https://www.tiktok.com/@amagiadaumbanda/video/7706177256850246932",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE MALANDRO (ZÉ PILINTRA)",
+    "number": 99,
+    "title": "A mulher de Zé Pilintra (Colete sem manga não dá paletó)",
+    "lyrics": "99 - Ô, a mulher de Zé Pilintra teve dois Zé Pilintrinha\nA mulher de Zé Pilintra teve dois Zé Pilintrinha\nUm tinha duas cabeças, o outro nem cabeça tinha\nUm tinha duas cabeças, o outro nem cabeça tinha\n\nPororó, pororó, pororó\nColete sem manga não dá paletó\nPororó, pororó, pororó\nColete sem manga não dá paletó\nEu falei pororó, pororó, pororó\nColete sem manga não dá paletó, falei\nPororó, pororó, pororó\nColete sem manga não dá paletó\n\n(Toque: Samba)",
+    "query": "a mulher de zé pilintra (colete sem manga não dá paletó) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/18 - pontos de umbanda - RAIZ SEU ZÉ [7703616179025448199].mp3",
+      "channel": "pontos de umbanda (TikTok)",
+      "author": "pontos de umbanda",
+      "length": "0:33",
+      "sourceUrl": "https://www.tiktok.com/@raridadesumbanda/video/7703616179025448199",
+      "source": "TikTok"
+    },
+    "toque": "Samba"
+  },
+  {
+    "category": "PONTOS DE POMBAGIRA",
+    "number": 323,
+    "title": "Seu caixão é de veludo (Sete Saias)",
+    "lyrics": "323 - Seu caixão é de veludo\nTodo enfeitado de fita\nTem também a sua saia\nQue é a coisa mais bonita\n\nUma por cima da outra\nEm cada uma um mistério\nQuando rodam todas juntas\nEstremece o cemitério\n\nAh, Sete Saias\nNão é de brincadeira\nQuando roda a sua saia\nGargalhando a noite inteira\n\nSeu caixão é de veludo\nTodo enfeitado de fita\nTem também a sua saia\nQue é a coisa mais bonita\n\nUma por cima da outra\nEm cada uma um mistério\nQuando rodam todas juntas\nEstremece o cemitério\n\nAh, Sete Saias\nNão tá de brincadeira\nQuando roda a sua saia\nGargalhando a noite inteira\n\nÔ, Sete Saias\nNão é de brincadeira\nQuando roda as suas saias\nGargalhando a noite inteira\n\n(Toque: À Capela)",
+    "query": "seu caixão é de veludo (sete saias) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/19 - maju.wav - PRIMEIRO PONTO PRA DONA SETE NO CANAL [7683910733163236629].mp3",
+      "channel": "maju.wav (TikTok)",
+      "author": "maju.wav",
+      "length": "0:59",
+      "sourceUrl": "https://www.tiktok.com/@maju.wav/video/7683910733163236629",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE MALANDRO (ZÉ PILINTRA)",
+    "number": 100,
+    "title": "Joguei limão pro alto / Tava na Central do Brasil",
+    "lyrics": "100 - Joguei limão pro alto e aparei no canivete\nEm conversa de malandro, otário não se mete\nEu joguei limão pro alto e aparei no canivete\nEm conversa de malandro, otário não se mete\n\nJoguei limão na água, de pesado foi ao fundo\nTirei carteira de malandro e profissão de vagabundo\nJoguei meu limão na água, de pesado foi ao fundo\nTirei carteira de malandro e profissão de vagabundo\n\nTava na Central do Brasil\nA polícia chegou, me deu um tapa e todo mundo viu\nMas eu tava\nTava na Central do Brasil\nA polícia chegou, me deu um tapa e todo mundo viu\n\nÔ seu polícia, eu sou trabalhador\nO dinheiro que eu ganho não dá pra sair com a mulher do senhor\nÔ seu polícia, eu sou trabalhador\nO dinheiro que eu ganho não dá pra sair com a mulher do senhor\n\n(Toque: Samba)",
+    "query": "joguei limão pro alto / tava na central do brasil pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/20 - axé_no_sagrado - zépilintra umbanda entidades [7705955006649814292].mp3",
+      "channel": "axé_no_sagrado (TikTok)",
+      "author": "axé_no_sagrado",
+      "length": "1:01",
+      "sourceUrl": "https://www.tiktok.com/@ax_no_sagrado/photo/7705955006649814292",
+      "source": "TikTok"
+    },
+    "toque": "Samba"
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 348,
+    "title": "Casa de lei não é pra brincar",
+    "lyrics": "348 - Casa de lei não é pra brincar\nCasa de lei não é pra brincar\nAqui reina Tranca Ruas\nMarabô e Abará\nAqui reina Tranca Ruas\nMarabô e Abará\n\nCasa de lei não é pra brincar\nCasa de lei não é pra brincar\nAqui reina Exu Maré\nMarabô e Abará\nAqui reina Exu Maré\nMarabô e Abará\n\nCasa de lei não é pra brincar\nCasa de lei não é pra brincar\nAqui reina Exu Corcunda\nMarabô e Abará\nAqui reina Exu Corcunda\nMarabô e Abará",
+    "query": "casa de lei não é pra brincar pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/21 - mão de ouro - respeito [7705444028896005396].mp3",
+      "channel": "mão de ouro (TikTok)",
+      "author": "mão de ouro",
+      "length": "1:03",
+      "sourceUrl": "https://www.tiktok.com/@_maodeouro/video/7705444028896005396",
+      "source": "TikTok"
+    },
+    "toque": ""
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 349,
+    "title": "Fizeram uma macumba pra me derrubar",
+    "lyrics": "349 - Fizeram uma macumba\nMas ó macumba pra me derrubar\nMas eu não tenho medo\nPra que ter medo, eu também sou de lá\n\nSou pau de aroeira\nE essa aroeira não vai quebrar\nQuem me trouxe a macumba\nEu cortei o chifre e mandei vazar\n\n(Toque: À Capela)",
+    "query": "fizeram uma macumba pra me derrubar pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/22 - maracaipetyesu - Segue pra mais pontos [7686056581800430866].mp3",
+      "channel": "maracaipetyesu (TikTok)",
+      "author": "maracaipetyesu",
+      "length": "0:15",
+      "sourceUrl": "https://www.tiktok.com/@maracaipetyesu/video/7686056581800430866",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE MALANDRO (ZÉ PILINTRA)",
+    "number": 101,
+    "title": "Se quiser que eu cante bem / Joguei limão pro alto (Zé Pilintra)",
+    "lyrics": "101 - Ê, se quiser que eu cante bem\nMe prenda na gaiola\nSe quiser que eu cante bem\nMe prenda na gaiola\n\nOi, me dê água pelo bico\nE cachaça de hora em hora\nMe dê água pelo bico\nE cachaça de hora em hora\n\nÊ, quando eu morrer\nMe enterre numa cova funda\nQuando eu morrer\nMe enterre numa cova funda\n\nMas deixa meus braços pra fora\nSó pra eu tocar macumba\nDeixa meus braços pra fora\nSó pra eu tocar macumba\n\nÔ mundo, viva Deus, viva Deus\nÔ mundo, salve Zé, viva Deus\nÔ mundo, viva Deus, viva Deus\nÔ mundo, salve Zé\n\nÊ, eu joguei limão pro alto\nE aparei no canivete\nJoguei limão pro alto\nE aparei no canivete\n\nMas em conversa de malandro\nOtário não se mete\nMas em conversa de malandro\nOtário não se mete\n\nÊ, se quiser me ver\nVá lá no cabaré\nSe quiser me ver\nVai lá no cabaré\n\nEu tô sentado é numa mesa\nRodeado de mulher\nEu tô sentado é numa mesa\nRodeado de mulher\n\n(Toque: Samba)",
+    "query": "se quiser que eu cante bem / joguei limão pro alto (zé pilintra) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/23 - Paulo Ogã - A pedido de vocês, demorou mas chegou [7703776773263084820].mp3",
+      "channel": "Paulo Ogã (TikTok)",
+      "author": "Paulo Ogã",
+      "length": "1:08",
+      "sourceUrl": "https://www.tiktok.com/@pauloogan/video/7703776773263084820",
+      "source": "TikTok"
+    },
+    "toque": "Samba"
+  },
+  {
+    "category": "PONTOS DE CABOCLOS",
+    "number": 326,
+    "title": "A mata tava fechada, Oxalá mandou abrir",
+    "lyrics": "326 - A mata tava fechada\nOxalá mandou abrir\nQuem tem sangue de Caboclo\nQuero ver pisar aqui\n\nA mata tava fechada\nOxalá mandou abrir\nQuem tem sangue de Caboclo\nQuero ver pisar aqui\n\nCaboclo é, Caboclo é [2x]\nCaboclo é a luz da mata, é [2x]\n\nA mata tava fechada\nOxalá mandou abrir\nQuem tem sangue de Caboclo\nQuero ver pisar aqui\n\n(Toque: Samba Cabula)",
+    "query": "a mata tava fechada, oxalá mandou abrir pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/24 - amagiadaumbanda - Qual o próximo ponto [7702099183351811348].mp3",
+      "channel": "amagiadaumbanda (TikTok)",
+      "author": "amagiadaumbanda",
+      "length": "0:37",
+      "sourceUrl": "https://www.tiktok.com/@amagiadaumbanda/video/7702099183351811348",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 350,
+    "title": "Escuto ao longe uma gargalhada (Exu Marabô)",
+    "lyrics": "350 - Escuto ao longe uma gargalhada\nNa madrugada o galo cantou\nEle é o homem da encruzilhada\nQuem vem chegando é Seu Marabô\n\nA sua capa é que me protege\nCom os seus olhos eu vou caminhar\nE o feitiço que no meu caminho aparecer\nSeu Marabô é quem vai desmanchar\n\nA lua brilha clareando a Umbanda\nA noite fria ele vai aquecer\nCom seu tridente ele firma seu ponto\nSeu Marabô, Exu, a Laroyê [2x]\n\n(Toque: Samba)",
+    "query": "escuto ao longe uma gargalhada (exu marabô) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/25 - Feh - EXU MARABÔ Um breve relato sobre Exu Marabô [7683949358882000135].mp3",
+      "channel": "Feh (TikTok)",
+      "author": "Feh",
+      "length": "0:47",
+      "sourceUrl": "https://www.tiktok.com/@achadosda_feh/video/7683949358882000135",
+      "source": "TikTok"
+    },
+    "toque": "Samba"
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 351,
+    "title": "A sua casa não tem parede / Macumba sem Exu não existe",
+    "lyrics": "351 - Laroyê Exu, Exu é Mojubá!\n\nA sua casa não tem parede\nNão tem janela e não tem nada [2x]\n\nAonde é, aonde é que Exu mora?\nExu mora lá na encruzilhada [2x]\n\nHá quanto tempo não escuto um Laroyê\nHá quanto tempo não escuto um Mojubá [2x]\n\nLaroyê, Mojubá\nLaroyê, Mojubá\nLaroyê, Mojubá\nLaroyê, Mojubá\n\nMacumba sem Exu não existe\nMacumba sem Exu não há [2x]\n\nProcura uma vela acesa\nIgual Exu Pimenta ninguém vai encontrar [2x]\n\n(Toque: Samba Cabula)",
+    "query": "a sua casa não tem parede / macumba sem exu não existe pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/26 - mão de ouro - Laroye exu [7689121618970512661].mp3",
+      "channel": "mão de ouro (TikTok)",
+      "author": "mão de ouro",
+      "length": "1:29",
+      "sourceUrl": "https://www.tiktok.com/@_maodeouro/video/7689121618970512661",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 352,
+    "title": "No portão do cemitério, Exu Caveira é o maior",
+    "lyrics": "352 - Ê, no portão do cemitério, Exu Caveira é o maior\nNo portão do cemitério, Exu Caveira é o maior\nEle não tem pena, ele não tem dó [2x]\n\nÊ, no portão do cemitério, Exu Caveira é assim\nNo portão do cemitério, Exu Caveira é assim\nEle não tem dó, ele é ruim [2x]\n\nÊ, no portão do cemitério, Exu Caveira é o maior\nNo portão do cemitério, Exu Caveira é o maior\nEle não tem carne, ele é osso só [2x]\n\n(Toque: Samba Cabula)",
+    "query": "no portão do cemitério, exu caveira é o maior pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/27 - Yago de Oxóssi - Laroye exu caveira [7697031368462601473].mp3",
+      "channel": "Yago de Oxóssi (TikTok)",
+      "author": "Yago de Oxóssi",
+      "length": "0:34",
+      "sourceUrl": "https://www.tiktok.com/@yagode.oxossi/video/7697031368462601473",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE POMBAGIRA",
+    "number": 324,
+    "title": "Eu nunca vi marimbondo fazer mel",
+    "lyrics": "324 - Eu nunca vi um marimbondo fazer mel\nEu nunca vi marimbondo fazer mel\nAi, cachaça que mata o homem\nNão pode matar mulher\nA cachaça que mata o homem\nNão pode matar mulher\n\nEu nunca vi um marimbondo fazer mel\nEu nunca vi marimbondo fazer mel\nAi, cachaça que mata o homem\nNão pode matar mulher\nA cachaça que mata o homem\nNão pode matar mulher\n\nEu nunca vi um marimbondo fazer mel\nEu nunca vi marimbondo fazer mel\nAi, cachaça que mata o homem\nNão pode matar mulher\nA cachaça que mata o homem\nNão pode matar mulher\n\n(Toque: Samba Cabula)",
+    "query": "eu nunca vi marimbondo fazer mel pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/28 - AxéNaVoz - umbanda axé macumba exu pombogira [7690583126812183816].mp3",
+      "channel": "AxéNaVoz (TikTok)",
+      "author": "AxéNaVoz",
+      "length": "0:54",
+      "sourceUrl": "https://www.tiktok.com/@axenavoz3/photo/7690583126812183816",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE POMBAGIRA",
+    "number": 325,
+    "title": "Estou sentindo falta de um sorriso (Pombagira Menina)",
+    "lyrics": "325 - Estou sentindo falta de um sorriso\nQue falta está fazendo aquele olhar\nSão belezas de uma Pombagira\nEncantadora que tem nome de Menina\n\n(Toque: À Capela)",
+    "query": "estou sentindo falta de um sorriso (pombagira menina) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/29a - lari - Pombogira Menina (Estou sentindo falta de um sorriso) [7683619831454731528].mp3",
+      "channel": "lari (TikTok)",
+      "author": "lari",
+      "length": "0:18",
+      "sourceUrl": "https://www.tiktok.com/@larissa.tac/video/7683619831454731528",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 353,
+    "title": "Oxóssi brinca com ofá (Exu Tiriri)",
+    "lyrics": "353 - Oxóssi brinca com ofá\nOxum brinca com íris [2x]\n\nMas quem quiser brincar com fogo\nÉ só chamar Exu Tiriri\n\n(Toque: À Capela)",
+    "query": "oxóssi brinca com ofá (exu tiriri) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/29b - lari - Exu Tiriri (Oxossi brinca com ofa) [7683619831454731528].mp3",
+      "channel": "lari (TikTok)",
+      "author": "lari",
+      "length": "0:20",
+      "sourceUrl": "https://www.tiktok.com/@larissa.tac/video/7683619831454731528",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE MALANDRO (ZÉ PILINTRA)",
+    "number": 102,
+    "title": "Joguei meu baralho no mar (Malandro)",
+    "lyrics": "102 - Joguei meu baralho no mar\nMergulhei, fui lá no fundo [2x]\n\nTirei carta de malandro\nOi, profissão de vagabundo\nTirei carta de malandro\nÔ, profissão de vagabundo\n\n(Toque: À Capela)",
+    "query": "joguei meu baralho no mar (malandro) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/29c - lari - Malandro (Joguei meu baralho no mar) [7683619831454731528].mp3",
+      "channel": "lari (TikTok)",
+      "author": "lari",
+      "length": "0:19",
+      "sourceUrl": "https://www.tiktok.com/@larissa.tac/video/7683619831454731528",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE MALANDRO (ZÉ PILINTRA)",
+    "number": 103,
+    "title": "Se quiser me ver, vai lá no cabaré (Malandro)",
+    "lyrics": "103 - Se quiser me ver\nVai lá no cabaré [2x]\n\nSentado na mesa\nRodeado de mulher [2x]\n\n(Toque: À Capela)",
+    "query": "se quiser me ver, vai lá no cabaré (malandro) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/29d - lari - Malandro Maria Navalha (Vai la no cabare) [7683619831454731528].mp3",
+      "channel": "lari (TikTok)",
+      "author": "lari",
+      "length": "0:16",
+      "sourceUrl": "https://www.tiktok.com/@larissa.tac/video/7683619831454731528",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 354,
+    "title": "Apaga a luz, acende a vela / Ê Ganga (Exu e Pombagira)",
+    "lyrics": "354 - Laroyê Exu! (Laroyê!)\nLaroyê Exu! (Laroyê!)\n\nApaga a luz, acende a vela\nQue a magia vai começar [2x]\n\nApaga a luz, acende a vela\nQue a magia vai começar [2x]\n\nÊ, agora eu quero ver!\nAgora eu quero ver!\n\nÊ Ganga, ê Ganga\nÔ, roda a saia de ganga [2x]\nÊ Ganga, ê Ganga\nÔ, roda a saia de ganga [2x]\n\n(Toque: Barravento)",
+    "query": "apaga a luz, acende a vela / ê ganga (exu e pombagira) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/30 - Macumbacriativo - Esse é a melhor sequência de ponto pra chamar Exú e [7683554539890412807].mp3",
+      "channel": "Macumbacriativo (TikTok)",
+      "author": "Macumbacriativo",
+      "length": "0:56",
+      "sourceUrl": "https://www.tiktok.com/@macumbacriativo/video/7683554539890412807",
+      "source": "TikTok"
+    },
+    "toque": "Barravento"
+  },
+  {
+    "category": "PONTOS DE POMBAGIRA",
+    "number": 326,
+    "title": "Papagaio tá cansado / Quem ama não faz assim",
+    "lyrics": "326 - Ê, papagaio tá cansado\nDe bater o bico na lama\nPapagaio tá cansado\nDe bater bico na lama\nAh, eu também já tô cansado\nDe amar quem não me ama [2x]\n\nVocê que diz que me ama\nQuem ama não faz assim [2x]\nFala mal de mim para os outros\nFala mal dos outros pra mim\nQuem ama não faz assim\n\n(Toque: Samba Cabula)",
+    "query": "papagaio tá cansado / quem ama não faz assim pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/31 - maredeaxe - fyp foryoupage macumbaprairprofy umbanda quimbanda [7700761377907985684].mp3",
+      "channel": "maredeaxe (TikTok)",
+      "author": "maredeaxe",
+      "length": "1:09",
+      "sourceUrl": "https://www.tiktok.com/@maredeaxe/video/7700761377907985684",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE POMBAGIRA",
+    "number": 327,
+    "title": "Pombagira Feiticeira, coroada no Balé",
+    "lyrics": "327 - À meia-noite no portão bate palma\nAs almas correm para ver quem é [2x]\n\nTava sentada numa catacumba velha\nPombagira Feiticeira, coroada no Balé [2x]\n\nÉ no Balé, é no Balé\nPombagira Feiticeira, coroada no Balé\n\n(Toque: Congo)",
+    "query": "pombagira feiticeira, coroada no balé pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/32 - véu da lua - pombo gira feiticeira coroada no balé [7700737560930290965].mp3",
+      "channel": "véu da lua (TikTok)",
+      "author": "véu da lua",
+      "length": "0:34",
+      "sourceUrl": "https://www.tiktok.com/@veudalua777/video/7700737560930290965",
+      "source": "TikTok"
+    },
+    "toque": "Congo"
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 355,
+    "title": "Me mandaram pro inferno (Exu Marabô)",
+    "lyrics": "355 - Ôi, me mandaram pro inferno\nNão tive medo de ir pra lá\nMe mandaram pro inferno\nNão tive medo de ir pra lá\n\nFogo que queima, defunto levanta\nMarabô nem sai do lugar [2x]\n\nPega o inimigo, Exu Marabô\nPra sentar no seu alguidar [2x]\n\n(Toque: Samba)",
+    "query": "me mandaram pro inferno (exu marabô) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/33a - leobatucaria - Exu Marabo (Me mandaram pro inferno) [7698141088531352848].mp3",
+      "channel": "leobatucaria (TikTok)",
+      "author": "leobatucaria",
+      "length": "0:30",
+      "sourceUrl": "https://www.tiktok.com/@leobatucaria/video/7698141088531352848",
+      "source": "TikTok"
+    },
+    "toque": "Samba"
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 356,
+    "title": "Marabô (Hoje eu vou pegar o meu garfo)",
+    "lyrics": "356 - Marabô, Marabô, Marabô\nÊ Marabô, Marabô, Marabô\n\nHoje eu vou pegar o meu garfo\nPra furar língua de falador [2x]\n\n(Toque: Samba Cabula)",
+    "query": "marabô (hoje eu vou pegar o meu garfo) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/33b - leobatucaria - Exu Marabo (Hoje eu vou pegar o meu garfo) [7698141088531352848].mp3",
+      "channel": "leobatucaria (TikTok)",
+      "author": "leobatucaria",
+      "length": "0:19",
+      "sourceUrl": "https://www.tiktok.com/@leobatucaria/video/7698141088531352848",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE BOIADEIRO",
+    "number": 108,
+    "title": "Firmei meu ponto na porteira do curral",
+    "lyrics": "108 - Firmei meu ponto na porteira do curral\nJoguei meu laço e peguei meu alazão\nGibão de couro é perfume da Jurema\nÉ na Jurema que eu busco proteção\n\nGibão de couro é perfume da Jurema\nÉ na Jurema que eu busco proteção\nÉ na Jurema que eu busco proteção\n\nXetruá! Ê boi, ê boi, ê boi!\n\n(Toque: À Capela)",
+    "query": "firmei meu ponto na porteira do curral pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/34 - Thaís D'Dona Menina - Firmei meu ponto na porteira do curral Xetruá, seu [7683657061132995861].mp3",
+      "channel": "Thaís D'Dona Menina (TikTok)",
+      "author": "Thaís D'Dona Menina",
+      "length": "0:33",
+      "sourceUrl": "https://www.tiktok.com/@thaisdedonamenina/video/7683657061132995861",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE BOIADEIRO",
+    "number": 109,
+    "title": "Meu laço é forte, menino, segura o boi",
+    "lyrics": "109 - Meu laço é forte, menino, segura o boi\nNão tem caminhos que Boiadeiro não foi [2x]\n\nChapéu de couro e o meu laço eu não largo\nA minha vida sempre foi tocar o gado [2x]\n\nMeu laço é forte, menino, segura o boi\nNão tem caminhos que Boiadeiro não foi [2x]\n\nXetruá, Seu Boiadeiro! Salve a tua força! Ê boi!\n\n(Toque: À Capela)",
+    "query": "meu laço é forte, menino, segura o boi pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/35 - Thaís D'Dona Menina - Não tem caminhos que boiadeiro não foi [7681064210696064277].mp3",
+      "channel": "Thaís D'Dona Menina (TikTok)",
+      "author": "Thaís D'Dona Menina",
+      "length": "0:52",
+      "sourceUrl": "https://www.tiktok.com/@thaisdedonamenina/video/7681064210696064277",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE BOIADEIRO",
+    "number": 110,
+    "title": "Se você não anda, deixa meu cavalo andar",
+    "lyrics": "110 - Ei, se você não anda, deixa meu cavalo andar\nÔ, se você não anda, deixa meu cavalo andar [2x]\n\nDeixa, deixa, deixa meu cavalo andar\nÔ deixa, deixa, deixa meu cavalo andar [2x]",
+    "query": "se você não anda, deixa meu cavalo andar pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/36 - Pontos Raizz - xêtrua seu boiadeiro [7674361818659196178].mp3",
+      "channel": "Pontos Raizz (TikTok)",
+      "author": "Pontos Raizz",
+      "length": "0:35",
+      "sourceUrl": "https://www.tiktok.com/@pontosraizz/video/7674361818659196178",
+      "source": "TikTok"
+    },
+    "toque": ""
+  },
+  {
+    "category": "PONTOS DE BOIADEIRO",
+    "number": 111,
+    "title": "Me chamam de boiadeiro, boiadeiro eu não sou não",
+    "lyrics": "111 - Ê, me chamam de boiadeiro\nBoiadeiro eu não sou não\nMe chamam de boiadeiro\nBoiadeiro eu não sou não\nEu sou laçador de gado\nBoiadeiro é meu patrão\nEu sou laçador de gado\nBoiadeiro é meu patrão\n\nMe chamam de boiadeiro\nBoiadeiro eu não sou não\nMe chamam de boiadeiro\nBoiadeiro eu não sou não\nMas eu sou laçador de gado\nBoiadeiro é meu patrão\nEu sou laçador de gado\nBoiadeiro é meu patrão\n\n(Toque: Samba Cabula)",
+    "query": "me chamam de boiadeiro, boiadeiro eu não sou não pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/37 - Ilma Gonçalves de Araújo [7631488233628536085].mp3",
+      "channel": "Ilma Gonçalves de Araújo (TikTok)",
+      "author": "Ilma Gonçalves de Araújo",
+      "length": "0:39",
+      "sourceUrl": "https://www.tiktok.com/@ilma.gonalves.de31/video/7631488233628536085",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE BOIADEIRO",
+    "number": 112,
+    "title": "Minha boiada é de trinta e um",
+    "lyrics": "112 - Ê, a minha boiada é de trinta e um\nMinha boiada é de trinta e um\nMas só vieram trinta, tá faltando um\nMas só vieram trinta, tá faltando um\n\nÊ, minha boiada é de trinta e um\nMinha boiada é de trinta e um\nMas só vieram trinta, tá faltando um\nMas só vieram trinta, tá faltando um\n\n(Toque: Barravento)",
+    "query": "minha boiada é de trinta e um pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/38 - Caminhos de orixá - Boiadeiro! [7417877512837008646].mp3",
+      "channel": "Caminhos de orixá (TikTok)",
+      "author": "Caminhos de orixá",
+      "length": "1:00",
+      "sourceUrl": "https://www.tiktok.com/@caminhos.de.orixa/video/7417877512837008646",
+      "source": "TikTok"
+    },
+    "toque": "Barravento"
+  },
+  {
+    "category": "PONTOS DE BOIADEIRO",
+    "number": 113,
+    "title": "Acendi uma vela por detrás da bananeira",
+    "lyrics": "113 - Acendi uma vela por detrás da bananeira\nDe repente pegou fogo e depois virou fogueira\n\nTá, tá, tá faltando boi\nTá, tá, tá faltando boi\nÔ tá, tá, tá faltando boi\nTá, tá, tá faltando boi\n\nÊ, acendi uma vela por detrás da bananeira\nDe repente pegou fogo e depois virou fogueira\n\nTá, tá, tá faltando boi\nÔ tá, tá, tá faltando boi\nTá, tá, tá faltando boi\nÔ tá, tá, tá faltando boi\n\nÊ, acendi uma vela por detrás da bananeira\nDe repente pegou fogo e depois virou fogueira\n\nTá, tá, tá faltando boi\nTá, tá, tá faltando boi\nÔ tá, tá, tá faltando boi\nTá, tá, tá faltando boi\n\nÊ, acendi uma vela por detrás da bananeira\nDe repente pegou fogo e depois virou fogueira\n\nTá, tá, tá faltando boi\nÔ tá, tá, tá faltando boi\nTá, tá, tá faltando boi\nÔ tá, tá, tá faltando boi\n\n(Toque: Barravento)",
+    "query": "acendi uma vela por detrás da bananeira pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/39 - Patrik na Voz - Ponto de boiadeiro toque barravento [7569250065496165633].mp3",
+      "channel": "Patrik na Voz (TikTok)",
+      "author": "Patrik na Voz",
+      "length": "1:08",
+      "sourceUrl": "https://www.tiktok.com/@tambordomeupovo/video/7569250065496165633",
+      "source": "TikTok"
+    },
+    "toque": "Barravento"
+  },
+  {
+    "category": "PONTOS DE BOIADEIRO",
+    "number": 114,
+    "title": "Seu Boiadeiro, por aqui choveu",
+    "lyrics": "114 - Seu Boiadeiro, por aqui choveu\nChoveu que água rolou\nFoi tanta água que meu boi bebeu\nFoi tanta água que meu boi nadou\nFoi tanta água que meu boi bebeu\nFoi tanta água que meu boi nadou\n\nSeu Boiadeiro, por aqui choveu\nChoveu que água rolou\nSeu Boiadeiro, por aqui choveu\nChoveu que água rolou\nFoi tanta água que meu boi bebeu\nFoi tanta água que meu boi nadou\nFoi tanta água que meu boi bebeu\nFoi tanta água que meu boi nadou\n\n(Toque: À Capela)",
+    "query": "seu boiadeiro, por aqui choveu pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/40 - Filhos de Oxóssi - Xetruá Boiadeiro! [7427229387512106282].mp3",
+      "channel": "Filhos de Oxóssi (TikTok)",
+      "author": "Filhos de Oxóssi",
+      "length": "1:00",
+      "sourceUrl": "https://www.tiktok.com/@filhosdeoxossi1/video/7427229387512106282",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE BOIADEIRO",
+    "number": 115,
+    "title": "Boiadeiro, eu vim aqui lhe visitar",
+    "lyrics": "115 - Boiadeiro, Boiadeiro\nEu vim aqui lhe visitar\nEu vim de longe, vim da boiada\nFoi Jesus Cristo mandou chamar\nEu vim de longe, vim da boiada\nFoi Jesus Cristo mandou chamar\n\nE no tempo da minha infância\nA minha mãe me abandonou\nNão tenho pai, não tenho mãe\nFoi Jesus Cristo quem me criou\nNão tenho pai, não tenho mãe\nFoi Jesus Cristo quem me criou\n\nXetruá, seu Boiadeiro!\n\n(Toque: À Capela)",
+    "query": "boiadeiro, eu vim aqui lhe visitar pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/41 - Matheus curimbeiro cortes - ponto para boiadeiro vim aqui lhe visitar [7623655907292990741].mp3",
+      "channel": "Matheus curimbeiro cortes (TikTok)",
+      "author": "Matheus curimbeiro cortes",
+      "length": "0:55",
+      "sourceUrl": "https://www.tiktok.com/@cortesdocurimbeiro/video/7623655907292990741",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE BOIADEIRO",
+    "number": 116,
+    "title": "Eu atirei, ninguém viu / Abre-te campestre (Boiadeiro)",
+    "lyrics": "116 - Eu atirei\nEu atirei, ninguém viu\nSeu Boiadeiro é quem sabe\nAonde a flecha caiu\nEu atirei [2x]\n\nÊ, abre-te campestre que eu quero passar\nQuero ver meu gado aonde ele está\nAbre-te campestre que eu quero passar\nQuero ver meu gado aonde ele está\n\n(Toque: Samba Cabula)",
+    "query": "eu atirei, ninguém viu / abre-te campestre (boiadeiro) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/42 - Cria_do_Zé - umbanda boiadeiros xetrua xetromarrumbaxêtro [7303185482987408646].mp3",
+      "channel": "Cria_do_Zé (TikTok)",
+      "author": "Cria_do_Zé",
+      "length": "1:29",
+      "sourceUrl": "https://www.tiktok.com/@cria_do_ze/video/7303185482987408646",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE BOIADEIRO",
+    "number": 117,
+    "title": "O meu boi tava dormindo (Boiadeiro)",
+    "lyrics": "117 - O meu boi tava dormindo, Santo Antônio mandou chamar [2x]\nÔ, levanta esse boi e bota ele pra trabalhar\nLevanta esse boi e bota ele pra trabalhar\n\nÊ, ó meu boi aê, deixa ele passar\nÓ meu boi aê, deixa ele passar\nÔ, ó meu boi aê, deixa ele passar\nOi, Santo Antônio mandou chamar, bota ele pra trabalhar\nMas Santo Antônio mandou chamar\nBota ele pra trabalhar\n\nÉ que o meu boi tava dormindo, Santo Antônio mandou chamar\nO meu boi tava dormindo, Santo Antônio mandou chamar\nE levanta esse boi e bota ele pra trabalhar\nLevanta esse boi e bota ele pra trabalhar\n\n(Toque: Samba Cabula)",
+    "query": "o meu boi tava dormindo (boiadeiro) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/43 - gr.guiasof - O meu boi tava dormindo Voz diory_axe [7616864942771260693].mp3",
+      "channel": "gr.guiasof (TikTok)",
+      "author": "gr.guiasof",
+      "length": "1:00",
+      "sourceUrl": "https://www.tiktok.com/@gr.guiasof/video/7616864942771260693",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE BOIADEIRO",
+    "number": 118,
+    "title": "Boiada boa, boiada de São Vicente (Boiadeiro)",
+    "lyrics": "118 - Boiada boa, boiada de São Vicente\nEu não vi uma boiada que perdeu o boi de frente\n\nÊ cá, cá, cá\nVem cá, meu boi\nCá, cá, cá\nNessa boiada falta um boi [2x]\n\n(Toque: Samba Cabula)",
+    "query": "boiada boa, boiada de são vicente (boiadeiro) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/44 - axequefala - Esse ponto [7658059677221063944].mp3",
+      "channel": "axequefala (TikTok)",
+      "author": "axequefala",
+      "length": "0:29",
+      "sourceUrl": "https://www.tiktok.com/@axequefala/video/7658059677221063944",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE BOIADEIRO",
+    "number": 119,
+    "title": "Subi o morro, desci a serra (Boiadeiro)",
+    "lyrics": "119 - Subi o morro, desci a serra\nSó pra chamar Boiadeiro aqui em terra [2x]\n\nSubi o morro, desci a serra\nSó pra chamar Boiadeiro aqui em terra [2x]\n\n(Toque: Samba Cabula)",
+    "query": "subi o morro, desci a serra (boiadeiro) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/45 - Magias Africanas - Xetruá seu boiadeiro! Subi o morro, desci a serra [7470047739645119799].mp3",
+      "channel": "Magias Africanas (TikTok)",
+      "author": "Magias Africanas",
+      "length": "0:31",
+      "sourceUrl": "https://www.tiktok.com/@magias.africanas.br/video/7470047739645119799",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE CABOCLOS",
+    "number": 327,
+    "title": "Na mata ele é rei, sua coroa é de pena (Caboclo Rompe Mato)",
+    "lyrics": "327 - Salve o Caboclo Rompe Mato! Okê Caboclo!\n\nNa mata ele é rei, sua coroa é de pena\nSaravá Seu Rompe Mato, é guerreiro da Jurema [2x]\n\nSua lança é de lei, sua macaia ninguém manda\nRompe Mato no terreiro ajuda os filhos de Umbanda [2x]\n\nNa mata ele é rei, sua coroa é de pena\nSaravá Seu Rompe Mato, é guerreiro da Jurema [2x]\n\nSua lança é de lei, sua macaia ninguém manda\nRompe Mato no terreiro ajuda os filhos de Umbanda [2x]\n\nSalve o Caboclo Rompe Mato! Okê Caboclo!\n\n(Toque: Samba Cabula)",
+    "query": "na mata ele é rei, sua coroa é de pena (caboclo rompe mato) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/46 - Cantos de Olorum - Caboclo Rompe Mato! OkêCaboclo [7662848191867489544].mp3",
+      "channel": "Cantos de Olorum (TikTok)",
+      "author": "Cantos de Olorum",
+      "length": "1:21",
+      "sourceUrl": "https://www.tiktok.com/@cantos.de.olorum/video/7662848191867489544",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE CABOCLOS",
+    "number": 328,
+    "title": "Na sua aldeia ele é Caboclo (Rompe Mato e Arranca Toco)",
+    "lyrics": "328 - Na sua aldeia ele é Caboclo\nSeu Rompe Mato e Seu Arranca Toco [2x]\n\nNa sua aldeia, lá na Jurema\nNão se faz nada sem ordem suprema [2x]\n\n(Toque: Samba Cabula)",
+    "query": "na sua aldeia ele é caboclo (rompe mato e arranca toco) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/47 - Relicário_deAxé - rompemato okêarô arrancatoco umbanda caboclo [7680318820719824135].mp3",
+      "channel": "Relicário_deAxé (TikTok)",
+      "author": "Relicário_deAxé",
+      "length": "0:33",
+      "sourceUrl": "https://www.tiktok.com/@relicariodeaxee/video/7680318820719824135",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE CABOCLOS",
+    "number": 329,
+    "title": "Abre Caminho na Mata (Caboclo Rompe Mato)",
+    "lyrics": "329 - Galho quebra, folha cai\nNada segura quem vem pra abrir\nSaravá, Caboclo Rompe Mato\n\nEle vem rasgando a mata\nOnde ninguém quis passar\nPasso firme, peito aberto\nSem medo de se arranhar\n\nRompe Mato é decisão\nÉ ação sem vacilar\nQuando o caminho fecha tudo\nEle ensina a atravessar\n\nNão espera estrada pronta\nNem promessa de chegar\nQuem aprende com o Caboclo\nCria rota pra andar\n\nEle corta o que é obstáculo\nSem perder a direção\nPorque força sem consciência\nNão constrói libertação\n\nSe a vida travou teus passos\nE o mundo disse não\nÉ ele que vem na frente\nAbrindo mão na mão\n\nAbre caminho na mata\nRompe o que tenta parar\nCaboclo Rompe Mato\nÉ força pra avançar\n\nAbre caminho na mata\nNada fica igual\nOnde tinha bloqueio\nEle faz o natural\n\nEle ensina que coragem\nÉ ir mesmo sem garantia\nPorque quem confia demais no medo\nNunca muda a própria vida\n\nRompe Mato limpa o campo\nTira espinho, corta ilusão\nMostra que adiar decisão\nTambém é forma de prisão\n\nEle protege quem age\nCom verdade no olhar\nMas não sustenta desculpa\nDe quem não quer se mudar\n\nQuem chama Rompe Mato\nTem que estar pronto pra ver\nCair tudo que não presta\nPra algo novo crescer\n\nSe o peito quer desistir\nE a mente quer parar\nÉ ele que empurra a vida\nPra frente, pra andar\n\nAbre caminho na mata\nRompe o que tenta parar\nCaboclo Rompe Mato\nÉ força pra avançar\n\nAbre caminho na mata\nNada fica igual\nOnde tinha bloqueio\nEle faz o natural\n\nSaravá guerreiro da mata\nDa ação e da verdade\nOnde a vida tava presa\nEle cria liberdade\n\nNão é caos, é passagem\nNão é dor, é direção\nRompe Mato é o corte certo\nPra nascer transformação\n\nAbre caminho na mata\nAgora vive em mim\nCom Rompe Mato na frente\nEu chego até o fim\n\nAbre caminho na mata\nAbre a mata sem fim\nRompe Mato na frente\nEu chego até o fim",
+    "query": "abre caminho na mata (caboclo rompe mato) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/48 - Axé em Som - Abre Caminho na Mata (Caboclo Rompe Mato) [7616131064167255303].mp3",
+      "channel": "Axé em Som (TikTok)",
+      "author": "Axé em Som",
+      "length": "3:50",
+      "sourceUrl": "https://www.tiktok.com/@ax.em.som/video/7616131064167255303",
+      "source": "TikTok"
+    },
+    "toque": ""
+  },
+  {
+    "category": "PONTOS DE CABOCLOS",
+    "number": 330,
+    "title": "Ê caboclo, tô chamando, que demora é essa?",
+    "lyrics": "330 - Ê caboclo, tô chamando, que demora é essa?\nTava lá no mato atirando flecha\nMas caboclo, tô chamando, que demora é essa?\nEu tava lá no mato atirando flecha\n\nÊ caboclo, tô chamando, que demora é essa?\nTava lá no mato atirando flecha [2x]\n\nÊ caboclo, tô chamando, que demora é essa?\nTava lá no mato atirando flecha\nÊ, mas caboclo, tô chamando, que demora é essa?\nTava lá no mato atirando flecha\n\n(Toque: Barravento)",
+    "query": "ê caboclo, tô chamando, que demora é essa? pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/49 - Patrik na Voz - Ponto forte pra chamar caboclo pega fogo essa [7652459838760357136].mp3",
+      "channel": "Patrik na Voz (TikTok)",
+      "author": "Patrik na Voz",
+      "length": "0:37",
+      "sourceUrl": "https://www.tiktok.com/@tambordomeupovo/video/7652459838760357136",
+      "source": "TikTok"
+    },
+    "toque": "Barravento"
+  },
+  {
+    "category": "PONTOS DE MALANDRO (ZÉ PILINTRA)",
+    "number": 104,
+    "title": "Fui acusado de trair Maria Navalha",
+    "lyrics": "104 - Fui acusado de trair Maria Navalha\nNuma noite em plena Lapa com a Padilha do Cabaré\nMas na verdade estava no meu carteado\nMuito bem acompanhado com meus amigos de fé\n\nVoltei pra casa quando já era dia\nLá na rua já se ouvia: malandro traiu a mulher\nMas falador pode falar o que quiser\nMalandro que é malandro respeita a mulher\n\n(Toque: Samba)",
+    "query": "fui acusado de trair maria navalha pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/50 - Vozes da Encruza - Fui acusado de trair Maria Navalha! [7698922529343229205].mp3",
+      "channel": "Vozes da Encruza (TikTok)",
+      "author": "Vozes da Encruza",
+      "length": "0:38",
+      "sourceUrl": "https://www.tiktok.com/@vozesdaencruza777/video/7698922529343229205",
+      "source": "TikTok"
+    },
+    "toque": "Samba"
+  },
+  {
+    "category": "PONTOS DE BOIADEIRO",
+    "number": 120,
+    "title": "Boiada boa, boiada de São Vicente (Tchá, tchá, tchá)",
+    "lyrics": "120 - Boiada boa, boiada de São Vicente\nEu comprei uma boiada, me venderam um boi doente [2x]\n\nTchá, tchá, tchá, vem cá, meu boi\nTchá, tchá, tchá, dessa boiada falta um boi [2x]\n\nXetruá, seu Boiadeiro!\n\n(Toque: À Capela)",
+    "query": "boiada boa, boiada de são vicente (tchá, tchá, tchá) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/51 - Thaís D'Dona Menina - Tchá, tchá, tchá vem cá, meu boi [7697777396971359508].mp3",
+      "channel": "Thaís D'Dona Menina (TikTok)",
+      "author": "Thaís D'Dona Menina",
+      "length": "0:43",
+      "sourceUrl": "https://www.tiktok.com/@thaisdedonamenina/video/7697777396971359508",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 357,
+    "title": "A Padilha tem um gato (Exu Caveira)",
+    "lyrics": "357 - A Padilha tem um gato que não é de brincadeira [2x]\nMeio-dia ele é gato, meia-noite Exu Caveira [2x]\n\nA Padilha tem um gato que não é de brincadeira [2x]\nMeio-dia ele é gato, meia-noite Exu Caveira [2x]\n\n(Toque: Samba Cabula)",
+    "query": "a padilha tem um gato (exu caveira) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/52 - Rafa Cartomante - Salve os gatos pretos! Salve Maria Padilha e Exú [7698891019361848594].mp3",
+      "channel": "Rafa | Cartomante (TikTok)",
+      "author": "Rafa | Cartomante",
+      "length": "0:34",
+      "sourceUrl": "https://www.tiktok.com/@templocatacumbadasalmas/video/7698891019361848594",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE PRETO VELHO",
+    "number": 158,
+    "title": "Vovó não quer casca de coco no terreiro",
+    "lyrics": "158 - Vovó não quer casca de coco no terreiro\nVovó não quer casca de coco no terreiro\nPra não lembrar dos tempos de cativeiro\nPra não lembrar do tempo de cativeiro\n\n(Toque: À Capela)",
+    "query": "vovó não quer casca de coco no terreiro pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/53a - Ogan Renato - Preto Velho (Vovo nao quer casca de coco no terreiro) [7698862814257007892].mp3",
+      "channel": "Ogan Renato (TikTok)",
+      "author": "Ogan Renato",
+      "length": "0:14",
+      "sourceUrl": "https://www.tiktok.com/@oganrenato/video/7698862814257007892",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE CABOCLOS",
+    "number": 331,
+    "title": "Lá na mata, lá na Jurema",
+    "lyrics": "331 - Oi lá na mata, lá na Jurema\nOi lá na mata, lá na Jurema\nÉ uma lei severa, é uma lei sem pena\nUma lei severa, é uma lei sem pena\n\n(Toque: À Capela)",
+    "query": "lá na mata, lá na jurema pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/53b - Ogan Renato - Caboclo (La na mata la na Jurema) [7698862814257007892].mp3",
+      "channel": "Ogan Renato (TikTok)",
+      "author": "Ogan Renato",
+      "length": "0:14",
+      "sourceUrl": "https://www.tiktok.com/@oganrenato/video/7698862814257007892",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE BOIADEIRO",
+    "number": 121,
+    "title": "Seu Boiadeiro não tem medo de nada",
+    "lyrics": "121 - Seu Boiadeiro não tem medo de nada\nSeu Boiadeiro é um amigo meu\nSeu Boiadeiro não tem medo de nada\nSeu Boiadeiro é um amigo meu\n\nCavalo meu, cavalo meu\nCavalo meu que corre mais eu\nCavalo meu, cavalo meu\nCavalo meu que corre mais eu\n\n(Toque: À Capela)",
+    "query": "seu boiadeiro não tem medo de nada pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/53c - Ogan Renato - Boiadeiro (Seu Boiadeiro nao tem medo de nada) [7698862814257007892].mp3",
+      "channel": "Ogan Renato (TikTok)",
+      "author": "Ogan Renato",
+      "length": "0:22",
+      "sourceUrl": "https://www.tiktok.com/@oganrenato/video/7698862814257007892",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE BAIANO",
+    "number": 96,
+    "title": "A bananeira que eu plantei à meia-noite",
+    "lyrics": "96 - A bananeira que eu plantei à meia-noite\nEla deu cacho aqui nesse terreiro\nA bananeira que eu plantei à meia-noite\nEla deu cacho aqui nesse terreiro\n\nAi, quero ver esse cabra teimoso\nQue risca ponto e diz que é feiticeiro\nEu quero ver esse cabra teimoso\nQue risca ponto e diz que é feiticeiro\n\n(Toque: À Capela)",
+    "query": "a bananeira que eu plantei à meia-noite pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/53d - Ogan Renato - Baiano (A bananeira que eu plantei a meia-noite) [7698862814257007892].mp3",
+      "channel": "Ogan Renato (TikTok)",
+      "author": "Ogan Renato",
+      "length": "0:26",
+      "sourceUrl": "https://www.tiktok.com/@oganrenato/video/7698862814257007892",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 358,
+    "title": "Exu não tem pena, Exu não tem dó",
+    "lyrics": "358 - Exu não tem pena\nExu não tem dó\nDe ver seu galo preto\nApanhar de um carijó\n\nExu não tem pena\nExu não tem dó\nDe ver seu galo preto\nApanhar de carijó\n\n(Toque: À Capela)",
+    "query": "exu não tem pena, exu não tem dó pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/53e - Ogan Renato - Exu (Exu nao tem pena Exu nao tem do) [7698862814257007892].mp3",
+      "channel": "Ogan Renato (TikTok)",
+      "author": "Ogan Renato",
+      "length": "0:14",
+      "sourceUrl": "https://www.tiktok.com/@oganrenato/video/7698862814257007892",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE POMBAGIRA",
+    "number": 328,
+    "title": "Entrei no mato sem dever nada a ninguém",
+    "lyrics": "328 - Entrei no mato sem dever nada a ninguém\nEntrei no mato sem dever nada a ninguém\nOi, bota fogo no mato, chama ela que ela vem\nBota fogo no mato, chama ela que ela vem\n\nChama ela, chama ela, chama ela que ela vem\nChama ela, chama ela, chama ela que ela vem\nBota fogo no mato, chama ela que ela vem\nBota fogo no mato, chama ela que ela vem\n\n(Toque: À Capela)",
+    "query": "entrei no mato sem dever nada a ninguém pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/54 - mamasorte - pombagira mariamulambo mariapadilha marianavalha [7698093871892417812].mp3",
+      "channel": "mamasorte (TikTok)",
+      "author": "mamasorte",
+      "length": "0:42",
+      "sourceUrl": "https://www.tiktok.com/@mamasorte/video/7698093871892417812",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE CABOCLOS",
+    "number": 332,
+    "title": "Lá na aldeia tem um caboclo forte (Pena Dourada)",
+    "lyrics": "332 - Lá na aldeia tem um caboclo forte\nFoi Pai Oxóssi quem o enviou\nO seu penacho eu vejo a brilhar\nPena Dourada, vem cá, vem trabalhar\n\nQue vento é esse tão forte que vem de lá?\nMãe Iansã chegando no jacutá\nAnunciando o seu grande amor\nPor um caboclo tão forte que ali chegou\n\nSeu Rompe Mato deu coroa de Orixá\nPena Dourada feliz então bradou\nAnunciando que ele é Orixá\nOkê Caboclo, Okê, Okê Arô\n\nQue vento é esse tão forte que vem de lá?\nMãe Iansã chegando no jacutá\nAnunciando o seu grande amor\nPor um caboclo tão forte que ali chegou\n\nSeu Rompe Mato deu coroa de Orixá\nPena Dourada feliz então bradou\nAnunciando que ele é Orixá\nOkê Arô, Okê, Okê Arô\n\n(Toque: Congo)",
+    "query": "lá na aldeia tem um caboclo forte (pena dourada) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/55 - Axé no Ponto - Ponto de Caboclo com letra Toque base Congo Lá na [7497234022532255031].mp3",
+      "channel": "Axé no Ponto (TikTok)",
+      "author": "Axé no Ponto",
+      "length": "1:19",
+      "sourceUrl": "https://www.tiktok.com/@axenoponto/video/7497234022532255031",
+      "source": "TikTok"
+    },
+    "toque": "Congo"
+  },
+  {
+    "category": "PONTOS DE CABOCLOS",
+    "number": 333,
+    "title": "Tava na mata, estava trabalhando (Seu Rompe Mato)",
+    "lyrics": "333 - Okê Caboclo!\nOkê, Seu Rompe Mato!\n\nTava na mata, estava trabalhando\nTava na mata, estava trabalhando\nSeu Rompe Mato passou me chamando\nSeu Rompe Mato passou me chamando [2x]\n\nAuê, auê, onde é que mora?\nMoro nas matas de Nossa Senhora\nAê, aê, onde é que mora?\nMoro nas matas de Nossa Senhora\n\nTava nas matas, estava trabalhando\nTava nas matas, estava trabalhando\nSeu Rompe Mato passou me chamando\nSeu Rompe Mato passou me chamando\n\nTava na mata, estava trabalhando\nTava na mata, estava trabalhando\nSeu Rompe Mato passou me chamando\nSeu Rompe Mato passou me chamando\n\nAê, aê, onde é que mora?\nMoro nas matas de Nossa Senhora [2x]\n\nOkê Caboclo!\n\n(Toque: Samba Cabula)",
+    "query": "tava na mata, estava trabalhando (seu rompe mato) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/56 - Ogan Lucas de Xangô - esse ponto é maravilhoso [7328418749525085445].mp3",
+      "channel": "Ogan Lucas de Xangô (TikTok)",
+      "author": "Ogan Lucas de Xangô",
+      "length": "1:21",
+      "sourceUrl": "https://www.tiktok.com/@oganlucasdexango/video/7328418749525085445",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE CABOCLOS",
+    "number": 334,
+    "title": "A sua terra é longe (Caboclo Rompe Mato)",
+    "lyrics": "334 - Okê Caboclo!\n\nA sua terra é longe e uma estrela brilhou\nE os seus filhos de Umbanda já lhe procurou\nJá lhe procurou\nJá lhe procurou\nCadê seu Rompe Mato de Umbanda\nQue até agora ainda não chegou\n\nAinda não chegou\nAinda não chegou\nCadê seu Rompe Mato de Umbanda\nQue até agora ainda não chegou\n\nA sua terra é longe e uma estrela brilhou\nE os seus filhos de Umbanda já lhe procurou\nJá lhe procurou\nJá lhe procurou\nCadê seu Rompe Mato de Umbanda\nQue até agora ainda não chegou\n\nOkê Caboclo!\n\n(Toque: Samba Cabula)",
+    "query": "a sua terra é longe (caboclo rompe mato) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/57 - cantoparaorixa - CABOCLO ROMPE MATO! OKEEEE CABOCLO! [7325850912759483654].mp3",
+      "channel": "cantoparaorixa (TikTok)",
+      "author": "cantoparaorixa",
+      "length": "1:17",
+      "sourceUrl": "https://www.tiktok.com/@cantoparaorixa/video/7325850912759483654",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE CABOCLOS",
+    "number": 335,
+    "title": "No meio da mata eu vi (Rompe Mato e Cobra Coral)",
+    "lyrics": "335 - No meio da mata eu vi\nDois nomes cravados no toco de pau [2x]\n\nDe um lado era seu Rompe Mato\nDo outro, seu Cobra Coral [2x]\n\nNo meio da mata virgem eu vi\nOs dois caboclos falavam a língua tupi-guanê\nNo meio da mata virgem eu vi\nOs dois caboclos falam a língua tupi-guanê",
+    "query": "no meio da mata eu vi (rompe mato e cobra coral) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/58 - antoniabarros99 - No meio da mata eu vi dois nomes cravados Rompe Mato e [7678418220667178258].mp3",
+      "channel": "antoniabarros99 (TikTok)",
+      "author": "antoniabarros99",
+      "length": "0:56",
+      "sourceUrl": "https://www.tiktok.com/@antoniabarros99/photo/7678418220667178258",
+      "source": "TikTok"
+    },
+    "toque": ""
+  },
+  {
+    "category": "PONTOS DE BOIADEIRO",
+    "number": 122,
+    "title": "Ó meu boi aê, deixa ele passar (Boiadeiro)",
+    "lyrics": "122 - Ê, meu boi tava dormindo, Santo Antônio mandou chamar\nMeu boi tava dormindo, Santo Antônio mandou chamar\nOi, levanta esse boi, bota ele pra trabalhar [2x]\n\nÊ, ó meu boi aê, deixa ele passar\nÓ meu boi aê, deixa ele passar\nOi, levanta esse boi, bota ele pra trabalhar [2x]\n\nÊ, ó meu boi aê, deixa ele passar\nÓ meu boi aê, deixa ele passar\nOi, levanta esse boi, bota ele pra trabalhar [2x]\n\nÊ boi! Salve Xetruá!\n\n(Toque: À Capela)",
+    "query": "ó meu boi aê, deixa ele passar (boiadeiro) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/59 - Thaís D'Dona Menina - Ó meu boi aê, deixa ele passar [7689233669059251476].mp3",
+      "channel": "Thaís D'Dona Menina (TikTok)",
+      "author": "Thaís D'Dona Menina",
+      "length": "0:57",
+      "sourceUrl": "https://www.tiktok.com/@thaisdedonamenina/video/7689233669059251476",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE POMBAGIRA",
+    "number": 329,
+    "title": "Dá licença, moço, pra mulher aqui chegar (Pombagira)",
+    "lyrics": "329 - Dá licença, moço, pra mulher aqui chegar [2x]\nPombagira vai girar, vai girar nesse congá [2x]\n\nDá licença, moço, pra mulher aqui chegar [2x]\nCacurucaia vai girar, vai girar nesse congá [2x]\n\nDá licença, moço, pra mulher aqui chegar [2x]\nMaria Quitéria vai girar, vai girar nesse congá [2x]\n\nÔ, dá licença, moço, pra mulher aqui chegar\nDá licença, moço, pra mulher aqui chegar\nMaria Farrapo vai girar, vai girar nesse congá [2x]\n\n(Toque: À Capela)",
+    "query": "dá licença, moço, pra mulher aqui chegar (pombagira) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/60 - Iza Fonse - Ponto de chamada todas as Pombogiras [7641638283407068436].mp3",
+      "channel": "Iza Fonse (TikTok)",
+      "author": "Iza Fonse",
+      "length": "1:16",
+      "sourceUrl": "https://www.tiktok.com/@izafonse/video/7641638283407068436",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 359,
+    "title": "Balança a figueira (Tranca Ruas, Morcego e Sete Porteiras)",
+    "lyrics": "359 - Ê, balança a figueira\nBalança a figueira\nBalança a figueira, eu quero ver Exu cair\n\nBalança a figueira\nBalança a figueira\nBalança a figueira, eu quero ver Exu cair\n\nÊ, cadê seu Tranca Ruas que eu não vejo por aqui?\nCadê seu Tranca Ruas que eu não vejo por aqui?\n\nÊ, cadê o Exu Morcego que eu não vejo por aqui?\nCadê o Exu Morcego que eu não vejo por aqui?\n\nÊ, balança a figueira\nBalança a figueira\nBalança a figueira, eu quero ver Exu cair\n\nBalança a figueira\nBalança a figueira\nBalança a figueira, eu quero ver Exu cair\n\nÊ, cadê seu Tranca Ruas que eu não vejo por aqui?\nCadê seu Tranca Ruas que eu não vejo por aqui?\n\nCadê Sete Porteiras que eu não vejo por aqui?\nCadê Sete Porteiras que eu não vejo por aqui?\n\n(Toque: Barravento)",
+    "query": "balança a figueira (tranca ruas, morcego e sete porteiras) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/61 - Casarão Negro - Balança Figueira eu quero ver Exu cair [7598714011068173575].mp3",
+      "channel": "Casarão Negro (TikTok)",
+      "author": "Casarão Negro",
+      "length": "1:07",
+      "sourceUrl": "https://www.tiktok.com/@casarao_negro/video/7598714011068173575",
+      "source": "TikTok"
+    },
+    "toque": "Barravento"
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 360,
+    "title": "Balança a figueira (Sete Encruza, Maria Padilha e Marabô)",
+    "lyrics": "360 - Balança a figueira\nBalança a figueira\nBalança a figueira, eu quero ver Exu cair\n\nBalança a figueira\nBalança a figueira\nBalança a figueira, eu quero ver Exu cair\n\nCadê seu Sete Encruza que eu não vejo ele aqui? [2x]\nOi, balança a figueira pra ele cair\n\nBalança a figueira\nBalança a figueira\nBalança a figueira, eu quero ver Exu cair\n\nBalança a figueira\nBalança a figueira\nBalança a figueira, eu quero ver Exu cair\n\nCadê Maria Padilha que eu não vejo ela aqui? [2x]\nOi, balança a figueira pra ela cair\n\nBalança a figueira\nBalança a figueira\nBalança a figueira, eu quero ver Exu cair\n\nBalança a figueira\nBalança a figueira\nBalança a figueira, eu quero ver Exu cair\n\nCadê seu Marabô que eu não vejo ele aqui? [2x]\nOi, balança a figueira pra ele cair\n\nSaravá todos os Exus!\nLaroyê Exu! Exu é Mojubá!\n\n(Toque: Samba Cabula)",
+    "query": "balança a figueira (sete encruza, maria padilha e marabô) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/62 - Grupo de curimba Pedra da - Ponto de chamada de Exu [7047975596411931910].mp3",
+      "channel": "Grupo de curimba Pedra da Lua (TikTok)",
+      "author": "Grupo de curimba Pedra da Lua",
+      "length": "1:40",
+      "sourceUrl": "https://www.tiktok.com/@pedra..da..lua/video/7047975596411931910",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
   }
 ];

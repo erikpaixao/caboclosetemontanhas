@@ -1,0 +1,970 @@
+{
+  "total_files": 62,
+  "trimmed_files": 15,
+  "copied_full_files": 47,
+  "total_removed_seconds": 259.7,
+  "items": [
+    {
+      "file": "01 - carla.curimbeira - Envie esse vídeo para um(a) médium filho(a) de dona [7714054665100446983].mp3",
+      "status": "keep_full",
+      "original_duration_s": 58.41,
+      "new_duration_s": 58.41,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 58.41,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Pomba Gira Sete Saias cantado com coro e atabaques do início ao fim."
+    },
+    {
+      "file": "02 - cigano - Ib @Raul de Odé Exu é boca que fala, os olhos que tudo [7711508065379536146].mp3",
+      "status": "keep_full",
+      "original_duration_s": 47.49,
+      "new_duration_s": 47.49,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 47.49,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Exu ('Minha casa tem quatro cantos / Ganga ganga laroyê') com introdução vocal solo seguida de coro e atabaques até o final."
+    },
+    {
+      "file": "03 - Thaís D'Dona Menina - Laroyê, Dona Rosa Caveira! [7712242604900961557].mp3",
+      "status": "keep_full",
+      "original_duration_s": 63.66,
+      "new_duration_s": 63.66,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 63.66,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Dona Rosa Caveira ('Num cemitério nasceu uma rosa') cantado à capela, encerrando com breve saudação ritual ('Laroyê Rosa Caveira, salve as suas forças')."
+    },
+    {
+      "file": "04 - Filho de Ogum - exu umbanda espiritualidade pontodeumbanda pagarnusa86 [7712196333288918280].mp3",
+      "status": "keep_full",
+      "original_duration_s": 40.65,
+      "new_duration_s": 40.65,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 40.65,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Exu cantado a capella do início ao fim (\"Você pedia a Jesus Cristo, mas era eu que te escutava / Cuidado com o que tu pede que eu sou Exu que trabalha\")."
+    },
+    {
+      "file": "05 - J D' João caveira - pontosdeumbanda marianavalha macumbaprairprofy [7711955175023463700].mp3",
+      "status": "keep_full",
+      "original_duration_s": 47.93,
+      "new_duration_s": 47.93,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 47.93,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Maria Navalha cantado do início ao fim, com entrada de percussão rítmica na metade da faixa (\"A jararaca ela pica pra matar, Maria Navalha ela mata devagar\")."
+    },
+    {
+      "file": "06 - Paulo Ogã - Ponto de Exu [7710801454839188757].mp3",
+      "status": "keep_full",
+      "original_duration_s": 38.3,
+      "new_duration_s": 38.3,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 38.3,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Exu cantado em chamada e resposta com coro e atabaques (\"Exu não é menino que se ganha com tostão / Tu só se lembra de Exu na hora da precisão\"), finalizando com a saudação ritual \"Laroyê Exu\" junto aos tambores."
+    },
+    {
+      "file": "07 - JÚNIOR DOS SANTOS - O inesperado aconteceu Autoria do ponto Júnior dos [7710686274553761031].mp3",
+      "status": "keep_full",
+      "original_duration_s": 53.34,
+      "new_duration_s": 53.34,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 53.34,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto cantado à capela de Malandro Miguel (\"Na Lapa eu aprendi que a amizade tem duas faces\")."
+    },
+    {
+      "file": "08 - Felipe - urubu no meu telhado [7708782059195583764].mp3",
+      "status": "keep_full",
+      "original_duration_s": 37.2,
+      "new_duration_s": 37.2,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 37.2,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto cantado à capela de Seu João Caveira (\"Urubu no meu telhado\")."
+    },
+    {
+      "file": "09 - Biel do Oxóssi - Manda esse vídeo pro curimbeiro(a) da sua casa !! [7709995634404756754].mp3",
+      "status": "trim",
+      "original_duration_s": 61.81,
+      "new_duration_s": 58.46,
+      "removed_s": 3.35,
+      "keep_segments": [
+        {
+          "end": 61.81,
+          "start": 3.35
+        }
+      ],
+      "what_was_cut": "Introdução falada (\"Dois ponto de firmeza pra não deixar a casa cair na sua gira\").",
+      "music_summary": "Dois pontos de firmeza cantados em sequência com palmas (\"Prego, prego na madeira\" e \"Me disseram que essa casa ia cair\")."
+    },
+    {
+      "file": "10 - bruna_macumbeira - Laroyee Pombogiraa!! [7695455728588328193].mp3",
+      "status": "keep_full",
+      "original_duration_s": 48.85,
+      "new_duration_s": 48.85,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 48.85,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Pombogira cantado à capela ('Mas que cheiro de mulher, mulher de cabaré / Cabaré, meu cabaré...')."
+    },
+    {
+      "file": "11 - Allison - Boiadeiro é meu pai, filho dele sou eu [7677633017485135112].mp3",
+      "status": "keep_full",
+      "original_duration_s": 56.48,
+      "new_duration_s": 56.48,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 56.48,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Boiadeiro com atabaque, voz principal e coro ('Eu tirei meu chapéu, implorei a meu Deus / Boiadeiro é meu pai, filho dele sou eu'), com saudação ritual no início e no final."
+    },
+    {
+      "file": "12 - Pontos de axé - pega o inimigo Exu Marabô [7707805547805953300].mp3",
+      "status": "keep_full",
+      "original_duration_s": 64.39,
+      "new_duration_s": 64.39,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 64.39,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Exu Marabô com canto, coro e curimba ('Me mandaram pro inferno, não tive medo de ir pra lá / Pega o inimigo, Exu Marabô')."
+    },
+    {
+      "file": "13 - mão de ouro - Saldando a Bahia com ele [7708039122627120405].mp3",
+      "status": "trim",
+      "original_duration_s": 54.94,
+      "new_duration_s": 49.74,
+      "removed_s": 5.2,
+      "keep_segments": [
+        {
+          "end": 54.94,
+          "start": 5.2
+        }
+      ],
+      "what_was_cut": "Introdução falada pedindo engajamento (\"É da Bahia, meu pai! Esse ponto de baiano no barravento, você conhece? Se conhece, deixa aqui embaixo.\") entre 0.0s e 7.2s.",
+      "music_summary": "Ponto de Baiano no barravento (\"Nesse terreiro tem baiano feiticeiro\" / \"Vem baiano vem, olha o balanço do mar\") cantado com coro e encerramento de atabaque."
+    },
+    {
+      "file": "14 - danield.oya - Ponto pra mamãe Oxum [7704700395620240658].mp3",
+      "status": "keep_full",
+      "original_duration_s": 128.24,
+      "new_duration_s": 128.24,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 128.24,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto completo para Mamãe Oxum (\"Quando eu era criança, minha mãe cantava pra mim... Oromimá, Oromimaió\") com saudação ritual inicial (\"Salve Mamãe Oxum! Ora ieiê Oxum!\") e acompanhamento de atabaque do início ao fim."
+    },
+    {
+      "file": "15 - leobatucaria - Contrate Léo Batucaria pra tocar e cantar no seu [7701150873992432903].mp3",
+      "status": "trim",
+      "original_duration_s": 43.31,
+      "new_duration_s": 35.81,
+      "removed_s": 7.5,
+      "keep_segments": [
+        {
+          "end": 43.31,
+          "start": 7.5
+        }
+      ],
+      "what_was_cut": "Introdução falada convidando a dedicar o vídeo (\"Manda essa cantiga pra aquela pombagira que você ama, que você é apaixonado, que você tem muita gratidão por tudo que ela fez na sua vida.\") entre 0.0s e 7.3s.",
+      "music_summary": "Ponto de Pombagira (\"O seu sorriso afastou meus inimigos... Rosa Negra / Maria Padilha só trabalha pra vencer\") com voz, agogô e saudação final (\"Laroyê!\")."
+    },
+    {
+      "file": "16 - Allison - ela é rainha ela é das sete encruzilhadas [7706219346376264967].mp3",
+      "status": "keep_full",
+      "original_duration_s": 33.04,
+      "new_duration_s": 33.04,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 33.04,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto cantado à capela para Rainha das Sete Encruzilhadas ('Ô moço, ô moça, não adianta você me dar uma rosa / Ela é rainha, ela é das sete encruzilhadas')."
+    },
+    {
+      "file": "17 - amagiadaumbanda - Qual o próximo ponto [7706177256850246932].mp3",
+      "status": "keep_full",
+      "original_duration_s": 71.5,
+      "new_duration_s": 71.5,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 71.5,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Dois pontos de Malandro cantados em sequência com acompanhamento de palmas ('Eu tava jogando sinuca' e 'Malandro, hoje eu ando querendo falar com você')."
+    },
+    {
+      "file": "18 - pontos de umbanda - RAIZ SEU ZÉ [7703616179025448199].mp3",
+      "status": "keep_full",
+      "original_duration_s": 32.52,
+      "new_duration_s": 32.52,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 32.52,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Zé Pelintra cantado com coro, palmas e percussão ('A mulher de Zé Pelintra teve dois Zé Pelintrinha' e 'Colete sem manga não dá paletó')."
+    },
+    {
+      "file": "19 - maju.wav - PRIMEIRO PONTO PRA DONA SETE NO CANAL [7683910733163236629].mp3",
+      "status": "trim",
+      "original_duration_s": 63.48,
+      "new_duration_s": 59.1,
+      "removed_s": 4.38,
+      "keep_segments": [
+        {
+          "end": 59.1,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "Outro falado no final (59.1s–63.48s) pedindo para compartilhar o vídeo ('Laroyê Sete Saias, manda pra filha de Sete Saias aí, ou pro filho').",
+      "music_summary": "Ponto de Pomba Gira Sete Saias cantado com palmas ('Seu caixão é de veludo, todo enfeitado de fita / A Sete Saias não é de brincadeira')."
+    },
+    {
+      "file": "20 - axé_no_sagrado - zépilintra umbanda entidades [7705955006649814292].mp3",
+      "status": "keep_full",
+      "original_duration_s": 61.49,
+      "new_duration_s": 61.49,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 61.49,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Medley de pontos de Zé Pilintra / Malandro com coro e percussão ('Joguei limão pro alto e aparei no canivete' e 'Tava na Central do Brasil / Ô seu polícia, eu sou trabalhador')."
+    },
+    {
+      "file": "21 - mão de ouro - respeito [7705444028896005396].mp3",
+      "status": "trim",
+      "original_duration_s": 70.24,
+      "new_duration_s": 63.44,
+      "removed_s": 6.8,
+      "keep_segments": [
+        {
+          "end": 70.24,
+          "start": 6.8
+        }
+      ],
+      "what_was_cut": "Introdução falada (0.0s–7.1s) explicando o contexto para cantar o ponto na gira ('Cê tá tocando na gira, você vê que tem muita gente conversando... você canta esse aqui, ó').",
+      "music_summary": "Ponto de Exu com atabaque iniciado pela saudação 'Laroyê Exu!' ('Casa de lei não é pra brincar / Aqui reina Tranca Ruas, Exu Maré, Exu Corcunda, Marabô e Abará')."
+    },
+    {
+      "file": "22 - maracaipetyesu - Segue pra mais pontos [7686056581800430866].mp3",
+      "status": "trim",
+      "original_duration_s": 26.72,
+      "new_duration_s": 15.32,
+      "removed_s": 11.4,
+      "keep_segments": [
+        {
+          "end": 26.72,
+          "start": 11.4
+        }
+      ],
+      "what_was_cut": "Introdução falada (0.0s–11.0s) contando a história da Pombogira que ensinou a cantiga no terreiro.",
+      "music_summary": "Ponto de Pombogira cantado a capella ('Fizeram uma macumba pra me derrubar / Sou pau de aroeira')."
+    },
+    {
+      "file": "23 - Paulo Ogã - A pedido de vocês, demorou mas chegou [7703776773263084820].mp3",
+      "status": "keep_full",
+      "original_duration_s": 68.15,
+      "new_duration_s": 68.15,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 68.15,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Sequência de pontos de Malandro / Zé Pelintra com atabaques e coro ('Se quiser que eu cante bem', 'Joguei limão pro alto', 'Se quiser me ver, vai lá no cabaré')."
+    },
+    {
+      "file": "24 - amagiadaumbanda - Qual o próximo ponto [7702099183351811348].mp3",
+      "status": "keep_full",
+      "original_duration_s": 36.99,
+      "new_duration_s": 36.99,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 36.99,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Caboclo com atabaques e coro ('A mata tava fechada, Oxalá mandou abrir / Caboclo é a luz da mata')."
+    },
+    {
+      "file": "25 - Feh - EXU MARABÔ Um breve relato sobre Exu Marabô [7683949358882000135].mp3",
+      "status": "trim",
+      "original_duration_s": 65.52,
+      "new_duration_s": 47.02,
+      "removed_s": 18.5,
+      "keep_segments": [
+        {
+          "end": 65.52,
+          "start": 18.5
+        }
+      ],
+      "what_was_cut": "Relato falado/entrevista inicial sobre Exu Marabô e efeito de gargalhada sobreposto à fala (0.0s–19.9s).",
+      "music_summary": "Ponto cantado de Exu Marabô ('Escuto ao longe uma gargalhada... Ele é o homem da encruzilhada') com atabaque e percussão."
+    },
+    {
+      "file": "26 - mão de ouro - Laroye exu [7689121618970512661].mp3",
+      "status": "trim",
+      "original_duration_s": 93.78,
+      "new_duration_s": 88.58,
+      "removed_s": 5.2,
+      "keep_segments": [
+        {
+          "end": 93.78,
+          "start": 5.2
+        }
+      ],
+      "what_was_cut": "Introdução falada apresentando os pontos ('Tá cansado de cantar... vem nesses três pontinhos aqui, ó') (0.0s–5.7s).",
+      "music_summary": "Saudação ('Laroyê Exu, Exu é Mojubá') seguida de sequência de três pontos de Exu com atabaques e coro ('A sua casa não tem parede', 'Há quanto tempo não escuto um Laroyê' e 'Macumba sem Exu não existe / Exu Pimenta')."
+    },
+    {
+      "file": "27 - Yago de Oxóssi - Laroye exu caveira [7697031368462601473].mp3",
+      "status": "keep_full",
+      "original_duration_s": 34.43,
+      "new_duration_s": 34.43,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 34.43,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto cantado de Exu Caveira ('No portão do cemitério Exu Caveira é o maior') com voz solo, coro e atabaques do início ao fim."
+    },
+    {
+      "file": "28 - AxéNaVoz - umbanda axé macumba exu pombogira [7690583126812183816].mp3",
+      "status": "keep_full",
+      "original_duration_s": 53.73,
+      "new_duration_s": 53.73,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 53.73,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Exu/Pombogira cantado em coro com atabaques e palmas ('Eu nunca vi um marimbondo fazer mel / A cachaça que mata o homem não pode matar mulher')."
+    },
+    {
+      "file": "29 - lari - umbanda quimbanda candomble axe pontosdeumbanda [7683619831454731528].mp3",
+      "status": "trim",
+      "original_duration_s": 129.8,
+      "new_duration_s": 74.3,
+      "removed_s": 55.5,
+      "keep_segments": [
+        {
+          "end": 29.4,
+          "start": 11.6
+        },
+        {
+          "end": 62.95,
+          "start": 43.25
+        },
+        {
+          "end": 95,
+          "start": 75.7
+        },
+        {
+          "end": 113.5,
+          "start": 97.8
+        }
+      ],
+      "what_was_cut": "Introdução falada ('Pontos que eu vou de arrasta...'), comentários e explicações entre os pontos, observação final sobre a variação de letra da Maria Navalha e encerramento promocional ('outras partes no perfil, um beijo e axé').",
+      "music_summary": "Quatro trechos de pontos cantados a cappella: Pombogira Menina ('Estou sentindo falta de um sorriso'), Exu Tiriri ('Oxóssi brinca com ofá / Oxum brinca com íris'), e dois de Malandro/Maria Navalha ('Joguei meu baralho no mar' e 'Se quiser me ver vai lá no cabaré')."
+    },
+    {
+      "file": "30 - Macumbacriativo - Esse é a melhor sequência de ponto pra chamar Exú e [7683554539890412807].mp3",
+      "status": "keep_full",
+      "original_duration_s": 56.16,
+      "new_duration_s": 56.16,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 56.16,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Sequência de pontos de Exu com curimba, atabaques, palmas e coro, abrindo com saudação ritual 'Laroyê Exu!' seguida de 'Apaga a luz, acende a vela / Minha magia vai começar' e 'Ê ganga, ê ganga'."
+    },
+    {
+      "file": "31 - maredeaxe - fyp foryoupage macumbaprairprofy umbanda quimbanda [7700761377907985684].mp3",
+      "status": "keep_full",
+      "original_duration_s": 69.46,
+      "new_duration_s": 69.46,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 69.46,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Pontos cantados ao vivo com coro e atabaques ('Papagaio tá cansado de bater o bico na lama' e 'Você que diz que me ama, quem ama não faz assim')."
+    },
+    {
+      "file": "32 - véu da lua - pombo gira feiticeira coroada no balé [7700737560930290965].mp3",
+      "status": "keep_full",
+      "original_duration_s": 34.19,
+      "new_duration_s": 34.19,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 34.19,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto cantado com atabaques para Pombagira Feiticeira ('À meia-noite... Pombagira Feiticeira coroada no balé')."
+    },
+    {
+      "file": "33 - leobatucaria - Laroye Exu [7698141088531352848].mp3",
+      "status": "trim",
+      "original_duration_s": 58.12,
+      "new_duration_s": 49.62,
+      "removed_s": 8.5,
+      "keep_segments": [
+        {
+          "end": 35.2,
+          "start": 5.1
+        },
+        {
+          "end": 58.12,
+          "start": 39.2
+        }
+      ],
+      "what_was_cut": "Introdução falada explicando quando cantar o ponto ('Quando você estiver sendo ameaçado, canta essa aqui pro seu Marabô') e transição falada entre os dois pontos ('Aí você já emenda a outra assim, ó').",
+      "music_summary": "Dois pontos cantados com atabaques para Exu Marabô ('Me mandaram pro inferno, não tive medo de ir pra lá' e 'Marabô, Marabô, Marabô / Hoje eu vou pegar o meu garfo pra furar língua de falador')."
+    },
+    {
+      "file": "34 - Thaís D'Dona Menina - Firmei meu ponto na porteira do curral Xetruá, seu [7683657061132995861].mp3",
+      "status": "keep_full",
+      "original_duration_s": 32.78,
+      "new_duration_s": 32.78,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 32.78,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Boiadeiro cantado com palmas ('Firmei meu ponto na porteira do curral / É na Jurema que eu busco proteção'), encerrando com a saudação 'Xetruá, ê boi'."
+    },
+    {
+      "file": "35 - Thaís D'Dona Menina - Não tem caminhos que boiadeiro não foi [7681064210696064277].mp3",
+      "status": "keep_full",
+      "original_duration_s": 52.22,
+      "new_duration_s": 52.22,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 52.22,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Boiadeiro cantado com palmas ('Meu laço é forte, menino, segura o boi / Não tem caminhos que boiadeiro não foi'), encerrando com a saudação 'Xetruá, seu Boiadeiro, salve a tua força, ê boi'."
+    },
+    {
+      "file": "36 - Pontos Raizz - xêtrua seu boiadeiro [7674361818659196178].mp3",
+      "status": "keep_full",
+      "original_duration_s": 35.29,
+      "new_duration_s": 35.29,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 35.29,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Boiadeiro cantado ao vivo com coro e atabaques ('Se você não anda, deixa meu cavalo andar')."
+    },
+    {
+      "file": "37 - Ilma Gonçalves de Araújo [7631488233628536085].mp3",
+      "status": "trim",
+      "original_duration_s": 49.03,
+      "new_duration_s": 38.75,
+      "removed_s": 10.28,
+      "keep_segments": [
+        {
+          "end": 45.25,
+          "start": 6.5
+        }
+      ],
+      "what_was_cut": "Introdução falada no início (0.0s–5.8s: \"Se você cantar esse na gira de boiadeiro, eu tenho certeza que ele vai falar que você sabe das coisas\") e vinheta sonora final do TikTok (46.1s–49.03s).",
+      "music_summary": "Ponto de Boiadeiro (\"Me chamam de boiadeiro, boiadeiro eu não sou não / Eu sou laçador de gado, boiadeiro é meu patrão\"), iniciado à capela e seguido por atabaque."
+    },
+    {
+      "file": "38 - Caminhos de orixá - Boiadeiro! [7417877512837008646].mp3",
+      "status": "keep_full",
+      "original_duration_s": 60.47,
+      "new_duration_s": 60.47,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 60.47,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Boiadeiro em gira (\"Minha boiada é de trinta e um / Mas só vieram trinta, tá faltando um\") com coro, palmas e saudação \"Xetruá!\", seguido por toque instrumental de atabaques/curimba até o final."
+    },
+    {
+      "file": "39 - Patrik na Voz - Ponto de boiadeiro toque barravento [7569250065496165633].mp3",
+      "status": "keep_full",
+      "original_duration_s": 67.81,
+      "new_duration_s": 67.81,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 67.81,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Boiadeiro em toque barravento (\"Acendi uma vela por detrás da bananeira... / Tá, tá, tá faltando boi!\") com voz solo, coro, palmas e atabaques do início ao fim."
+    },
+    {
+      "file": "40 - Filhos de Oxóssi - Xetruá Boiadeiro! [7427229387512106282].mp3",
+      "status": "keep_full",
+      "original_duration_s": 60.26,
+      "new_duration_s": 60.26,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 60.26,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Boiadeiro cantado à capela (\"Seu Boiadeiro por aqui choveu / Foi tanta água que meu boi bebeu\") do início ao fim."
+    },
+    {
+      "file": "41 - Matheus curimbeiro cortes - ponto para boiadeiro vim aqui lhe visitar [7623655907292990741].mp3",
+      "status": "trim",
+      "original_duration_s": 57.5,
+      "new_duration_s": 55.0,
+      "removed_s": 2.5,
+      "keep_segments": [
+        {
+          "end": 55.6,
+          "start": 0.6
+        }
+      ],
+      "what_was_cut": "Breve fala/deixa inicial antes do canto (0.0s–0.7s) e comentário falado informal após a saudação final (\"Caramba / Eu guardo no coração\", 54.9s–57.5s).",
+      "music_summary": "Ponto de Boiadeiro (\"Boiadeiro, boiadeiro, eu vim aqui lhe visitar\") cantado com palmas ritmadas, encerrando com a saudação \"Xetruá, seu Boiadeiro!\"."
+    },
+    {
+      "file": "42 - Cria_do_Zé - umbanda boiadeiros xetrua xetromarrumbaxêtro [7303185482987408646].mp3",
+      "status": "keep_full",
+      "original_duration_s": 88.69,
+      "new_duration_s": 88.69,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 88.69,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Pontos de Boiadeiro (\"Eu atirei, eu atirei ninguém viu\" e \"Abre-te campestre que eu quero passar\") com puxador, coro e curimba contínua durante toda a faixa."
+    },
+    {
+      "file": "43 - gr.guiasof - O meu boi tava dormindo Voz diory_axe [7616864942771260693].mp3",
+      "status": "keep_full",
+      "original_duration_s": 60.0,
+      "new_duration_s": 60.0,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 60,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Boiadeiro (\"O meu boi tava dormindo, Santo Antônio mandou chamar\") com canto solo, coro e percussão durante toda a faixa."
+    },
+    {
+      "file": "44 - axequefala - Esse ponto [7658059677221063944].mp3",
+      "status": "keep_full",
+      "original_duration_s": 29.44,
+      "new_duration_s": 29.44,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 29.44,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Boiadeiro (\"Boiada boa, boiada de São Vicente / Vem cá meu boi\") cantado em coro com percussão de atabaques do início ao fim."
+    },
+    {
+      "file": "45 - Magias Africanas - Xetruá seu boiadeiro! Subi o morro, desci a serra [7470047739645119799].mp3",
+      "status": "keep_full",
+      "original_duration_s": 30.67,
+      "new_duration_s": 30.67,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 30.67,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Boiadeiro (\"Subi o morro, desci a serra, só pra chamar boiadeiro aqui em terra\") com canto, atabaques e agogô durante todo o áudio."
+    },
+    {
+      "file": "46 - Cantos de Olorum - Caboclo Rompe Mato! OkêCaboclo [7662848191867489544].mp3",
+      "status": "keep_full",
+      "original_duration_s": 80.95,
+      "new_duration_s": 80.95,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 80.95,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Caboclo Rompe Mato ('Na mata ele é rei, sua coroa é de pena / Saravá seu Rompe Mato, é guerreiro da Jurema') com atabaque, coro e saudações rituais ('Salve o Caboclo Rompe Mato! Okê Caboclo!') integradas à percussão no início e no final."
+    },
+    {
+      "file": "47 - Relicário_deAxé - rompemato okêarô arrancatoco umbanda caboclo [7680318820719824135].mp3",
+      "status": "keep_full",
+      "original_duration_s": 33.41,
+      "new_duration_s": 33.41,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 33.41,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto cantado de Caboclo Rompe Mato e Seu Arranca Toco ('Na sua aldeia ele é caboclo... Na sua aldeia, lá na Jurema') com voz solo, resposta de coro e percussão contínua do início ao fim."
+    },
+    {
+      "file": "48 - Axé em Som - Abre Caminho na Mata (Caboclo Rompe Mato) [7616131064167255303].mp3",
+      "status": "keep_full",
+      "original_duration_s": 229.64,
+      "new_duration_s": 229.64,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 229.64,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Canção/ponto completo em homenagem ao Caboclo Rompe Mato ('Abre caminho na mata'), iniciando com introdução cantada à capela ('Galho quebra, folha cai... Saravá Caboclo Rompe Mato'), seguido de percussão, instrumentação completa, refrões e encerramento vocalizado."
+    },
+    {
+      "file": "49 - Patrik na Voz - Ponto forte pra chamar caboclo pega fogo essa [7652459838760357136].mp3",
+      "status": "keep_full",
+      "original_duration_s": 37.07,
+      "new_duration_s": 37.07,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 37.07,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Caboclo ('Ê caboclo, tô chamando, que demora é essa? Tava lá no mato atirando flecha') cantado com coro e atabaques do início ao fim."
+    },
+    {
+      "file": "50 - Vozes da Encruza - Fui acusado de trair Maria Navalha! [7698922529343229205].mp3",
+      "status": "keep_full",
+      "original_duration_s": 37.96,
+      "new_duration_s": 37.96,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 37.96,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Malandro/Maria Navalha ('Fui acusado de trair Maria Navalha... malandro que é malandro respeita a mulher') com voz e percussão do início ao fim."
+    },
+    {
+      "file": "51 - Thaís D'Dona Menina - Tchá, tchá, tchá vem cá, meu boi [7697777396971359508].mp3",
+      "status": "keep_full",
+      "original_duration_s": 43.15,
+      "new_duration_s": 43.15,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 43.15,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Boiadeiro ('Boiada boa, boiada de São Vicente / Tchá, tchá, tchá, vem cá meu boi') cantado em voz e palmas, encerrando com a saudação ritual 'Xetruá, seu Boiadeiro!'."
+    },
+    {
+      "file": "52 - Rafa Cartomante - Salve os gatos pretos! Salve Maria Padilha e Exú [7698891019361848594].mp3",
+      "status": "keep_full",
+      "original_duration_s": 34.09,
+      "new_duration_s": 34.09,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 34.09,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Maria Padilha e Exu Caveira (\"A Padilha tem um gato que não é de brincadeira\") cantado com acompanhamento de atabaque."
+    },
+    {
+      "file": "53 - Ogan Renato - Pontos de resposta de demandas Preta Velha e Caboclo [7698862814257007892].mp3",
+      "status": "trim",
+      "original_duration_s": 205.4,
+      "new_duration_s": 93.1,
+      "removed_s": 112.3,
+      "keep_segments": [
+        {
+          "end": 51.6,
+          "start": 37.5
+        },
+        {
+          "end": 76,
+          "start": 61.7
+        },
+        {
+          "end": 110.1,
+          "start": 88.2
+        },
+        {
+          "end": 147.5,
+          "start": 121.1
+        },
+        {
+          "end": 174.3,
+          "start": 160.3
+        }
+      ],
+      "what_was_cut": "Introdução falada explicando quando cantar pontos de demanda, falas de transição apresentando cada linha entre os cinco pontos e encerramento falado pedindo para anotar e salvar o vídeo.",
+      "music_summary": "Cinco pontos de resposta de demanda cantados à capela: Preto Velho (\"Vovó não quer casca de coco no terreiro\"), Caboclo (\"Oi lá na mata, lá na Jurema\"), Boiadeiro (\"Seu Boiadeiro não tem medo de nada / Cavalo meu\"), Baiano (\"A bananeira que eu plantei à meia-noite\") e Exu (\"Exu não tem pena, Exu não tem dó\")."
+    },
+    {
+      "file": "54 - mamasorte - pombagira mariamulambo mariapadilha marianavalha [7698093871892417812].mp3",
+      "status": "trim",
+      "original_duration_s": 45.87,
+      "new_duration_s": 41.77,
+      "removed_s": 4.1,
+      "keep_segments": [
+        {
+          "end": 45.87,
+          "start": 4.1
+        }
+      ],
+      "what_was_cut": "Introdução falada no início (\"Eu vou te ensinar uma cantiga pra chamar todas as ancestrais do seu terreiro\").",
+      "music_summary": "Ponto de Pomba Gira / ancestrais (\"Entrei no mato sem dever nada a ninguém / Bota fogo no mato, chama ela que ela vem\") cantado à capela."
+    },
+    {
+      "file": "55 - Axé no Ponto - Ponto de Caboclo com letra Toque base Congo Lá na [7497234022532255031].mp3",
+      "status": "keep_full",
+      "original_duration_s": 79.07,
+      "new_duration_s": 79.07,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 79.07,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Caboclo Pena Dourada (mencionando Oxóssi, Iansã e Rompe Mato) cantado com acompanhamento de atabaque em toque Congo do início ao fim."
+    },
+    {
+      "file": "56 - Ogan Lucas de Xangô - esse ponto é maravilhoso [7328418749525085445].mp3",
+      "status": "keep_full",
+      "original_duration_s": 81.19,
+      "new_duration_s": 81.19,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 81.19,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Caboclo Rompe Mato ('Tava na mata estava trabalhando / Aê, aê, onde é que mora') com saudações 'Okê Caboclo' integradas no início e no fim, palmas e atabaque."
+    },
+    {
+      "file": "57 - cantoparaorixa - CABOCLO ROMPE MATO! OKEEEE CABOCLO! [7325850912759483654].mp3",
+      "status": "trim",
+      "original_duration_s": 81.11,
+      "new_duration_s": 76.91,
+      "removed_s": 4.2,
+      "keep_segments": [
+        {
+          "end": 81.11,
+          "start": 4.2
+        }
+      ],
+      "what_was_cut": "Introdução falada ('Ponto muito antigo de Caboclo Rompe Mato') nos primeiros ~3,4 segundos.",
+      "music_summary": "Ponto de Caboclo Rompe Mato ('A sua terra é longe e uma estrela brilhou / Cadê seu Rompe Mato de Umbanda') cantado com atabaque e saudações 'Okê Caboclo' no início e no fim."
+    },
+    {
+      "file": "58 - antoniabarros99 - No meio da mata eu vi dois nomes cravados Rompe Mato e [7678418220667178258].mp3",
+      "status": "keep_full",
+      "original_duration_s": 56.48,
+      "new_duration_s": 56.48,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 56.48,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Caboclo (Seu Rompe Mato e Seu Cobra Coral) cantado em coro com atabaques do início ao fim."
+    },
+    {
+      "file": "59 - Thaís D'Dona Menina - Ó meu boi aê, deixa ele passar [7689233669059251476].mp3",
+      "status": "keep_full",
+      "original_duration_s": 56.87,
+      "new_duration_s": 56.87,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 56.87,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Boiadeiro (\"Ó meu boi aê, deixa ele passar\") cantado com palmas rítmicas e saudação final (\"Ê boi! Salve Xetruá!\")."
+    },
+    {
+      "file": "60 - Iza Fonse - Ponto de chamada todas as Pombogiras [7641638283407068436].mp3",
+      "status": "keep_full",
+      "original_duration_s": 76.04,
+      "new_duration_s": 76.04,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 76.04,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de chamada de Pombogiras (\"Dá licença moço pra mulher aqui chegar\") cantado com palmas rítmicas do início ao fim."
+    },
+    {
+      "file": "61 - Casarão Negro - Balança Figueira eu quero ver Exu cair [7598714011068173575].mp3",
+      "status": "keep_full",
+      "original_duration_s": 66.69,
+      "new_duration_s": 66.69,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 66.69,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Exu \"Balança Figueira\" cantado com coro, palmas e atabaques do início ao fim, citando Seu Tranca Rua, Exu Morcego e Sete Porteiras."
+    },
+    {
+      "file": "62 - Grupo de curimba Pedra da - Ponto de chamada de Exu [7047975596411931910].mp3",
+      "status": "keep_full",
+      "original_duration_s": 100.47,
+      "new_duration_s": 100.47,
+      "removed_s": 0.0,
+      "keep_segments": [
+        {
+          "end": 100.47,
+          "start": 0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de chamada de Exu \"Balança Figueira\" acompanhado por atabaques, citando Seu Sete Encruza, Maria Padilha e Seu Marabô, encerrando com saudação ritual integrada à curimba (\"Saravá todos Exus, Laroyê Exu, Exu é Mojubá\")."
+    }
+  ]
+}

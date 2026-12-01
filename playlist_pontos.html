@@ -631,6 +631,50 @@
       border: none;
     }
 
+    .audio-wrapper {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      padding: 2.25rem 1.75rem;
+      background: radial-gradient(circle at top center, rgba(212, 175, 55, 0.16), rgba(14, 18, 15, 0.96) 72%);
+      text-align: center;
+    }
+
+    .audio-stage-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.24), rgba(16, 185, 129, 0.2));
+      border: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+    }
+
+    .audio-stage-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.18rem;
+      color: var(--accent-gold-light);
+      max-width: 720px;
+    }
+
+    .audio-stage-sub {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .audio-wrapper audio {
+      width: 100%;
+      max-width: 680px;
+      height: 46px;
+      border-radius: 999px;
+      filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.4));
+    }
+
     .player-nav {
       padding: 1rem 1.5rem;
       background: var(--bg-card);
@@ -915,8 +959,9 @@
           <button class="tab-btn" data-filter="exu">🔱 Exu (341)</button>
           <button class="tab-btn" data-filter="pombagira">🌹 Pombagira (317)</button>
           <button class="tab-btn" data-filter="capoeira">🪘 Capoeira (35)</button>
-          <button class="tab-btn" data-filter="patrik">🥁 Patrik na Voz (151)</button>
+          <button class="tab-btn" data-filter="patrik">🥁 Patrik na Voz (153)</button>
           <button class="tab-btn" data-filter="pdu">🎶 Pontos de Umbanda (359)</button>
+          <button class="tab-btn" data-filter="tiktok">🎵 Áudios TikTok (70)</button>
         </div>
       </div>
 
@@ -942,10 +987,16 @@
         </div>
 
         <div class="player-card">
-          <div class="video-wrapper">
+          <div class="video-wrapper" id="videoWrapper">
             <iframe id="videoIframe" src=""
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               allowfullscreen></iframe>
+          </div>
+          <div class="audio-wrapper" id="audioWrapper">
+            <div class="audio-stage-icon" id="audioStageIcon">🎵</div>
+            <div class="audio-stage-title" id="audioStageTitle">Ponto em Áudio MP3</div>
+            <div class="audio-stage-sub" id="audioStageSub">Áudio limpo da coleção do terreiro</div>
+            <audio id="audioPlayer" controls preload="metadata"></audio>
           </div>
           <div class="player-nav">
             <div class="player-info">
@@ -993,7 +1044,13 @@
 
     const searchInput = document.getElementById('searchInput');
     const pontoList = document.getElementById('pontoList');
+    const videoWrapper = document.getElementById('videoWrapper');
     const videoIframe = document.getElementById('videoIframe');
+    const audioWrapper = document.getElementById('audioWrapper');
+    const audioPlayer = document.getElementById('audioPlayer');
+    const audioStageIcon = document.getElementById('audioStageIcon');
+    const audioStageTitle = document.getElementById('audioStageTitle');
+    const audioStageSub = document.getElementById('audioStageSub');
     const currentTitle = document.getElementById('currentTitle');
     const currentMeta = document.getElementById('currentMeta');
     const lyricsTitle = document.getElementById('lyricsTitle');
@@ -1110,12 +1167,13 @@
       pontosData.forEach((p, idx) => {
         // Category / Channel filter
         const cMeta = categoryMeta[p.category];
+        const ch = (p.video && p.video.channel) ? p.video.channel : ((p.audio && p.audio.channel) ? p.audio.channel : '');
         if (activeFilter === 'patrik') {
-          const ch = (p.video && p.video.channel) ? p.video.channel.toLowerCase() : '';
-          if (!ch.includes('patrik')) return;
+          if (!ch.toLowerCase().includes('patrik')) return;
         } else if (activeFilter === 'pdu') {
-          const ch = (p.video && p.video.channel) ? p.video.channel : '';
           if (ch !== 'Pontos de Umbanda') return;
+        } else if (activeFilter === 'tiktok') {
+          if (!p.audio) return;
         } else if (activeFilter !== 'all') {
           if (!cMeta || cMeta.filterKey !== activeFilter) return;
         }
@@ -1177,8 +1235,10 @@
           item.dataset.idx = idx;
           const firstLine = p.lyrics.split('\n')[0];
 
-          const chName = (p.video && p.video.channel) ? p.video.channel : '';
-          const chBadge = chName.toLowerCase().includes('patrik') ? '🥁 Patrik • ' : (chName === 'Pontos de Umbanda' ? '🎶 PDU • ' : '');
+          const chName = (p.video && p.video.channel) ? p.video.channel : ((p.audio && p.audio.channel) ? p.audio.channel : '');
+          const chBadge = p.audio
+            ? (chName.toLowerCase().includes('patrik') ? '🥁 Patrik • 🎵 Áudio • ' : '🎵 Áudio • ')
+            : (chName.toLowerCase().includes('patrik') ? '🥁 Patrik • ' : (chName === 'Pontos de Umbanda' ? '🎶 PDU • ' : ''));
           const toqueBadge = p.toque ? ` • 🪘 ${p.toque}` : '';
           const startBadge = (p.video && p.video.start > 0) ? ` • ⏱️ ${p.video.startFormatted}` : '';
           item.innerHTML = `
@@ -1229,7 +1289,44 @@
       mobileQuickCat.textContent = `${meta.short} • Ponto ${p.number}${quickToque}`;
       mobileQuickTitle.textContent = p.title;
 
-      if (p.video) {
+      if (p.audio && p.audio.src) {
+        videoIframe.src = '';
+        videoWrapper.style.display = 'none';
+        audioWrapper.style.display = 'flex';
+
+        const toqueInfo = p.toque ? ` | 🪘 Toque: ${p.toque}` : '';
+        const authorLabel = p.audio.channel || p.audio.author || 'Áudio MP3';
+        currentMeta.textContent = `Fonte: ${authorLabel} | Duração: ${p.audio.length || '-'}${toqueInfo}`;
+        audioStageIcon.textContent = meta.icon || '🎵';
+        audioStageTitle.textContent = p.title;
+        audioStageSub.textContent = `${authorLabel} • ${meta.label || p.category} • ${p.audio.length || ''}`;
+
+        const encodedSrc = p.audio.src.split('/').map(encodeURIComponent).join('/');
+        if (audioPlayer.getAttribute('data-src') !== encodedSrc) {
+          audioPlayer.setAttribute('data-src', encodedSrc);
+          audioPlayer.src = encodedSrc;
+        }
+        if (fromUserClick) {
+          audioPlayer.play().catch(() => {});
+        } else {
+          audioPlayer.pause();
+        }
+
+        if (p.audio.sourceUrl) {
+          ytDirectLink.href = p.audio.sourceUrl;
+          ytDirectLink.textContent = 'Ver no TikTok ↗️';
+          ytDirectLink.style.display = 'inline-flex';
+        } else {
+          ytDirectLink.style.display = 'none';
+        }
+      } else if (p.video) {
+        audioPlayer.pause();
+        audioPlayer.removeAttribute('src');
+        audioPlayer.removeAttribute('data-src');
+        audioPlayer.load();
+        audioWrapper.style.display = 'none';
+        videoWrapper.style.display = 'block';
+
         const startSec = p.video.start || 0;
         const startInfo = startSec > 0 ? ` | ⏱️ Início do ponto: ${p.video.startFormatted}` : '';
         const toqueInfo = p.toque ? ` | 🪘 Toque: ${p.toque}` : '';
@@ -1238,9 +1335,13 @@
         const autoPlayParam = fromUserClick ? '&autoplay=1' : '';
         videoIframe.src = `https://www.youtube.com/embed/${p.video.id}?rel=0${startParam}${autoPlayParam}`;
         ytDirectLink.href = p.video.url;
+        ytDirectLink.textContent = 'Assistir no YT ↗️';
         ytDirectLink.style.display = 'inline-flex';
       } else {
-        currentMeta.textContent = 'Nenhum vídeo associado';
+        audioPlayer.pause();
+        audioWrapper.style.display = 'none';
+        videoWrapper.style.display = 'block';
+        currentMeta.textContent = 'Nenhum vídeo ou áudio associado';
         videoIframe.src = '';
         ytDirectLink.style.display = 'none';
       }
@@ -1316,10 +1417,11 @@
       tabs.forEach(tab => {
         const f = tab.dataset.filter;
         const n = pontosData.filter(p => {
-          const ch = (p.video && p.video.channel) ? p.video.channel : '';
+          const ch = (p.video && p.video.channel) ? p.video.channel : ((p.audio && p.audio.channel) ? p.audio.channel : '');
           if (f === 'all') return true;
           if (f === 'patrik') return ch.toLowerCase().includes('patrik');
           if (f === 'pdu') return ch === 'Pontos de Umbanda';
+          if (f === 'tiktok') return !!p.audio;
           const m = categoryMeta[p.category];
           return !!m && m.filterKey === f;
         }).length;
@@ -1330,7 +1432,7 @@
     function initWithData(data) {
       pontosData = data;
       if (headerSubtitle) {
-        headerSubtitle.textContent = `${pontosData.length} Pontos cantados e transcritos (Terreiro + Cadernos de Pontos + Patrik na Voz + Pontos de Umbanda Oficial)`;
+        headerSubtitle.textContent = `${pontosData.length} Pontos cantados e transcritos (Terreiro + Cadernos de Pontos + Patrik na Voz + Pontos de Umbanda + Áudios TikTok)`;
       }
       updateTabCounts();
       filteredIndices = pontosData.map((_, i) => i);
