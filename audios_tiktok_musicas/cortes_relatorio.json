@@ -1,5 +1,5 @@
 {
-  "total_files": 62,
+  "total_files": 67,
   "trimmed_files": 15,
   "copied_full_files": 47,
   "total_removed_seconds": 259.7,
@@ -965,6 +965,71 @@
       ],
       "what_was_cut": "",
       "music_summary": "Ponto de chamada de Exu \"Balança Figueira\" acompanhado por atabaques, citando Seu Sete Encruza, Maria Padilha e Seu Marabô, encerrando com saudação ritual integrada à curimba (\"Saravá todos Exus, Laroyê Exu, Exu é Mojubá\")."
+    },
+    {
+      "file": "63 - mão de ouro - ❤️salve 7 encruzilhadas [7714724963575401749].mp3",
+      "status": "trim",
+      "keep_segments": [
+        {
+          "start": 7.4,
+          "end": 62.82
+        }
+      ],
+      "what_was_cut": "Introdução falada (0.00s - 7.40s: 'Conhece esse ponto antigo de Exu? Se você conhece, comenta pra saber. Esse é antigo, hein! Nunca mais vi tocando em nenhum terreiro.').",
+      "music_summary": "Saudação ritual 'Laroyê Exu, Exu é Mojubá' seguida do ponto de Exu Sete Encruzilhadas ('Era meia-noite quando o malvado chegou') com voz e atabaque.",
+      "original_duration_s": 62.82
+    },
+    {
+      "file": "64 - Gabi de morcego - 3h da madrugada é hora de fazer demanda [7714777341964193030].mp3",
+      "status": "keep_full",
+      "keep_segments": [
+        {
+          "start": 0,
+          "end": 45.48
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de demanda de Exu ('3 da madrugada, hora de fazer demanda') cantado à capela do início ao fim.",
+      "original_duration_s": 45.48
+    },
+    {
+      "file": "65 - Umbanda de encantos - A Importância de Exu Marabô na Umbanda ​Guardião das [7699166665065483540].mp3",
+      "status": "trim",
+      "keep_segments": [
+        {
+          "start": 0.0,
+          "end": 72.83
+        }
+      ],
+      "what_was_cut": "Sílaba final cortada no encerramento do vídeo (72.83s - 73.87s: 'La-').",
+      "music_summary": "Ponto de Exu Marabô ('Você fez o seu feitiço, mas nunca me derrubou') com coro, palmas e atabaques, encerrando com 'Laroyê Exu!'.",
+      "original_duration_s": 73.87
+    },
+    {
+      "file": "66 - Pontos de axé ❤️‍✨ - “Tem cheiro de mulher, de mulher do cabaré…”❤️ [7713728617955511558].mp3",
+      "status": "keep_full",
+      "keep_segments": [
+        {
+          "start": 0,
+          "end": 68.94
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Pombagira ('Chora Mané Crioulo / Tem cheiro de mulher') com puxada solo seguida de coro e atabaques até o final.",
+      "original_duration_s": 68.94
+    },
+    {
+      "file": "67 - pontosdeumbandapravc - atabaque pontosdeumbanda ogã viraldotiktok yabá [7710452110784990472].mp3",
+      "status": "trim",
+      "keep_segments": [
+        {
+          "start": 0.0,
+          "end": 130.1
+        }
+      ],
+      "what_was_cut": "Resto de fala cortada ao final após a saudação (130.10s - 131.32s).",
+      "music_summary": "Saudação a Iansã ('Olha nossa mãe Iansã! Eparrei Iansã!'), seguida do ponto de Iansã com coro, palmas e atabaques e encerramento com a mesma saudação ritual.",
+      "original_duration_s": 131.32
     }
   ]
 }

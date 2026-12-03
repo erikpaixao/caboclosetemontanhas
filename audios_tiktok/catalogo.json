@@ -1,8 +1,8 @@
 {
   "collection": "Pontos do terreiro",
   "collection_url": "https://www.tiktok.com/@erikpaixao18/collection/Pontos%20do%20terreiro-7698032863209261844",
-  "total_extracted": 62,
-  "downloaded_ok": 62,
+  "total_extracted": 67,
+  "downloaded_ok": 67,
   "failed": 0,
   "items": [
     {
@@ -623,6 +623,56 @@
       "video_id": "7047975596411931910",
       "file": "62 - Grupo de curimba Pedra da - Ponto de chamada de Exu [7047975596411931910].mp3",
       "size_bytes": 2918463,
+      "status": "ok"
+    },
+    {
+      "index": 63,
+      "url": "https://www.tiktok.com/@_maodeouro/video/7714724963575401749",
+      "author": "mão de ouro🌿",
+      "caption": "❤️🖤🎩salve 7 encruzilhadas #fyp #viral #macumba #exu #umbanda",
+      "video_id": "7714724963575401749",
+      "file": "63 - mão de ouro - ❤️salve 7 encruzilhadas [7714724963575401749].mp3",
+      "size_bytes": 1005756,
+      "status": "ok"
+    },
+    {
+      "index": 64,
+      "url": "https://www.tiktok.com/@gabidemorcego/video/7714777341964193030",
+      "author": "Gabi de morcego🦇",
+      "caption": "3h da madrugada é hora de fazer demanda🔥 #pontodedemanda #umbanda #quimbanda",
+      "video_id": "7714777341964193030",
+      "file": "64 - Gabi de morcego - 3h da madrugada é hora de fazer demanda [7714777341964193030].mp3",
+      "size_bytes": 728179,
+      "status": "ok"
+    },
+    {
+      "index": 65,
+      "url": "https://www.tiktok.com/@umbandaeencantos/video/7699166665065483540",
+      "author": "Umbanda de encantos",
+      "caption": "A Importância de Exu Marabô na Umbanda ​Guardião das Encruzilhadas: Atua sob a regência espiritual de Orixás como Ogum e Iansã, sendo o encarregado de direcionar energias e abrir caminhos bloqueados. ​Corte de Demandas e Limpeza: É uma força implacável na quebra de feitiços, afastamento de espíritos obsessores e proteção astral contra energias densas. ​Articulação e Prosperidade: Reconhecido por sua postura firme, elegante e respeitada (muitas vezes associado à figura de um \"cavalheiro\"), é muito buscado para auxiliar em decisões difíceis, trabalho, negociações e justiça. ​Equilíbrio e Ordem: Atua no astral garantindo a segurança dos terreiros e a disciplina necessária para colocar a vida do consulente nos eixos. Deixe nos comentários 👇 LAROYE SEU MARABÔ 🔥🪘🔱 #umbanda #umbandistas #macumba #exumarabo marabo #exu",
+      "video_id": "7699166665065483540",
+      "file": "65 - Umbanda de encantos - A Importância de Exu Marabô na Umbanda ​Guardião das [7699166665065483540].mp3",
+      "size_bytes": 1182033,
+      "status": "ok"
+    },
+    {
+      "index": 66,
+      "url": "https://www.tiktok.com/@pontos_umbandax/video/7713728617955511558",
+      "author": "Pontos de axé ❤️‍🔥✨",
+      "caption": "“Tem cheiro de mulher, de mulher do cabaré…”❤️🖤 #quimbanda #pombagira #foryou #exumulher #pontosdeumbanda",
+      "video_id": "7713728617955511558",
+      "file": "66 - Pontos de axé ❤️‍✨ - “Tem cheiro de mulher, de mulher do cabaré…”❤️ [7713728617955511558].mp3",
+      "size_bytes": 1103558,
+      "status": "ok"
+    },
+    {
+      "index": 67,
+      "url": "https://www.tiktok.com/@pontosdeumbandapravc2.0/video/7710452110784990472",
+      "author": "pontosdeumbandapravc",
+      "caption": "#atabaque #pontosdeumbanda #ogã #viraldotiktok #yabá",
+      "video_id": "7710452110784990472",
+      "file": "67 - pontosdeumbandapravc - atabaque pontosdeumbanda ogã viraldotiktok yabá [7710452110784990472].mp3",
+      "size_bytes": 2101623,
       "status": "ok"
     }
   ]

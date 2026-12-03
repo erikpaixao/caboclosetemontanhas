@@ -34874,5 +34874,90 @@ window.PONTOS_DATA = [
       "source": "TikTok"
     },
     "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 361,
+    "title": "Era meia-noite quando o malvado chegou (Exu Sete Encruzilhadas)",
+    "lyrics": "361 - Laroyê Exu! Exu é Mojubá!\n\nEra meia-noite quando o malvado chegou [2x]\nCorre gira, corre gira, tá chegando a madrugada\nSalve Exu, salve Exu da Sete Encruzilhada\n\nEra meia-noite quando o malvado chegou [2x]\nCorre gira, corre gira, tá chegando a madrugada\nSalve Exu, salve Exu da Sete Encruzilhada\n\nCorre gira, corre gira, tá chegando a madrugada\nSalve Exu, salve Exu da Sete Encruzilhada\n\n(Toque: Samba Cabula)",
+    "query": "era meia-noite quando o malvado chegou (exu sete encruzilhadas) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/63 - mão de ouro - ❤️salve 7 encruzilhadas [7714724963575401749].mp3",
+      "channel": "mão de ouro (TikTok)",
+      "author": "mão de ouro",
+      "length": "0:55",
+      "sourceUrl": "https://www.tiktok.com/@_maodeouro/video/7714724963575401749",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 362,
+    "title": "Três da madrugada, hora de fazer demanda",
+    "lyrics": "362 - Três da madrugada, hora de fazer demanda\nEu vou te derrubar, quero ver quem te levanta\nPrepare um alguidar e separe uma vela\nQuero ver quem corre mais, se é tu ou se é ela\n\nEu vou te ensinar a não mexer comigo\nE te mostrar como se trata um inimigo\n\nCaça sua alma, procure bem\nPois eu vou lhe mostrar que você não é ninguém\nCaça sua alma, procure bem\nPois eu vou lhe mostrar que você não é ninguém\n\n(Toque: À Capela)",
+    "query": "três da madrugada, hora de fazer demanda pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/64 - Gabi de morcego - 3h da madrugada é hora de fazer demanda [7714777341964193030].mp3",
+      "channel": "Gabi de morcego (TikTok)",
+      "author": "Gabi de morcego",
+      "length": "0:45",
+      "sourceUrl": "https://www.tiktok.com/@gabidemorcego/video/7714777341964193030",
+      "source": "TikTok"
+    },
+    "toque": "À Capela"
+  },
+  {
+    "category": "PONTOS DE EXU",
+    "number": 363,
+    "title": "Você fez o seu feitiço, mas nunca me derrubou (Exu Marabô)",
+    "lyrics": "363 - Você fez o seu feitiço, mas nunca me derrubou [4x]\n\nSou protegido pelo fogo da capa de Marabô [4x]\n\nVocê fez o seu feitiço, mas nunca me derrubou [2x]\n\nSou protegido pelo fogo da capa de Marabô [4x]\n\nLaroyê Exu!\n\n(Toque: Barravento)",
+    "query": "você fez o seu feitiço, mas nunca me derrubou (exu marabô) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/65 - Umbanda de encantos - A Importância de Exu Marabô na Umbanda ​Guardião das [7699166665065483540].mp3",
+      "channel": "Umbanda de encantos (TikTok)",
+      "author": "Umbanda de encantos",
+      "length": "1:13",
+      "sourceUrl": "https://www.tiktok.com/@umbandaeencantos/video/7699166665065483540",
+      "source": "TikTok"
+    },
+    "toque": "Barravento"
+  },
+  {
+    "category": "PONTOS DE POMBAGIRA",
+    "number": 330,
+    "title": "Chora Mané Crioulo / Tem cheiro de mulher (Pombagira)",
+    "lyrics": "330 - Ê, chora, Mané Crioulo\nChora na beira-mar\nVocê sabe que ela é pesada\nPra que mandou lhe chamar?\n\nÊ, tem cheiro de mulher, lalá\nTem cheiro de mulher, é mulher do cabaré [4x]\n\nÊ, chora, Mané Crioulo\nChora na beira-mar\nVocê sabe que ela é pesada\nPra que mandou lhe chamar?\n\nTem cheiro de mulher, lelê\nTem cheiro de mulher, é mulher do cabaré [4x]\n\n(Toque: Samba Cabula)",
+    "query": "chora mané crioulo / tem cheiro de mulher (pombagira) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/66 - Pontos de axé ❤️‍✨ - “Tem cheiro de mulher, de mulher do cabaré…”❤️ [7713728617955511558].mp3",
+      "channel": "Pontos de axé (TikTok)",
+      "author": "Pontos de axé",
+      "length": "1:09",
+      "sourceUrl": "https://www.tiktok.com/@pontos_umbandax/video/7713728617955511558",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
+  },
+  {
+    "category": "PONTOS DE IANSÃ",
+    "number": 34,
+    "title": "Vamos ao balanciô / Olha, adeus, Aloiá (Iansã)",
+    "lyrics": "34 - Olha nossa mãe Iansã!\nEparrei, Iansã!\nOlha o vento de nossa mãe Iansã!\nEparrei, Iansã!\n\nVamos ao balanciô, ô\nGuardou com toco pra mim [2x]\n\nOlha, adeus, Aloiá\nVento lhe trouxe, vento vai lhe levar [2x]\n\nVamos ao balanciô, ô\nGuardou com toco pra mim [2x]\n\nOlha, adeus, Aloiá\nVento lhe trouxe, vento vai lhe levar [2x]\n\nVamos ao balanciô, ô\nGuardou com toco pra mim [2x]\n\nOlha, adeus, Aloiá\nVento lhe trouxe, vento vai lhe levar [4x]\n\nVento lhe trouxe, vento vai lhe levar [3x]\n\nOlha nossa mãe Iansã!\nEparrei, Iansã!\nOlha o vento de nossa mãe Iansã!\nEparrei, Iansã!\n\n(Toque: Samba Cabula)",
+    "query": "vamos ao balanciô / olha, adeus, aloiá (iansã) pontos de umbanda",
+    "video": null,
+    "audio": {
+      "src": "audios_tiktok_musicas/67 - pontosdeumbandapravc - atabaque pontosdeumbanda ogã viraldotiktok yabá [7710452110784990472].mp3",
+      "channel": "pontosdeumbandapravc (TikTok)",
+      "author": "pontosdeumbandapravc",
+      "length": "2:10",
+      "sourceUrl": "https://www.tiktok.com/@pontosdeumbandapravc2.0/video/7710452110784990472",
+      "source": "TikTok"
+    },
+    "toque": "Samba Cabula"
   }
 ];

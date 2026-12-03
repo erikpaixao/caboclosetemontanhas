@@ -1768,3 +1768,127 @@ Pra não lembrar do tempo de cativeiro
 (Toque: À Capela)
 
 ---
+
+## Adições Recentes
+
+### PONTOS DE EXU — Ponto 361: Era meia-noite quando o malvado chegou (Exu Sete Encruzilhadas)
+- **Arquivo**: `audios_tiktok_musicas/63 - mão de ouro - ❤️salve 7 encruzilhadas [7714724963575401749].mp3` (0:55) | **Autor**: mão de ouro | **Toque**: Samba Cabula
+- **Origem**: https://www.tiktok.com/@_maodeouro/video/7714724963575401749
+
+361 - Laroyê Exu! Exu é Mojubá!
+
+Era meia-noite quando o malvado chegou [2x]
+Corre gira, corre gira, tá chegando a madrugada
+Salve Exu, salve Exu da Sete Encruzilhada
+
+Era meia-noite quando o malvado chegou [2x]
+Corre gira, corre gira, tá chegando a madrugada
+Salve Exu, salve Exu da Sete Encruzilhada
+
+Corre gira, corre gira, tá chegando a madrugada
+Salve Exu, salve Exu da Sete Encruzilhada
+
+(Toque: Samba Cabula)
+
+---
+
+### PONTOS DE EXU — Ponto 362: Três da madrugada, hora de fazer demanda
+- **Arquivo**: `audios_tiktok_musicas/64 - Gabi de morcego - 3h da madrugada é hora de fazer demanda [7714777341964193030].mp3` (0:45) | **Autor**: Gabi de morcego | **Toque**: À Capela
+- **Origem**: https://www.tiktok.com/@gabidemorcego/video/7714777341964193030
+
+362 - Três da madrugada, hora de fazer demanda
+Eu vou te derrubar, quero ver quem te levanta
+Prepare um alguidar e separe uma vela
+Quero ver quem corre mais, se é tu ou se é ela
+
+Eu vou te ensinar a não mexer comigo
+E te mostrar como se trata um inimigo
+
+Caça sua alma, procure bem
+Pois eu vou lhe mostrar que você não é ninguém
+Caça sua alma, procure bem
+Pois eu vou lhe mostrar que você não é ninguém
+
+(Toque: À Capela)
+
+---
+
+### PONTOS DE EXU — Ponto 363: Você fez o seu feitiço, mas nunca me derrubou (Exu Marabô)
+- **Arquivo**: `audios_tiktok_musicas/65 - Umbanda de encantos - A Importância de Exu Marabô na Umbanda ​Guardião das [7699166665065483540].mp3` (1:13) | **Autor**: Umbanda de encantos | **Toque**: Barravento
+- **Origem**: https://www.tiktok.com/@umbandaeencantos/video/7699166665065483540
+
+363 - Você fez o seu feitiço, mas nunca me derrubou [4x]
+
+Sou protegido pelo fogo da capa de Marabô [4x]
+
+Você fez o seu feitiço, mas nunca me derrubou [2x]
+
+Sou protegido pelo fogo da capa de Marabô [4x]
+
+Laroyê Exu!
+
+(Toque: Barravento)
+
+---
+
+### PONTOS DE POMBAGIRA — Ponto 330: Chora Mané Crioulo / Tem cheiro de mulher (Pombagira)
+- **Arquivo**: `audios_tiktok_musicas/66 - Pontos de axé ❤️‍✨ - “Tem cheiro de mulher, de mulher do cabaré…”❤️ [7713728617955511558].mp3` (1:09) | **Autor**: Pontos de axé | **Toque**: Samba Cabula
+- **Origem**: https://www.tiktok.com/@pontos_umbandax/video/7713728617955511558
+
+330 - Ê, chora, Mané Crioulo
+Chora na beira-mar
+Você sabe que ela é pesada
+Pra que mandou lhe chamar?
+
+Ê, tem cheiro de mulher, lalá
+Tem cheiro de mulher, é mulher do cabaré [4x]
+
+Ê, chora, Mané Crioulo
+Chora na beira-mar
+Você sabe que ela é pesada
+Pra que mandou lhe chamar?
+
+Tem cheiro de mulher, lelê
+Tem cheiro de mulher, é mulher do cabaré [4x]
+
+(Toque: Samba Cabula)
+
+---
+
+### PONTOS DE IANSÃ — Ponto 34: Vamos ao balanciô / Olha, adeus, Aloiá (Iansã)
+- **Arquivo**: `audios_tiktok_musicas/67 - pontosdeumbandapravc - atabaque pontosdeumbanda ogã viraldotiktok yabá [7710452110784990472].mp3` (2:10) | **Autor**: pontosdeumbandapravc | **Toque**: Samba Cabula
+- **Origem**: https://www.tiktok.com/@pontosdeumbandapravc2.0/video/7710452110784990472
+
+34 - Olha nossa mãe Iansã!
+Eparrei, Iansã!
+Olha o vento de nossa mãe Iansã!
+Eparrei, Iansã!
+
+Vamos ao balanciô, ô
+Guardou com toco pra mim [2x]
+
+Olha, adeus, Aloiá
+Vento lhe trouxe, vento vai lhe levar [2x]
+
+Vamos ao balanciô, ô
+Guardou com toco pra mim [2x]
+
+Olha, adeus, Aloiá
+Vento lhe trouxe, vento vai lhe levar [2x]
+
+Vamos ao balanciô, ô
+Guardou com toco pra mim [2x]
+
+Olha, adeus, Aloiá
+Vento lhe trouxe, vento vai lhe levar [4x]
+
+Vento lhe trouxe, vento vai lhe levar [3x]
+
+Olha nossa mãe Iansã!
+Eparrei, Iansã!
+Olha o vento de nossa mãe Iansã!
+Eparrei, Iansã!
+
+(Toque: Samba Cabula)
+
+---
