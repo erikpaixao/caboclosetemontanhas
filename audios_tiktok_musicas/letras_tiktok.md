@@ -1892,3 +1892,126 @@ Eparrei, Iansã!
 (Toque: Samba Cabula)
 
 ---
+
+## Adições Recentes
+
+### PONTOS DE BAIANO — Ponto 97: Oi, dona da casa, a casa é sua (Eu vim vadiar)
+- **Arquivo**: `audios_tiktok_musicas/68 - Patrik na Voz - Sou de Nanã Aquele ponto que é uma reza [7362562702155238662].mp3` (1:00) | **Autor**: Patrik na Voz | **Toque**: Samba
+- **Origem**: https://www.tiktok.com/@tambordomeupovo/video/7362562702155238662
+
+97 - Oi, dona da casa, a casa é sua
+A varanda é minha, eu vim vadiar
+Eu vou, eu vou, a casa é sua
+Eu vim vadiar
+Eu vou, eu vou, a casa é sua
+Eu vim vadiar
+
+Oi, dona da casa, a casa é sua
+A varanda é minha, eu vim vadiar
+Eu vou, eu vou, a casa é sua
+Eu vim vadiar
+Eu vou, eu vou, a casa é sua
+Eu vim vadiar
+
+Oi, dona da casa, a casa é sua
+A varanda é minha, eu vim vadiar
+Eu vou, eu vou, a casa é sua
+Eu vim vadiar
+Eu vou, eu vou, a casa é sua
+Eu vim vadiar
+
+(Toque: Samba)
+
+---
+
+### PONTOS DE EXU — Ponto 364: Lá naquela calunga tem uma igrejinha (De noite Exu vigia)
+- **Arquivo**: `audios_tiktok_musicas/69 - DodoFaria - De noite Exu vigia [7714930683969408264].mp3` (1:40) | **Autor**: DodoFaria | **Toque**: Samba
+- **Origem**: https://www.tiktok.com/@dougdefaria/video/7714930683969408264
+
+364 - Lá naquela calunga
+Tem uma igrejinha [2x]
+O padre reza de dia
+E de noite Exu vigia [2x]
+
+Lá naquela calunga
+Tem uma igrejinha [2x]
+O padre reza de dia
+E de noite Exu vigia [2x]
+
+Quando o padre se recolhe
+E o sino para de bater
+Exu guarda o portão
+Até o dia amanhecer [2x]
+
+Lá naquela calunga
+Tem uma igrejinha [2x]
+O padre reza de dia
+E de noite Exu vigia [2x]
+
+Lá naquela calunga
+Tem uma igrejinha [2x]
+O padre reza de dia
+E de noite Exu vigia [2x]
+
+(Toque: Samba)
+
+---
+
+### PONTOS DE EXU — Ponto 365: Quando a saudade apertar / Ô luar (Seu Tranca Ruas)
+- **Arquivo**: `audios_tiktok_musicas/70 - Mãe Cris - Só chamar pelo seu guardião! Laroyê, Guardiões! Salve [7715229097252654344].mp3` (0:58) | **Autor**: Mãe Cris | **Toque**: Samba
+- **Origem**: https://www.tiktok.com/@criscrystal1/video/7715229097252654344
+
+365 - E quando a saudade apertar
+Coração machucar
+Não vá chorar
+Vá para o lado de fora
+E veja a estrela brilhar
+
+Essa estrela sou eu
+Que vai escutar
+Seu lamentar
+E quando estiver no aperto
+Eu estarei de joelhos
+Na encruza a esperar
+
+Mas ô luar, ô luar
+Ô luar
+Ele é dono da rua
+Ô luar
+Quem cometeu as suas falhas
+Peça perdão a Tranca Rua
+
+(Toque: Samba)
+
+---
+
+### PONTOS DE EXU — Ponto 366: Você usou sua língua pra falar mal de mim (Exu Mirim)
+- **Arquivo**: `audios_tiktok_musicas/71 - Filho de Ogum⚔️ - exu quimbanda umbanda espiritualidade pontosdeumbanda [7715130352083209490].mp3` (0:29) | **Autor**: Filho de Ogum | **Toque**: Samba Cabula
+- **Origem**: https://www.tiktok.com/@thfilhodogum00/video/7715130352083209490
+
+366 - Você usou sua língua pra falar mal de mim [2x]
+Eu vou dar o seu nome é pra Exu Mirim [2x]
+
+A sua língua, ela é grande, ela vai diminuir
+A sua língua é grande, ela vai diminuir
+Eu vou dar o seu nome pra Exu Mirim [2x]
+
+(Toque: Samba Cabula)
+
+---
+
+### PONTOS DE POMBAGIRA — Ponto 331: Ouvi uma gargalhada na calunga (Pombagira)
+- **Arquivo**: `audios_tiktok_musicas/72 - Mãos d'Veludo - Ouvi uma gargalhada na calunga A Pombo Gira gargalhou [7714982778223217921].mp3` (0:39) | **Autor**: Mãos d'Veludo | **Toque**: Samba Cabula
+- **Origem**: https://www.tiktok.com/@maosdveludo/video/7714982778223217921
+
+331 - Ouvi uma gargalhada na calunga
+A Pombogira gargalhou, mas não sorriu [2x]
+
+Quem foi, quem foi
+Quem foi que viu?
+A porteira fechada
+Por onde a diaba saiu? [2x]
+
+(Toque: Samba Cabula)
+
+---

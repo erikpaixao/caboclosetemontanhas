@@ -1,5 +1,5 @@
 {
-  "total_files": 67,
+  "total_files": 72,
   "trimmed_files": 15,
   "copied_full_files": 47,
   "total_removed_seconds": 259.7,
@@ -1030,6 +1030,71 @@
       "what_was_cut": "Resto de fala cortada ao final após a saudação (130.10s - 131.32s).",
       "music_summary": "Saudação a Iansã ('Olha nossa mãe Iansã! Eparrei Iansã!'), seguida do ponto de Iansã com coro, palmas e atabaques e encerramento com a mesma saudação ritual.",
       "original_duration_s": 131.32
+    },
+    {
+      "file": "68 - Patrik na Voz - Sou de Nanã Aquele ponto que é uma reza [7362562702155238662].mp3",
+      "status": "keep_full",
+      "keep_segments": [
+        {
+          "start": 0,
+          "end": 60.0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Baiano / Samba de Roda ('Oi, dona da casa, a casa é sua, a varanda é minha, eu vim vadiar') com canto em chamada e resposta seguido de solo de atabaques até o final.",
+      "original_duration_s": 60.0
+    },
+    {
+      "file": "69 - DodoFaria - De noite Exu vigia [7714930683969408264].mp3",
+      "status": "keep_full",
+      "keep_segments": [
+        {
+          "start": 0,
+          "end": 99.5
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Exu ('Lá naquela calunga tem uma igrejinha / O padre reza de dia e de noite Exu vigia') com coro, atabaques e cavaquinho até o encerramento instrumental.",
+      "original_duration_s": 99.5
+    },
+    {
+      "file": "70 - Mãe Cris - Só chamar pelo seu guardião! Laroyê, Guardiões! Salve [7715229097252654344].mp3",
+      "status": "keep_full",
+      "keep_segments": [
+        {
+          "start": 0,
+          "end": 57.5
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Seu Tranca Ruas ('E quando a saudade apertar... / Mas ô luar, ô luar, ele é dono da rua / Peça perdão a Tranca Rua') em gravação musical completa do início ao fim.",
+      "original_duration_s": 57.5
+    },
+    {
+      "file": "71 - Filho de Ogum⚔️ - exu quimbanda umbanda espiritualidade pontosdeumbanda [7715130352083209490].mp3",
+      "status": "keep_full",
+      "keep_segments": [
+        {
+          "start": 0,
+          "end": 28.84
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Exu Mirim ('Você usou sua língua pra falar mal de mim / Eu vou dar o seu nome é pra Exu Mirim') com canto em chamada e resposta e entrada de atabaques.",
+      "original_duration_s": 28.84
+    },
+    {
+      "file": "72 - Mãos d'Veludo - Ouvi uma gargalhada na calunga A Pombo Gira gargalhou [7714982778223217921].mp3",
+      "status": "keep_full",
+      "keep_segments": [
+        {
+          "start": 0,
+          "end": 39.0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Pombagira ('Ouvi uma gargalhada na calunga / A Pombogira gargalhou mas não sorriu') com canto solo e atabaques do início ao fim.",
+      "original_duration_s": 39.0
     }
   ]
 }
