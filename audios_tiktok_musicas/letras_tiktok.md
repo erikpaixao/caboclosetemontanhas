@@ -2015,3 +2015,185 @@ Por onde a diaba saiu? [2x]
 (Toque: Samba Cabula)
 
 ---
+
+## Adições Recentes
+
+### PONTOS DE IANSÃ — Ponto 35: Olha que o céu clareou (Ela é Oyá)
+- **Arquivo**: `audios_tiktok_musicas/73 - mão de ouro - ❤️⚡️ salve iansa [7715462734695107860].mp3` (1:02) | **Autor**: mão de ouro | **Toque**: Samba Cabula
+- **Origem**: https://www.tiktok.com/@_maodeouro/video/7715462734695107860
+
+35 - Eparrey Iansã, Eparrey Oyá!
+
+Olha que o céu clareou
+Quando o dia raiou
+Fez o filho pensar
+A mãe do tempo mandou
+A nova era chegou
+Agora vamos cantar
+
+No Humaitá Ogum bradou
+Senhor Oxóssi atirou
+Iansã vai chegar
+O ogã já firmou
+Atabaque afinou
+Agora vamos cantar
+
+A eparrey, ela é Oyá, ela é Oyá
+A eparrey, é Iansã, é Iansã
+A eparrey, quando Iansã vai pra batalha
+Todos cavaleiros param
+Só pra ver ela passar
+
+A eparrey, ela é Oyá, ela é Oyá
+A eparrey, é Iansã, é Iansã
+A eparrey, quando Iansã vai pra batalha
+Todos cavaleiros param
+Só pra ver ela passar
+
+(Toque: Samba Cabula)
+
+---
+
+### PONTOS DE MALANDRO (ZÉ PILINTRA) — Ponto 105: O samba é bom (Zé Pretinho no pandeiro)
+- **Arquivo**: `audios_tiktok_musicas/74 - Axé Diário - O samba é bom!!! Lapa Zé!! ℹ️ @Allison [7715859142153358612].mp3` (0:53) | **Autor**: Axé Diário | **Toque**: Samba
+- **Origem**: https://www.tiktok.com/@axediario1/video/7715859142153358612
+
+105 - O samba é bom, é lá no alto do cruzeiro
+O samba é bom, lá no alto do cruzeiro
+Oi, o malandro na viola, Zé Pretinho no pandeiro
+O malandro na viola, Zé Pretinho no pandeiro
+
+O samba é bom, lá no alto do cruzeiro
+Lá no alto do cruzeiro
+Oi, o malandro na viola, Zé Pretinho no pandeiro
+Oi, o malandro na viola, Zé Pretinho no pandeiro
+
+Ô, o samba é bom, lá no alto do cruzeiro
+O samba é bom, lá no alto do cruzeiro
+Oi, o malandro na viola, Zé Pretinho no pandeiro
+Oi, o malandro na viola, Zé Pretinho no pandeiro
+Oi, o malandro na viola, Zé Pretinho no pandeiro
+Oi, o malandro na viola, Zé Pretinho no pandeiro
+
+(Toque: Samba)
+
+---
+
+### PONTOS DE BOIADEIRO — Ponto 123: Firmei meu ponto na porteira do curral (Seu Boiadeiro)
+- **Arquivo**: `audios_tiktok_musicas/75 - Jean De Ogum - GETRUA BOIADEIRO CONTRATE • GIRAS, FESTAS E EVENTOS [7715590803577523476].mp3` (1:14) | **Autor**: Jean De Ogum | **Toque**: Samba Cabula
+- **Origem**: https://www.tiktok.com/@jeandeogum_/video/7715590803577523476
+
+123 - Firmei meu ponto na porteira do curral
+Joguei meu laço e peguei meu alazão
+
+De coroa, perfume da Jurema
+É na Jurema que eu busco a proteção
+Gibão de couro, o perfume da Jurema
+É na Jurema que eu busco a proteção
+
+Firmei meu ponto na porteira do curral
+Joguei meu laço e peguei meu alazão
+
+Gibão de couro, o perfume da Jurema
+É na Jurema que eu busco a proteção
+Gibão de couro, o perfume da Jurema
+É na Jurema que eu busco a proteção
+
+Seu Boiadeiro, seu Boiadeiro
+É da Jurema, é da Jurema
+Seu Boiadeiro, seu Boiadeiro
+É da Jurema, é da Jurema
+
+(Toque: Samba Cabula)
+
+---
+
+### PONTOS DE POMBAGIRA — Ponto 332: Canta coruja lá no alto da figueira (Cacurucaia)
+- **Arquivo**: `audios_tiktok_musicas/76 - Rosa Preta Poeira Cósmica - Agora só enterrar no quintal... Garrafa da Bruxa [7715518263144238354].mp3` (1:04) | **Autor**: Rosa Preta Poeira Cósmica | **Toque**: Samba Cabula
+- **Origem**: https://www.tiktok.com/@rosapretapoeiracosmica/video/7715518263144238354
+
+332 - Canta coruja lá no alto da figueira
+Chamando Cacurucaia, bruxa velha feiticeira
+Canta coruja lá no alto da figueira
+Chamando Cacurucaia, bruxa velha mandingueira
+
+Eu quero ver Cacurucaia no terreiro
+A primeira feiticeira conhece o inferno inteiro
+Eu quero ver Cacurucaia no terreiro
+A primeira feiticeira conhece o inferno inteiro
+
+É meia-noite, já ouvi a gargalhada
+Vem debaixo da figueira onde é sua morada
+É meia-noite, já ouvi a gargalhada
+Vem debaixo da figueira onde é sua morada
+
+(Toque: Samba Cabula)
+
+---
+
+### PONTOS DE IANSÃ — Ponto 36: Meu pai que barulho é esse (Iansã de Balé)
+- **Arquivo**: `audios_tiktok_musicas/77 - Jean De Ogum - 04 12 - DIA DE IANSÃ ⚡️️ CONTRATE • GIRAS, FESTAS E [7715427791851818261].mp3` (1:35) | **Autor**: Jean De Ogum | **Toque**: Congo
+- **Origem**: https://www.tiktok.com/@jeandeogum_/video/7715427791851818261
+
+36 - Meu pai, que barulho é esse
+Que vem lá do bambuzal? [2x]
+É Iansã de Balé
+Oi dando ilá para guerrear [2x]
+
+O seu balaio é como ventania
+Seu grito é forte como um trovão
+Saravá ela, é Iansã
+Faz o vento levantar do chão
+Na mão direita traz sua espada
+Na mão esquerda seu patagô
+Coroada com seu adê
+Foi Ogum quem te consagrou
+
+Meu pai, que barulho é esse
+Que vem lá do bambuzal? [2x]
+É Iansã de Balé
+Oi dando ilá para guerrear [2x]
+
+Tem o poder da feitiçaria
+Não teme nada nem a ninguém
+Ela é guerreira e poderosa
+Que leva as almas para o além
+Ela é rainha do meu ilê
+Que traz a força e nos dá axé
+Vamos todos cantar juntos
+Para saudar Iansã de Balé
+
+Meu pai, que barulho é esse
+Que vem lá do bambuzal?
+
+(Toque: Congo)
+
+---
+
+### PONTOS DE POMBAGIRA — Ponto 333: Êêê madrugada (Sou Maria Mulambo)
+- **Arquivo**: `audios_tiktok_musicas/78 - Paz e axé - umbanda [7704457005993381128].mp3` (0:46) | **Autor**: Paz e axé | **Toque**: À Capela
+- **Origem**: https://www.tiktok.com/@paz_e_axe/video/7704457005993381128
+
+333 - Êêê madrugada
+Madrugada êêê
+Madrugada
+
+Andando pela estrada
+Passei pela encruzilhada
+Sereno não me molhava
+Perfume que exalava
+Silêncio que me assustava
+
+Foi quando ela apareceu
+Tão linda, formosa e bela
+Me olhando dizia assim
+
+Sou Maria Mulambo
+Senhora de seu Lúcifer
+Quem me quiser bem, boa sorte
+Quem me quiser mal, boa morte
+Escolha o que tu quiser
+
+(Toque: À Capela)
+
+---

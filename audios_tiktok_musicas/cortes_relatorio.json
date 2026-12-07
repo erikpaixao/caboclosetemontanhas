@@ -1,5 +1,5 @@
 {
-  "total_files": 72,
+  "total_files": 78,
   "trimmed_files": 15,
   "copied_full_files": 47,
   "total_removed_seconds": 259.7,
@@ -1095,6 +1095,60 @@
       "what_was_cut": "",
       "music_summary": "Ponto de Pombagira ('Ouvi uma gargalhada na calunga / A Pombogira gargalhou mas não sorriu') com canto solo e atabaques do início ao fim.",
       "original_duration_s": 39.0
+    },
+    {
+      "file": "73 - mão de ouro - ❤️⚡️ salve iansa [7715462734695107860].mp3",
+      "status": "trim",
+      "keep_segments": [
+        {
+          "start": 3.3,
+          "end": 65.0
+        }
+      ],
+      "notes": "Removed spoken intro ('Hoje é dia dela...') and spoken outro ('Salve nossa mãe Iansã...'); kept ritual greeting 'Eparrey Iansã, Eparrey Oyá' attached to the ponto.",
+      "original_duration_s": 72.05
+    },
+    {
+      "file": "74 - Axé Diário - O samba é bom!!! Lapa Zé!! ℹ️ @Allison [7715859142153358612].mp3",
+      "status": "trim",
+      "keep_segments": [
+        {
+          "start": 0.1,
+          "end": 53.3
+        }
+      ],
+      "notes": "Removed 0.1s leading silence and ~8s trailing silence after percussion ends at 53.12s.",
+      "original_duration_s": 61.05
+    },
+    {
+      "file": "75 - Jean De Ogum - GETRUA BOIADEIRO CONTRATE • GIRAS, FESTAS E EVENTOS [7715590803577523476].mp3",
+      "status": "keep_full",
+      "notes": "Pure music from start to finish.",
+      "original_duration_s": 74.48
+    },
+    {
+      "file": "76 - Rosa Preta Poeira Cósmica - Agora só enterrar no quintal... Garrafa da Bruxa [7715518263144238354].mp3",
+      "status": "keep_full",
+      "notes": "Pure music from start to finish.",
+      "original_duration_s": 64.13
+    },
+    {
+      "file": "77 - Jean De Ogum - 04 12 - DIA DE IANSÃ ⚡️️ CONTRATE • GIRAS, FESTAS E [7715427791851818261].mp3",
+      "status": "trim",
+      "keep_segments": [
+        {
+          "start": 0.4,
+          "end": 95.2
+        }
+      ],
+      "notes": "Removed stray cut-off syllable ('...esse') at 0.0-0.4s before 'Meu pai que barulho é esse' and tiny trailing silence.",
+      "original_duration_s": 95.45
+    },
+    {
+      "file": "78 - Paz e axé - umbanda [7704457005993381128].mp3",
+      "status": "keep_full",
+      "notes": "Pure music from start to finish.",
+      "original_duration_s": 45.58
     }
   ]
 }
