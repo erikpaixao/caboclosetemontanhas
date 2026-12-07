@@ -1,6 +1,6 @@
 # Pontos Cantados do Terreiro (Acervo Completo Organizado)
 
-Total de pontos catalogados e transcritos: **1974** (Terreiro + Cadernos de Pontos do Drive + Patrik na Voz + Pontos de Umbanda Oficial)
+Total de pontos catalogados e transcritos: **1973** (Terreiro + Cadernos de Pontos do Drive + Patrik na Voz + Pontos de Umbanda Oficial)
 
 
 ---
@@ -5675,7 +5675,7 @@ A onda do mar levou>2x
 
 ---
 
-## 💜 PONTOS DE NANÃ (14 pontos)
+## 💜 PONTOS DE NANÃ (13 pontos)
 
 ### 1. São flores Nanã, são flores
 - **Toque:** Congo
@@ -5916,62 +5916,54 @@ Atraca atraca que aí vem
 Nanã ê á >2x
 ```
 
-### 13. NANÃ BURUQUE
-- **Vídeo:** [05- Nanã ( Atraca traca ) - Hugo De Oxossi - con letra](https://www.youtube.com/watch?v=gGG6iQEf-Hw) (*hugo de oxossi*)
-
-```text
-13 - Atraca, atraca >
-Quem vem na onda é Nanã
->2x
-É Nana, é Oxum , é a
-Rainha do Mar >
-Êa >2x
-```
-
-### 14. Sou de Nanã Ewá (Cordeiro de Nanã)
+### 13. Sou de Nanã Ewá
 - **Toque:** Ijexá
 - **Vídeo:** [Sou de Nanã Ewá](https://www.youtube.com/watch?v=l5A2VCcjql4) (*Vitorinha de Oxum*)
 
 ```text
-14 - [refrão]
-Sou de Nanã, euá, euá, euá, ê
-Sou de Nanã, euá, euá, euá, ê
-Sou de Nanã, euá, euá, euá, ê
-Sou de Nanã, euá, euá, euá, ê
-[/refrão]
-
-Fui chamado de cordeiro, mas não sou cordeiro não
-Preferi ficar calado que falar e levar não
-O meu silêncio é uma singela oração
-A minha santa de fé
-
-Meu cantar (meu cantar)
-Vibram as forças que sustentam o meu viver (meu viver)
-Meu cantar (meu cantar)
-É um apelo que eu faço a Nanã ê
+13 - Saluba Nanã!
 
 [refrão]
-Sou de Nanã, euá, euá, euá, ê
-Sou de Nanã, euá, euá, euá, ê
-Sou de Nanã, euá, euá, euá, ê
-Sou de Nanã, euá, euá, euá, ê
+Sou de Nanã, ewá, ewá, ewá, ê
+Sou de Nanã, ewá, ewá, ewá, ê
+Sou de Nanã, ewá, ewá, ewá, ê
+Sou de Nanã, ewá, ewá, ewá, ê
 [/refrão]
 
-O que peço no momento é silêncio e atenção
-Quero contar o sofrimento que eu passei sem razão
-O meu lamento se criou na escravidão
-Que forçado passei
+Quando eu olhei pro céu
+Pedi a Oxalá
+Que me desse as estrelas
+Para iluminar, ah...
 
-Eu chorei (eu chorei)
-Sofri as duras dores da humilhação (humilhação)
-Mas ganhei, pois eu trazia Nanã ê no coração
+Eu avistei um anjo
+Que veio me dizer, ê...
 
 [refrão]
-Sou de Nanã, euá, euá, euá, ê
-Sou de Nanã, euá, euá, euá, ê
-Sou de Nanã, euá, euá, euá, ê
-Sou de Nanã, euá, euá, euá, ê
+Sou de Nanã, ewá, ewá, ewá, ê
+Sou de Nanã, ewá, ewá, ewá, ê
+Sou de Nanã, ewá, ewá, ewá, ê
+Sou de Nanã, ewá, ewá, ewá, ê
 [/refrão]
+
+Quando eu olhei pro céu
+Pedi a Oxalá
+Que me desse as estrelas
+Para iluminar, ah...
+
+Eu avistei um anjo
+Que veio me dizer, ê...
+
+[refrão]
+Sou de Nanã, ewá, ewá, ewá, ê
+Sou de Nanã, ewá, ewá, ewá, ê
+Sou de Nanã, ewá, ewá, ewá, ê
+Sou de Nanã, ewá, ewá, ewá, ê
+[/refrão]
+
+Sou de Nanã, ewá, ewá, ewá, ê
+Sou de Nanã, ewá, ewá, ewá, ê
+Sou de Nanã, ewá, ewá, ewá, ê
+Sou de Nanã...
 
 (Toque: Ijexá)
 ```
