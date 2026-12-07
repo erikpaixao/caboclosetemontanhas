@@ -5903,17 +5903,49 @@ Das suas águas >
 Sarava Nanã Buruquê >2x
 ```
 
-### 12. NANÃ BURUQUE
+### 12. É Nanã, é Nanã auê (É Nanã Buruquê)
+- **Toque:** Samba Cabula
 - **Vídeo:** [PONTO DE NANÃ - É NANÃ BURUQUÊ](https://www.youtube.com/watch?v=FExzo7ipEdk) (*Leo Batuke*)
 
 ```text
-12 - É Nanã >3x
-É Nanã êê É Nanã >2x
-É Nana Buruquê
-Atraca atraca que aí vem
-Nanã êê >
-Atraca atraca que aí vem
-Nanã ê á >2x
+12 - [refrão]
+É Nanã, é Nanã auê
+É Nanã, é Nanã Buruquê (2x)
+[/refrão]
+
+Ao rodar da sua saia
+Manda força pra nossa banda
+Pros filhos que tanto lhe pedem
+Nanã corta toda mironga
+
+Na barra da sua saia
+Carrega filho de Umbanda
+Com suas águas sagradas
+Descarrega nossa banda
+
+[refrão]
+É Nanã, é Nanã auê
+É Nanã, é Nanã Buruquê (2x)
+[/refrão]
+
+Ao rodar da sua saia
+Manda força pra nossa banda
+Pros filhos que tanto lhe pedem
+Nanã corta toda mironga
+
+Na barra da sua saia
+Carrega filho de Umbanda
+Com suas águas sagradas
+Descarrega nossa banda
+
+[refrão]
+É Nanã, é Nanã auê
+É Nanã, é Nanã Buruquê (2x)
+[/refrão]
+
+Saluba Nanã!
+
+(Toque: Samba Cabula)
 ```
 
 ### 13. Sou de Nanã Ewá

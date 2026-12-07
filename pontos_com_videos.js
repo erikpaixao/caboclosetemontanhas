@@ -5235,9 +5235,9 @@ window.PONTOS_DATA = [
   {
     "category": "PONTOS DE NANÃ",
     "number": 12,
-    "title": "NANÃ BURUQUE",
-    "toque": "",
-    "lyrics": "12 - É Nanã >3x\nÉ Nanã êê É Nanã >2x\nÉ Nana Buruquê\nAtraca atraca que aí vem\nNanã êê >\nAtraca atraca que aí vem\nNanã ê á >2x",
+    "title": "É Nanã, é Nanã auê (É Nanã Buruquê)",
+    "toque": "Samba Cabula",
+    "lyrics": "12 - [refrão]\nÉ Nanã, é Nanã auê\nÉ Nanã, é Nanã Buruquê (2x)\n[/refrão]\n\nAo rodar da sua saia\nManda força pra nossa banda\nPros filhos que tanto lhe pedem\nNanã corta toda mironga\n\nNa barra da sua saia\nCarrega filho de Umbanda\nCom suas águas sagradas\nDescarrega nossa banda\n\n[refrão]\nÉ Nanã, é Nanã auê\nÉ Nanã, é Nanã Buruquê (2x)\n[/refrão]\n\nAo rodar da sua saia\nManda força pra nossa banda\nPros filhos que tanto lhe pedem\nNanã corta toda mironga\n\nNa barra da sua saia\nCarrega filho de Umbanda\nCom suas águas sagradas\nDescarrega nossa banda\n\n[refrão]\nÉ Nanã, é Nanã auê\nÉ Nanã, é Nanã Buruquê (2x)\n[/refrão]\n\nSaluba Nanã!\n\n(Toque: Samba Cabula)",
     "query": "ponto de umbanda NANÃ É Nanã É Nanã êê É Nanã",
     "video": {
       "id": "FExzo7ipEdk",
