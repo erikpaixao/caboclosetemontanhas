@@ -2197,3 +2197,483 @@ Escolha o que tu quiser
 (Toque: À Capela)
 
 ---
+
+## Adições Recentes
+
+### PONTOS DE PRETO VELHO — Ponto 159: Ô tira esse café daqui (Preto Velho Quimbandeiro)
+- **Arquivo**: `audios_tiktok_musicas/79 - pontos_da_casa_de_vô.Antônio - adorei a almas, tava os preto velho kimbandeiro! [7713230400113446152].mp3` (0:27) | **Autor**: pontos_da_casa_de_vô.Antônio | **Toque**: À Capela
+- **Origem**: https://www.tiktok.com/@pontos_da_casa_de/video/7713230400113446152
+
+159 - Ô, tira esse café daqui
+Traz marafo pra mim
+Sou Preto Velho, eu vim de Aruanda
+Mas se o galo canta eu viro Tiriri
+
+Sou Preto Velho, eu vim de Aruanda
+Mas se o galo canta eu viro Tiriri
+
+(Toque: À Capela)
+
+---
+
+### PONTOS DE BOIADEIRO — Ponto 124: Ê Maranhão é terra da macumba (Teresa Légua)
+- **Arquivo**: `audios_tiktok_musicas/80 - Gustavo d'Umbanda - EH MARANHAO É TERRA DA MACUMA! EH MARANHÂO É TERRA DA [7690060404378111233].mp3` (1:41) | **Autor**: 📿🕯Gustavo d'Umbanda🌿🤍 | **Toque**: Samba Cabula
+- **Origem**: https://www.tiktok.com/@tv_axe/video/7690060404378111233
+
+124 - Me convidaram para o engenho
+Entrando lá, minha cana pra moer
+Ê, bota cana pra moer
+A família de Légua quer beber [3x]
+
+Olha eu passei no Birajá
+A malícia me pegou
+Passei no porto de Mirá
+Ai, levou meu babalô [2x]
+
+Olê quando vem beber
+Olê quando vem baiá [4x]
+
+Eu vou beber cachaça mas não vou cair no chão [2x]
+Ô a cachaça só é boa
+Na eira do Maranhão [5x]
+
+Ê Maranhão, ê Maranhão
+A minha eira ficou lá no Maranhão [2x]
+
+Aí eu vou
+No Maranhão [5x]
+
+Ê Maranhão é terra da macumba
+Eu deixei macumba lá
+Eu fui baiar no Piauí [3x]
+
+(Toque: Samba Cabula)
+
+---
+
+### PONTOS DE EXU — Ponto 367: À meia-noite em ponto o galo cantou (Seu Tiriri)
+- **Arquivo**: `audios_tiktok_musicas/81 - macumbanarua - Laroyê seu Tiriri [7363305600102485253].mp3` (1:41) | **Autor**: macumbanarua | **Toque**: Samba Cabula
+- **Origem**: https://www.tiktok.com/@macumbanarua/video/7363305600102485253
+
+367 - À meia-noite em ponto o galo cantou [2x]
+Cantou pra anunciar que Tiriri chegou [2x]
+
+Ele veio da calunga
+De capa e cartola e tridente na mão
+Laroyê!
+Esse Exu é de fé
+Que nos traz axé e nos dá proteção
+
+Ele é o Exu Odará
+Que vem nos ajudar
+É seu Tiriri com sua falange para trabalhar
+
+Vem seu Tranca Ruas
+Maria Padilha, Exu Marabô
+Sete Encruzilhadas
+Seu Zé Pilintra aqui chegou
+
+Maria Mulambo
+Maria Farrapo e Dona Figueira
+Dona Sete Saias
+Pombogira Menina e Rosa Vermelha
+
+Sete Catatumba
+Exu Caveira firmou ponto aqui
+E o Exu Capa Preta
+Anunciou a festa do seu Tiriri
+
+À meia-noite em ponto
+(Ê meia-noite em ponto)
+O galo cantou
+(Ê meia-noite em ponto)
+O galo cantou
+Cantou pra anunciar que Tiriri chegou [2x]
+
+(Toque: Samba Cabula)
+
+---
+
+### PONTOS DE EXU — Ponto 368: Quem pode pode, é hora de demandar (Exu Arranca Toco)
+- **Arquivo**: `audios_tiktok_musicas/82 - Chão de Raiz - Na mata quem manda é ele Exu Arranca Toco, ponto [7693940654665256200].mp3` (1:25) | **Autor**: Chão de Raiz | **Toque**: Congo
+- **Origem**: https://www.tiktok.com/@chaoderaiz/video/7693940654665256200
+
+368 - Quem pode pode, é hora de demandar
+O mundo gira, Arranca Toco vai trabalhar [2x]
+
+Tava sentado, vieram me cutucar
+Seu Arranca Toco veio para me avisar [2x]
+Ô vem caboclo de capa e cartola
+Mas na macaia é o seu lugar
+
+Quem pode pode, é hora de demandar
+O mundo gira, Arranca Toco vai trabalhar [2x]
+
+Tava sentado, vieram me cutucar
+Seu Arranca Toco veio para me avisar [2x]
+Ô vem caboclo de capa e cartola
+Mas na macaia é o seu lugar
+
+Quem pode pode, é hora de demandar
+O mundo gira, Arranca Toco vai trabalhar [2x]
+
+(Toque: Congo)
+
+---
+
+### PONTOS DE ABERTURA DE GIRA — Ponto 52: Ponto das Sete Linhas (Penso no dia que logo vai nascer)
+- **Arquivo**: `audios_tiktok_musicas/83 - Vitor Signorin - Ponto das 7 linhas [7329486720280366341].mp3` (2:12) | **Autor**: Vitor Signorin | **Toque**: Congo
+- **Origem**: https://www.tiktok.com/@vitorsignorin0/video/7329486720280366341
+
+52 - Penso no dia que logo vai nascer
+E o meu peito se enche de emoção
+A esperança invade o meu ser
+Eu sou feliz e gosto de viver
+
+Pela beleza dos raios da manhã
+Eu te saúdo, mamãe Iansã
+Pela grandeza das ondas do mar
+Me abençoe, mamãe Iemanjá
+
+A mata virgem tem seu semeador
+Ele é Oxóssi, o rei caçador
+Na cachoeira eu vou me refazer
+Nas águas claras de Oxum aiêiê
+
+Se há injustiça na terra a combater
+Olha a espada de Ogum e Xangô meu rei
+Não há doença que venha me vencer
+Sou protegido por Obaluaê
+
+Eu sou da paz, mas sou lutador
+A minha lei quem dita é Xangô
+A alegria já tem inspiração
+Na inocência de Cosme e Damião
+
+Não tenho medo, vou ver eles viver
+Tenho ao meu lado Nanã Buruquê
+E essa luz que vem de Oxalá
+Tenho certeza, vai me iluminar [2x]
+
+(Toque: Congo)
+
+---
+
+### PONTOS DE EXU — Ponto 369: Quem foi que disse que a figueira tem espinho
+- **Arquivo**: `audios_tiktok_musicas/84 - Dudinha de Oxóssi - ponto de Quimbanda ° ° ° ° ° ° [7235284210255154438].mp3` (0:45) | **Autor**: Dudinha de Oxóssi | **Toque**: Samba Cabula
+- **Origem**: https://www.tiktok.com/@dudinha_de_oxossi/video/7235284210255154438
+
+369 - Quem foi que disse que a figueira tem espinho? [2x]
+Aê seu Tranca Rua, vem abrir os meus caminhos [2x]
+
+Quem foi que disse que a figueira tem espinho? [2x]
+Aê seu Marabô, vem abrir os meus caminhos [2x]
+
+Quem foi que disse que a figueira tem espinho? [2x]
+Aê seu Ventania, vem abrir os meus caminhos [2x]
+
+(Toque: Samba Cabula)
+
+---
+
+### PONTOS DE PRETO VELHO — Ponto 160: Quem foi que disse que Preto Velho não tem banda
+- **Arquivo**: `audios_tiktok_musicas/85a - V.Deivid - Quem foi que disse que Preto Velho nao tem banda [7560752858048548107].mp3` (1:02) | **Autor**: V.Deivid | **Toque**: À Capela
+- **Origem**: https://www.tiktok.com/@fundamentos.da.banda/video/7560752858048548107
+
+160 - Quem foi que disse que Preto Velho não tem banda?
+Que Preto Velho vem na banda pra beber
+Vocês vão ver os Preto Velho de Aruanda
+Trabalhando na quimbanda pra demanda não vencer [2x]
+
+Quebra esse galho, Preto Velho, quebra esse galho
+Quebra esse galho, Preto Velho, que eu quero ver
+Vocês vão ver os Preto Velho de Aruanda
+Trabalhando na quimbanda pra demanda não vencer [2x]
+
+(Toque: À Capela)
+
+---
+
+### PONTOS DE PRETO VELHO — Ponto 161: Pai Cipriano é um angoleiro
+- **Arquivo**: `audios_tiktok_musicas/85b - V.Deivid - Pai Cipriano e um angoleiro [7560752858048548107].mp3` (0:23) | **Autor**: V.Deivid | **Toque**: À Capela
+- **Origem**: https://www.tiktok.com/@fundamentos.da.banda/video/7560752858048548107
+
+161 - Pai Cipriano é um angoleiro
+Ele é rei maior
+Trabalha na sua quimbanda
+Ele é rei maior [2x]
+
+(Toque: À Capela)
+
+---
+
+### PONTOS DE EXU — Ponto 370: Ê garuô na calunga (Exu Marabô)
+- **Arquivo**: `audios_tiktok_musicas/86 - Pai Kelmy ❤️‍ - Do cemitério, Marabô quem chega agora! . . Agende sua [7596771617854868756].mp3` (1:40) | **Autor**: Pai Kelmy ❤️‍🔥 | **Toque**: À Capela
+- **Origem**: https://www.tiktok.com/@paikelmy/video/7596771617854868756
+
+370 - Ê garuô
+Ê garuô na calunga [2x]
+Olha que ele é corvo da calunga
+
+Deu meia-noite
+Faísca rói [2x]
+Do cemitério
+Marabô quem chega agora [2x]
+
+Sua unha é grande
+Seu braço é forte
+Exu é teimoso
+Ele é irmão da morte [2x]
+
+Eu fui no mato
+Ganga apanhar cipó
+Eu vi um bicho
+Ganga de um olho só [2x]
+
+Sua unha é grande
+Seu braço é forte
+Exu é teimoso
+Ele é irmão da morte
+
+(Toque: À Capela)
+
+---
+
+### PONTOS DE MALANDRO (ZÉ PILINTRA) — Ponto 106: Lá no morro da mineira (Zé Pretinho)
+- **Arquivo**: `audios_tiktok_musicas/87 - Vem na Fé - zepretinho umbanda zepilintra️ malandragem oga [7579029802192080135].mp3` (1:09) | **Autor**: Vem na Fé | **Toque**: Samba
+- **Origem**: https://www.tiktok.com/@vemnafe/video/7579029802192080135
+
+106 - Lá no morro da mineira
+Num dia de sexta-feira
+Na porta do cabaré
+Lá no morro
+Lá no morro da mineira
+Num dia de sexta-feira
+Na porta do cabaré
+
+Quem é esse homem
+Que chegou com essa mulher?
+O seu nome é Zé Pretinho
+Mas pode chamar de Zé [2x]
+
+E lá no morro
+Lá no morro da mineira
+Num dia de sexta-feira
+Na porta do cabaré
+Lá no morro
+Lá no morro da mineira
+Num dia de sexta-feira
+
+Quem é esse homem
+Que chegou com essa mulher?
+O seu nome é Zé Pretinho
+Mas pode chamar de Zé [2x]
+
+(Toque: Samba)
+
+---
+
+### PONTOS DE EXU — Ponto 371: Pra quem um dia tentou me derrubar / Acorda Exu
+- **Arquivo**: `audios_tiktok_musicas/88 - Macumbacriativo - exu laroye macumbaprairprofy umbanda [7690612350193323282].mp3` (1:05) | **Autor**: Macumbacriativo | **Toque**: Samba Cabula
+- **Origem**: https://www.tiktok.com/@macumbacriativo/video/7690612350193323282
+
+371 - Laroyê Exu!
+
+Ê, pra quem um dia tentou me derrubar [2x]
+Quem tá devendo, chora chegou quem vai cobrar [2x]
+Pra quem um dia tentou me derrubar [2x]
+Quem tá devendo, chora chegou quem vai cobrar [2x]
+
+Acorda Exu, acorda
+Acorda, o galo já cantou [2x]
+Acorda Exu, acorda
+Tá na hora de cobrar quem lhe jurou [2x]
+
+(Toque: Samba Cabula)
+
+---
+
+### PONTOS DE EXU — Ponto 372: Quem nunca viu venha ver (Caldeirão sem fundo ferver)
+- **Arquivo**: `audios_tiktok_musicas/89 - Pedro De Oxóssi - Compartilha com 3 macumbeiros pra aprenderem os pontos [7498482297088380215].mp3` (0:43) | **Autor**: Pedro De Oxóssi 🪘🍃💚 | **Toque**: Samba Cabula
+- **Origem**: https://www.tiktok.com/@pedro_d.oxossi/video/7498482297088380215
+
+372 - Quem nunca viu venha ver
+Caldeirão sem fundo ferver [2x]
+
+Deu meia-noite
+Cemitério treme
+Catacumba racha
+E o defunto geme [2x]
+
+Quem nunca viu venha ver
+Caldeirão sem fundo ferver [3x]
+
+(Toque: Samba Cabula)
+
+---
+
+### PONTOS DE EXU — Ponto 373: Ê quem é Padilha que vem gargalhando
+- **Arquivo**: `audios_tiktok_musicas/90 - Ogan João - Que letra Forte ! Autoria “Medicina de Oxossi” [7246557442320944389].mp3` (1:21) | **Autor**: Ogan João | **Toque**: Samba Cabula
+- **Origem**: https://www.tiktok.com/@joao.d.oxossi/video/7246557442320944389
+
+373 - Ê, quem é Padilha que vem gargalhando
+Vem rodopiando dentro do gongá
+Teu véu é sagrado, minha mãe é rainha
+Vem lá da calunga, vem pra trabalhar
+
+Tinha uma angústia dentro do meu peito
+Rezei um Laroyê, tudo veio a passar
+Acendi uma vela da preta e vermelha
+Pedi com amor, ela veio ajudar
+
+Desci na tronqueira falar com seu Tranca
+Ele sussurrou: tudo vai melhorar
+Respeita teu guia como a si mesmo
+Perante essa força que é de Oxalá
+
+Firma a porteira, chama o Marabô
+Pra me proteger quando eu saio de casa
+Exu é caminho, o Exu traz a força
+Traz a luz perante a madrugada
+
+Lembra quando eu caí?
+Lembra quando sangrou?
+Não via ninguém ali
+Só meu Exu que ficou [2x]
+
+Laroyê, laroyê
+Laroyê Mojubá
+Eu saúdo as suas forças
+Venha trabalhar [2x]
+
+(Toque: Samba Cabula)
+
+---
+
+### PONTOS DE EXU — Ponto 374: Meu galo preto do bico amarelo (Exu não tem pena)
+- **Arquivo**: `audios_tiktok_musicas/91 - V.Deivid - Exu não tem pena, Exu não tem dó [7562717420675255570].mp3` (1:26) | **Autor**: V.Deivid | **Toque**: À Capela
+- **Origem**: https://www.tiktok.com/@fundamentos.da.banda/video/7562717420675255570
+
+374 - Meu galo preto do bico amarelo [2x]
+Canta meu galo e faz o que eu quero [2x]
+
+Exu não tem pena, Exu não tem dó
+De ver seu galo preto apanhar do carijó [2x]
+
+Meu galo preto do bico amarelo [2x]
+Canta meu galo e faz o que eu quero [2x]
+
+Exu não tem pena, Exu não tem dó
+De ver seu galo preto apanhar do carijó [2x]
+
+(Toque: À Capela)
+
+---
+
+### PONTOS DE POMBAGIRA — Ponto 334: A despeitada me chamou de feia (Rosa do pé)
+- **Arquivo**: `audios_tiktok_musicas/92 - Rayssa Mariane [7714044631989767476].mp3` (0:57) | **Autor**: Rayssa Mariane | **Toque**: Samba
+- **Origem**: https://www.tiktok.com/@rayssamariane3/video/7714044631989767476
+
+334 - A despeitada me chamou de feia
+De tão linda que ela é [3x]
+
+Mas ela é
+O pé da rosa, ai que eu sou
+Rosa do pé [6x]
+
+Rosa do pé [4x]
+
+(Toque: Samba)
+
+---
+
+### PONTOS DE POMBAGIRA — Ponto 335: Canta coruja lá no alto da figueira (Dona Cacurucaia)
+- **Arquivo**: `audios_tiktok_musicas/93 - SempreRústico - O que a natureza entrega, a arte e o axé transformam [7713701288449461525].mp3` (2:13) | **Autor**: SempreRústico | **Toque**: Samba Cabula
+- **Origem**: https://www.tiktok.com/@sempre.rustico/video/7713701288449461525
+
+335 - Canta coruja lá no alto da figueira
+Chamando Cacurucaia, bruxa velha feiticeira
+Canta coruja lá no alto da figueira
+Chamando Cacurucaia, bruxa velha mandingueira
+
+Eu quero ver Cacurucaia no terreiro
+A primeira feiticeira conhece o inferno inteiro [2x]
+
+É meia-noite, já ouvi a gargalhada
+Vem debaixo da figueira onde é sua morada [2x]
+
+Canta coruja lá no alto da figueira
+Já chegou Cacurucaia, bruxa velha feiticeira
+Canta coruja lá no alto da figueira
+Já chegou Cacurucaia, bruxa velha mandingueira
+
+Ela chegou, sua coruja bateu asas
+Cacurucaia ficou pra fazer magia braba [2x]
+
+Canta coruja lá no alto da figueira
+Já chegou Cacurucaia, bruxa velha feiticeira
+Canta coruja lá no alto da figueira
+Já chegou Cacurucaia, bruxa velha mandingueira
+
+(Toque: Samba Cabula)
+
+---
+
+### PONTOS DE PRETO VELHO — Ponto 162: Um grito de liberdade / José de Aruanda (Adorei as Almas)
+- **Arquivo**: `audios_tiktok_musicas/94 - Jean De Ogum - ADOREI AS ALMAS CONTRATE • GIRAS, FESTAS E EVENTOS [7716647218681220353].mp3` (2:05) | **Autor**: Jean De Ogum | **Toque**: Samba de Angola
+- **Origem**: https://www.tiktok.com/@jeandeogum_/video/7716647218681220353
+
+162 - Saravá os Pretos Velhos! Adorei as Almas!
+
+Um grito de liberdade
+Que as correntes se quebrou
+Um grito de liberdade
+Um grito me acordou
+
+Dentro de um canavial
+Um preto se libertou
+E lá no dia pra ele
+Nem chibata nem feitor
+E lá no dia pra ele
+Nem senzala nem senhor [2x]
+
+José de Aruanda é um preto curador
+Trabalha na Umbanda com fé e com amor [2x]
+Sua sabedoria
+Seu ensinamento [2x]
+Ôôô, na minha gira tem magia
+Alegria no seu viver [2x]
+
+E na força da reza [4x]
+Vem tirando todo o mal
+Faz a mandinga e quebra [2x]
+
+Hoje o meu terreiro
+Zambi coroou
+Agradeço dia a dia
+E bater nosso tambor [2x]
+
+(Toque: Samba de Angola)
+
+---
+
+### PONTOS DE POMBAGIRA — Ponto 336: Vamos louvar o povo da terra de Ganga (Cacurucaia e Maria Farrapo)
+- **Arquivo**: `audios_tiktok_musicas/95 - Biel do Oxóssi - Laroyê pombogira, salve elas !!! [7716299742178807048].mp3` (0:42) | **Autor**: Biel do Oxóssi | **Toque**: Congo
+- **Origem**: https://www.tiktok.com/@bieldooxossi/video/7716299742178807048
+
+336 - Vamos louvar o povo da terra de Ganga [2x]
+Oi ganga ê ganga
+Povo da terra de ganga [2x]
+
+Meu pai é ganga, minha mãe ganga Maria
+Eu vou chamar Maria Padilha pra fazer feitiçaria
+Oi ganga ê ganga
+Povo da terra de ganga [2x]
+
+A bruxa feiticeira chegou [2x]
+Êêê, Cacurucaia chegou
+Êêê, Maria Farrapo chegou
+
+(Toque: Congo)
+
+---

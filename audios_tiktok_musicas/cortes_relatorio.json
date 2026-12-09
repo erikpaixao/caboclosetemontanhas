@@ -1,5 +1,5 @@
 {
-  "total_files": 78,
+  "total_files": 95,
   "trimmed_files": 15,
   "copied_full_files": 47,
   "total_removed_seconds": 259.7,
@@ -1149,6 +1149,233 @@
       "status": "keep_full",
       "notes": "Pure music from start to finish.",
       "original_duration_s": 45.58
+    },
+    {
+      "file": "79 - pontos_da_casa_de_vô.Antônio - adorei a almas, tava os preto velho kimbandeiro! [7713230400113446152].mp3",
+      "status": "keep_full",
+      "keep_segments": [
+        {
+          "start": 0.0,
+          "end": 26.8
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Preto Velho Quimbandeiro à capela com agogô ('Ô tira esse café daqui, traz marafo pra mim').",
+      "original_duration_s": 26.8
+    },
+    {
+      "file": "80 - Gustavo d'Umbanda - EH MARANHAO É TERRA DA MACUMA! EH MARANHÂO É TERRA DA [7690060404378111233].mp3",
+      "status": "keep_full",
+      "keep_segments": [
+        {
+          "start": 0.0,
+          "end": 100.88
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Pot-pourri contínuo de Tambor de Mina / Boiadeiro com coro e tambores ('Ê Maranhão é terra da macumba').",
+      "original_duration_s": 100.88
+    },
+    {
+      "file": "81 - macumbanarua - Laroyê seu Tiriri [7363305600102485253].mp3",
+      "status": "trim",
+      "keep_segments": [
+        {
+          "start": 8.35,
+          "end": 109.1
+        }
+      ],
+      "what_was_cut": "Fala inicial ('Laroyê seu Tiriri! Lança um pontinho...') e saudação falada final ('Laroyê!').",
+      "music_summary": "Ponto de Exu Tiriri e falange das 7 linhas de esquerda ('À meia-noite em ponto o galo cantou').",
+      "original_duration_s": 111.15
+    },
+    {
+      "file": "82 - Chão de Raiz - Na mata quem manda é ele Exu Arranca Toco, ponto [7693940654665256200].mp3",
+      "status": "keep_full",
+      "keep_segments": [
+        {
+          "start": 0.0,
+          "end": 84.61
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Exu Arranca Toco com coro e atabaques ('Quem pode pode, é hora de demandar').",
+      "original_duration_s": 84.61
+    },
+    {
+      "file": "83 - Vitor Signorin - Ponto das 7 linhas [7329486720280366341].mp3",
+      "status": "trim",
+      "keep_segments": [
+        {
+          "start": 1.85,
+          "end": 133.4
+        }
+      ],
+      "what_was_cut": "Fala inicial ('Faz assim mesmo... manda') e falas finais ('Ê babá, saravá...').",
+      "music_summary": "Ponto das Sete Linhas de Umbanda com palmas, coro e atabaques ('Penso no dia que logo vai nascer').",
+      "original_duration_s": 135.92
+    },
+    {
+      "file": "84 - Dudinha de Oxóssi - ponto de Quimbanda ° ° ° ° ° ° [7235284210255154438].mp3",
+      "status": "keep_full",
+      "keep_segments": [
+        {
+          "start": 0.0,
+          "end": 44.75
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Exu / Quimbanda em chamada e resposta ('Quem foi que disse que a figueira tem espinho').",
+      "original_duration_s": 44.75
+    },
+    {
+      "file": "85 - V.Deivid - Salve os Velhos Quimbandeiros [7560752858048548107].mp3",
+      "status": "trim",
+      "what_was_cut": "Apresentação falada inicial ('Dois pontos de Preto Velho Quimbandeiro') e fala intermediária ('Salve os preto quimbandeiro!').",
+      "outputs": [
+        {
+          "file": "85a - V.Deivid - Quem foi que disse que Preto Velho nao tem banda [7560752858048548107].mp3",
+          "start": 5.1,
+          "end": 67.5
+        },
+        {
+          "file": "85b - V.Deivid - Pai Cipriano e um angoleiro [7560752858048548107].mp3",
+          "start": 70.3,
+          "end": 93.28
+        }
+      ],
+      "music_summary": "Dois pontos distintos de Preto Velho Quimbandeiro à capela separados por fala.",
+      "original_duration_s": 93.28
+    },
+    {
+      "file": "86 - Pai Kelmy ❤️‍ - Do cemitério, Marabô quem chega agora! . . Agende sua [7596771617854868756].mp3",
+      "status": "trim",
+      "keep_segments": [
+        {
+          "start": 0.0,
+          "end": 100.2
+        }
+      ],
+      "what_was_cut": "Fala final ('Gomba, Laroyê Exu, Exu Mojubá').",
+      "music_summary": "Ponto de Exu Marabô à capela ('Ê garuô na calunga / Do cemitério Marabô quem chega agora').",
+      "original_duration_s": 102.31
+    },
+    {
+      "file": "87 - Vem na Fé - zepretinho umbanda zepilintra️ malandragem oga [7579029802192080135].mp3",
+      "status": "keep_full",
+      "keep_segments": [
+        {
+          "start": 0.0,
+          "end": 69.15
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Zé Pretinho / Malandragem com coro e atabaques ('Lá no morro da mineira').",
+      "original_duration_s": 69.15
+    },
+    {
+      "file": "88 - Macumbacriativo - exu laroye macumbaprairprofy umbanda [7690612350193323282].mp3",
+      "status": "trim",
+      "keep_segments": [
+        {
+          "start": 5.35,
+          "end": 70.35
+        }
+      ],
+      "what_was_cut": "Fala explicativa inicial ('Se você tiver se sentindo pesado... canta essa bem alto pro seu Exu!').",
+      "music_summary": "Saudação 'Laroyê Exu!' colada aos atabaques seguida de ponto de Exu ('Pra quem um dia tentou me derrubar / Acorda Exu, acorda').",
+      "original_duration_s": 70.71
+    },
+    {
+      "file": "89 - Pedro De Oxóssi - Compartilha com 3 macumbeiros pra aprenderem os pontos [7498482297088380215].mp3",
+      "status": "trim",
+      "keep_segments": [
+        {
+          "start": 6.1,
+          "end": 48.7
+        }
+      ],
+      "what_was_cut": "Apresentação falada inicial ('Mais um ponto de Exu que tá entrando em extinção... Laroyê Exu!') e 12,5s de silêncio final.",
+      "music_summary": "Ponto de Exu com atabaques ('Quem nunca viu venha ver, caldeirão sem fundo ferver').",
+      "original_duration_s": 61.2
+    },
+    {
+      "file": "90 - Ogan João - Que letra Forte ! Autoria “Medicina de Oxossi” [7246557442320944389].mp3",
+      "status": "keep_full",
+      "keep_segments": [
+        {
+          "start": 0.0,
+          "end": 80.69
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Exu e Maria Padilha com atabaques ('Ê quem é Padilha que vem gargalhando').",
+      "original_duration_s": 80.69
+    },
+    {
+      "file": "91 - V.Deivid - Exu não tem pena, Exu não tem dó [7562717420675255570].mp3",
+      "status": "trim",
+      "keep_segments": [
+        {
+          "start": 4.65,
+          "end": 90.2
+        }
+      ],
+      "what_was_cut": "Apresentação falada inicial ('Ponto antigo de Exu que aprendi com os mais velhos.').",
+      "music_summary": "Ponto de Exu à capela ('Meu galo preto do bico amarelo / Exu não tem pena, Exu não tem dó').",
+      "original_duration_s": 90.2
+    },
+    {
+      "file": "92 - Rayssa Mariane [7714044631989767476].mp3",
+      "status": "keep_full",
+      "keep_segments": [
+        {
+          "start": 0.0,
+          "end": 57.05
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Pombagira com palmas e atabaques ('A despeitada me chamou de feia').",
+      "original_duration_s": 57.05
+    },
+    {
+      "file": "93 - SempreRústico - O que a natureza entrega, a arte e o axé transformam [7713701288449461525].mp3",
+      "status": "keep_full",
+      "keep_segments": [
+        {
+          "start": 0.0,
+          "end": 133.36
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Dona Cacurucaia com atabaques ('Canta coruja lá no alto da figueira').",
+      "original_duration_s": 133.36
+    },
+    {
+      "file": "94 - Jean De Ogum - ADOREI AS ALMAS CONTRATE • GIRAS, FESTAS E EVENTOS [7716647218681220353].mp3",
+      "status": "trim",
+      "keep_segments": [
+        {
+          "start": 0.3,
+          "end": 125.7
+        }
+      ],
+      "what_was_cut": "Ruído inicial (0,3s) e saudação final cortada no encerramento do vídeo.",
+      "music_summary": "Saudação ritual aos Pretos Velhos seguida de pot-pourri contínuo com coro e atabaques ('Um grito de liberdade / José de Aruanda / Tira o medo / Hoje no terreiro').",
+      "original_duration_s": 128.18
+    },
+    {
+      "file": "95 - Biel do Oxóssi - Laroyê pombogira, salve elas !!! [7716299742178807048].mp3",
+      "status": "keep_full",
+      "keep_segments": [
+        {
+          "start": 0.0,
+          "end": 42.34
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Pombagira / Kakurukaia e Maria Farrapo com agogô ('Vamos louvar o povo da terra de Ganga').",
+      "original_duration_s": 42.34
     }
   ]
 }
