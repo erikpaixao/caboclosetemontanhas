@@ -2677,3 +2677,59 @@ A bruxa feiticeira chegou [2x]
 (Toque: Congo)
 
 ---
+
+## Adições Recentes
+
+### PONTOS DE IEMANJÁ — Ponto 27: Conto de Areia (É água no mar, é maré cheia)
+- **Arquivo**: `audios_tiktok_musicas/97 - SambaéReza - RaquelSeneias- Canto da areia- Clara nunes [7717358669557534004].mp3` (1:29) | **Autor**: SambaéReza | **Toque**: À Capela
+- **Origem**: https://www.tiktok.com/@sambaereza/video/7717358669557534004
+
+27 - É água no mar, é maré cheia, ô
+Mareia, ô, mareia
+É água no mar
+É água no mar, é maré cheia, ô
+Mareia, ô, mareia [2x]
+
+Contam que toda tristeza que tem na Bahia
+Nasceu de uns olhos morenos molhados de mar
+Não sei se é conto de areia ou se é fantasia
+Que a luz da candeia alumia pra gente contar
+
+Um dia a morena enfeitada de rosas e rendas
+Abriu seu sorriso de moça e pediu pra dançar
+A noite emprestou as estrelas bordadas de prata
+E as águas de Amaralina eram gotas de luar
+
+Era um peito só
+Cheio de promessa, era só [4x]
+
+(Toque: À Capela)
+
+---
+
+### PONTOS DE MALANDRO (ZÉ PILINTRA) — Ponto 107: Zé Pilintra tem uma macaca / 13 de maio estava batendo tambor
+- **Arquivo**: `audios_tiktok_musicas/99 - MIRIM_caverinha - Bengala de Zé [7717273179533626642].mp3` (1:08) | **Autor**: MIRIM_caverinha | **Toque**: Samba
+- **Origem**: https://www.tiktok.com/@..........bffdhh/video/7717273179533626642
+
+107 - Zé Pilintra tem uma macaca
+Mas no rabo dela tem sete fivelas
+Inimigo que mexe com ele
+Toma um coça-coça e um pega-pega
+
+Toma um coça-coça (e um pega-pega)
+Coça-coça (e um pega-pega) [3x]
+
+Ô, Zé Pilintra tem uma macaca
+Mas no rabo dela tem sete fivelas
+Inimigo que mexe com ele
+Toma um coça-coça e um pega-pega
+
+Toma um coça-coça (e um pega-pega)
+Coça-coça (e um pega-pega) [2x]
+
+Ô, 13 de maio estava batendo tambor [2x]
+E Zé Pilintra estava de fogo quando a polícia chegou [2x]
+
+(Toque: Samba)
+
+---

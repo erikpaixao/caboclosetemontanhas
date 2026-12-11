@@ -1,8 +1,8 @@
 {
   "collection": "Pontos do terreiro",
   "collection_url": "https://www.tiktok.com/@erikpaixao18/collection/Pontos%20do%20terreiro-7698032863209261844",
-  "total_extracted": 95,
-  "downloaded_ok": 95,
+  "total_extracted": 99,
+  "downloaded_ok": 99,
   "failed": 0,
   "items": [
     {
@@ -953,6 +953,46 @@
       "video_id": "7716299742178807048",
       "file": "95 - Biel do Oxóssi - Laroyê pombogira, salve elas !!! [7716299742178807048].mp3",
       "size_bytes": 678024,
+      "status": "ok"
+    },
+    {
+      "index": 96,
+      "url": "https://www.tiktok.com/@leozeira_axe/video/7717422852449914119",
+      "author": "LEOZEIRA AXÉ 👑",
+      "caption": "FUI BEBA PRO POVO VER💃🍺🔥 • • #pombagira #baiana #axe #exu",
+      "video_id": "7717422852449914119",
+      "file": "96 - LEOZEIRA AXÉ - FUI BEBA PRO POVO VER • • [7717422852449914119].mp3",
+      "size_bytes": 1044361,
+      "status": "ok"
+    },
+    {
+      "index": 97,
+      "url": "https://www.tiktok.com/@sambaereza/video/7717358669557534004",
+      "author": "SambaéReza",
+      "caption": "RaquelSeneias- Canto da areia- Clara nunes#partidoalto #sambaraiz #samba #Pagode",
+      "video_id": "7717358669557534004",
+      "file": "97 - SambaéReza - RaquelSeneias- Canto da areia- Clara nunes [7717358669557534004].mp3",
+      "size_bytes": 1426785,
+      "status": "ok"
+    },
+    {
+      "index": 98,
+      "url": "https://www.tiktok.com/@pai_joaquimdangola/video/7717016236399365428",
+      "author": "Ilê Asé Ògún Méjéjé",
+      "caption": "#umbanda #fe #fyp #pyfツ #viral",
+      "video_id": "7717016236399365428",
+      "file": "98 - Ilê Asé Ògún Méjéjé - umbanda fe fyp pyfツ viral [7717016236399365428].mp3",
+      "size_bytes": 1681986,
+      "status": "ok"
+    },
+    {
+      "index": 99,
+      "url": "https://www.tiktok.com/@..........bffdhh/video/7717273179533626642",
+      "author": "MIRIM_caverinha",
+      "caption": "#zepelintra Bengala de Zé",
+      "video_id": "7717273179533626642",
+      "file": "99 - MIRIM_caverinha - Bengala de Zé [7717273179533626642].mp3",
+      "size_bytes": 1087601,
       "status": "ok"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "total_files": 95,
+  "total_files": 99,
   "trimmed_files": 15,
   "copied_full_files": 47,
   "total_removed_seconds": 259.7,
@@ -1376,6 +1376,58 @@
       "what_was_cut": "",
       "music_summary": "Ponto de Pombagira / Kakurukaia e Maria Farrapo com agogô ('Vamos louvar o povo da terra de Ganga').",
       "original_duration_s": 42.34
+    },
+    {
+      "file": "96 - LEOZEIRA AXÉ - FUI BEBA PRO POVO VER • • [7717422852449914119].mp3",
+      "status": "trim",
+      "keep_segments": [
+        {
+          "start": 1.2,
+          "end": 60.15
+        }
+      ],
+      "what_was_cut": "Conversa de fundo inicial (0s-1,2s) e silêncio prolongado no final (60,15s-65,25s).",
+      "music_summary": "Ponto de Baiano/Pombagira com atabaque e coro ('Segunda plantei a cana / Eu fui beba pro povo ver').",
+      "original_duration_s": 65.25
+    },
+    {
+      "file": "97 - SambaéReza - RaquelSeneias- Canto da areia- Clara nunes [7717358669557534004].mp3",
+      "status": "keep_full",
+      "keep_segments": [
+        {
+          "start": 0.0,
+          "end": 89.16
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Samba/canto em homenagem a Iemanjá / mar ('Conto de Areia' - É água no mar, é maré cheia ô / Contam que toda tristeza que tem na Bahia).",
+      "original_duration_s": 89.16
+    },
+    {
+      "file": "98 - Ilê Asé Ògún Méjéjé - umbanda fe fyp pyfツ viral [7717016236399365428].mp3",
+      "status": "keep_full",
+      "keep_segments": [
+        {
+          "start": 0.0,
+          "end": 60.0
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Ponto de Caboclo com atabaque, agbê e coro ('Saí da minha aldeia sem lelê lalá / O caboclo me deu o beabá').",
+      "original_duration_s": 60.0
+    },
+    {
+      "file": "99 - MIRIM_caverinha - Bengala de Zé [7717273179533626642].mp3",
+      "status": "keep_full",
+      "keep_segments": [
+        {
+          "start": 0.0,
+          "end": 67.94
+        }
+      ],
+      "what_was_cut": "",
+      "music_summary": "Dois pontos de Zé Pilintra emendados com palmas ('Zé Pilintra tem uma macaca' seguido de '13 de maio estava batendo tambor').",
+      "original_duration_s": 67.94
     }
   ]
 }
